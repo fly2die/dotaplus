@@ -3,8 +3,8 @@
 | Abyssal Blade   | 10    | 1100      | sword | 9,8  | 1,6      | +      | редкая   |
 | Battle Fury     | 10    | 1200      | axe   | 12   | 1,4      | +      | редкая   |
 | Blades Attack   | 2     | 90        | sword | 4    | 2,2      | -      | обычная  |
-| Blitz Knuckles  | 2     | 320       | sword | 4    | 2        | -      | обычная  |
 | Broadsword      | 2     | 350       | sword | 7    | 1,4      | -      | нечастая |
+| Bloodthornn     | 5     | 1100      | sword | 11   | 1,9      | +      | редкая   |
 | Butterfly       | 10    | 1200      | sword | 12,2 | 3,8      | +      | редкая   |
 | Claymore        | 5     | 550       | sword | 8,5  | 1,2      | -      | нечастая |
 | Crystalys       | 15    | 1000      | sword | 9    | 1,4      | +      | редкая   |
@@ -17,11 +17,11 @@
 | Heavens Halberd | 12    | 900       | sword | 7    | 1,2      | +      | редкая   |
 | Javelin         | 5     | 450       | sword | 4    | 2        | -      | нечастая |
 | Mithril Hammer  | 2     | 320       | sword | 10   | 0,5      | -      | обычная  |
-| Oblivion Staff  | 2     | 180       | sword | 7    | 7        | -      | обычная  |
 | Monkey King Bar | 10    | 1200      | sword | 12   | 3,4      | +      | редкая   |
 | Parasma         | 10    | 1200      | axe   | 9,6  | 1,4      | +      | редкая   |
 | Quarterstaff    | 2     | 220       | sword | 7,1  | 1,4      | -      | обычная  |
-| Quelling Axe    | 2     | 100       | axe   | 9    | 0,7      | -      | обычная  |
+| Quelling Axe    | 2     | 100       | axe   | 9    | 0,9      | -      | обычная  |
+| Radiance        | 10    | 1200      | sword | 18   | 1        | +      | редкая   |
 | Sacred Relic    | 5     | 50        | sword | 12   | 1        | -      | редкая   |
 | Satanic         | 14    | 1100      | sword | 7    | 1,6      | +      | редкая   |
 | Shadow Blade    | 12    | 700       | sword | 8    | 2        | +      | редкая   |
