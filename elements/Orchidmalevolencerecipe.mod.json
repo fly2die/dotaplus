@@ -1,0 +1,29 @@
+{
+  "_fv": 91,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Crafting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [],
+    "cookingBookCategory": "MISC",
+    "xpReward": 0.0,
+    "cookingTime": 200,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": true,
+    "recipeSlots": [
+      "",
+      "",
+      "",
+      "CUSTOM:OblivionStaff",
+      "CUSTOM:CrystalPower",
+      "CUSTOM:Claymore",
+      "",
+      "",
+      ""
+    ],
+    "recipeReturnStack": "CUSTOM:OrchidMalevolence",
+    "name": "orchidmalevolencerecipe",
+    "namespace": "mod"
+  }
+}

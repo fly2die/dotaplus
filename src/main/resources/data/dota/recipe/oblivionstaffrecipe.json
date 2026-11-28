@@ -2,11 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "aba"
+    "abc"
   ],
   "key": {
-    "a": "dota:crystal_intelligence",
-    "b": "dota:blitz_knuckles"
+    "a": "minecraft:bone",
+    "b": "dota:crystal_power",
+    "c": "dota:blitz_knuckles"
   },
   "result": {
     "id": "dota:oblivion_staff",

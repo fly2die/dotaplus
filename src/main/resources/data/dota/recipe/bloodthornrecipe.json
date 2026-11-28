@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dota:oblivion_staff",
+    "dota:crystal_power",
+    "dota:orchid_malevolence"
+  ],
+  "result": {
+    "id": "dota:bloodthorn",
+    "count": 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "dota:custom/radiance",
+  "textures": {
+    "0": "dota:block/radiance",
+    "particle": "dota:item/radiance"
+  }
+}

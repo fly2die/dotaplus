@@ -38,7 +38,7 @@ public class ButterflyPrProcedure {
 			if (world instanceof ServerLevel _level)
 				_level.sendParticles(ParticleTypes.COPPER_FIRE_FLAME, x, (y + 1), z, 8, 0.5, 1, 0.5, 0);
 			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-				_entity.addEffect(new MobEffectInstance(MobEffects.SPEED, 160, 0));
+				_entity.addEffect(new MobEffectInstance(MobEffects.SPEED, 160, 1));
 		}
 	}
 }

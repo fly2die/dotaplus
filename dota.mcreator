@@ -1611,6 +1611,98 @@
           "src/main/resources/assets/dota/models/item/orchid_malevolence.json"
         ]
       }
+    },
+    {
+      "name": "Bloodthorn",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bloodthorn",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/item/BloodthornItem.java",
+          "src/main/resources/assets/dota/models/item/bloodthorn_gui.json",
+          "src/main/resources/assets/dota/items/bloodthorn.json",
+          "src/main/resources/assets/dota/models/item/bloodthorn.json"
+        ]
+      }
+    },
+    {
+      "name": "Orchidmalevolencerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "orchidmalevolencerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/orchidmalevolencerecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Bloodthornrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bloodthornrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/bloodthornrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Radiance",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radiance",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/radiance.json",
+          "src/main/resources/assets/dota/models/item/radiance.json",
+          "src/main/java/com/f2d/dota/item/RadianceItem.java",
+          "src/main/resources/assets/dota/models/item/radiance_gui.json"
+        ]
+      }
+    },
+    {
+      "name": "RadiancePr",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radiance_pr",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/RadiancePrProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Radiancerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "radiancerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/radiancerecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -1710,10 +1802,20 @@
       ],
       "category": "player",
       "subtitle": ""
+    },
+    {
+      "name": "item.radiance",
+      "files": [
+        "item.radiance"
+      ],
+      "category": "player",
+      "subtitle": ""
     }
   ],
   "tag_elements": {
     "ITEMS:minecraft:swords": [
+      "~Radiance@CUSTOM:Radiance",
+      "~Bloodthorn@CUSTOM:Bloodthorn",
       "~WitchBlade@CUSTOM:WitchBlade",
       "~SilverEdge@CUSTOM:SilverEdge",
       "~ShadowBlade@CUSTOM:ShadowBlade",
@@ -1767,10 +1869,8 @@
     "CUSTOM:CreativeTabDota": [
       "AbyssalBlade",
       "BattleFury",
-      "BladesAttack",
-      "Broadsword",
+      "Bloodthorn",
       "Butterfly",
-      "Claymore",
       "Crystalys",
       "DemonEdge",
       "Desolator",
@@ -1779,13 +1879,9 @@
       "EchoSabre",
       "FalconeBlade",
       "HeavensHalberd",
-      "Javelin",
-      "MithrilHammer",
       "MonkeyKingBar",
       "Parasma",
-      "Quarterstaff",
-      "QuellingAxe",
-      "SacredRelic",
+      "Radiance",
       "Satanic",
       "ShadowBlade",
       "SilverEdge",
@@ -1802,10 +1898,18 @@
       "DeepslateCrystalGlory",
       "DeepslateCrystalIntelligence",
       "DeepslateCrystalPower",
+      "QuellingAxe",
+      "BladesAttack",
       "BlitzKnuckles",
-      "TalismanOfEvasion",
+      "Broadsword",
+      "Claymore",
+      "MithrilHammer",
+      "Javelin",
+      "Quarterstaff",
       "OblivionStaff",
-      "OrchidMalevolence"
+      "OrchidMalevolence",
+      "TalismanOfEvasion",
+      "SacredRelic"
     ]
   },
   "language_map": {
@@ -1827,16 +1931,6 @@
       "item.dota.shadow_blade": "Shadow Blade",
       "item_group.dota.creative_tab_dota": "Dota+",
       "item.dota.parasma": "Parasma",
-      "subtitles.item.abyssal_blade": "",
-      "subtitles.item.basher": "",
-      "subtitles.item.battle_fury": "",
-      "subtitles.item.butterfly": "",
-      "subtitles.item.desolator": "",
-      "subtitles.item.diffusal_blade": "",
-      "subtitles.item.heaven_halberd": "",
-      "subtitles.item.mkb": "",
-      "subtitles.item.shadow_blade": "",
-      "subtitles.item.silver_edge": "",
       "item.dota.crystal_agility": "Crystal Agility",
       "item.dota.crystal_almighty": "Crystal Almighty",
       "item.dota.crystal_glory": "Crystal Glory",
@@ -1862,7 +1956,7 @@
       "item.dota.abyssal_blade.description_1": "§9 RMB on target: immobilize and disarm for 3s",
       "item.dota.skull_basher.description_0": "§2 20% chance to root the target for 1s",
       "item.dota.battle_fury.description_0": "§2 Passively deals area damage",
-      "item.dota.butterfly.description_0": "§9 RMB with item in hand: Speed I for 8s",
+      "item.dota.butterfly.description_0": "§9 RMB with item in hand: Speed II for 8s",
       "item.dota.crystalys.description_0": "§2 25% chance to deal 5 bonus damage",
       "item.dota.desolator.description_0": "§2 +4 magic damage",
       "item.dota.diffusal_blade.description_0": "§9 RMB on target: Slowness II for 5s",
@@ -1883,9 +1977,11 @@
       "item.dota.talisman_of_evasion.description_0": "§9 RMB with item in hand: Speed I for 8s",
       "item.dota.oblivion_staff": "Oblivion Staff",
       "item.dota.orchid_malevolence": "Orchid Malevolence",
-      "subtitles.item.bloodthorn": "",
-      "subtitles.item.orchid": "",
-      "item.dota.orchid_malevolence.description_0": "§9 RMB on target: resets pathfinding"
+      "item.dota.bloodthorn": "Bloodthorn",
+      "item.dota.orchid_malevolence.description_0": "§9 RMB on target: after 5s, deals 16% of max health",
+      "item.dota.bloodthorn.description_0": "§9 RMB on target: after 5s, deals 20% of max health",
+      "item.dota.radiance": "Radiance",
+      "item.dota.radiance.description_0": "§9 RMB with item in hand: for 8s, deals magic damage to all entities within 8 blocks"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -1905,16 +2001,6 @@
       "item.dota.shadow_blade": "Shadow Blade",
       "item_group.dota.creative_tab_dota": "Dota+",
       "item.dota.parasma": "Parasma",
-      "subtitles.item.abyssal_blade": "",
-      "subtitles.item.basher": "",
-      "subtitles.item.battle_fury": "",
-      "subtitles.item.butterfly": "",
-      "subtitles.item.desolator": "",
-      "subtitles.item.diffusal_blade": "",
-      "subtitles.item.heaven_halberd": "",
-      "subtitles.item.mkb": "",
-      "subtitles.item.shadow_blade": "",
-      "subtitles.item.silver_edge": "",
       "item.dota.crystal_agility": "Кристалл Ловкости",
       "item.dota.crystal_almighty": "Кристалл Всемогущества",
       "item.dota.crystal_glory": "Кристалл Славы",
@@ -1940,7 +2026,7 @@
       "item.dota.abyssal_blade.description_1": "§9 ПКМ по цели: обездвиживание и обезоруживание на 3 сек",
       "item.dota.skull_basher.description_0": "§2 20% шанс обездвижить цель на 1 сек",
       "item.dota.battle_fury.description_0": "§2 Пассивно наносит урон по области",
-      "item.dota.butterfly.description_0": "§9 ПКМ с предметом в руке: скорость I на 8 сек",
+      "item.dota.butterfly.description_0": "§9 ПКМ с предметом в руке: скорость II на 8 сек",
       "item.dota.crystalys.description_0": "§2 25% шанс нанести 5 доп. урона",
       "item.dota.desolator.description_0": "§2 +4 магического урона",
       "item.dota.diffusal_blade.description_0": "§9 ПКМ по цели: замедление II на 5 сек",
@@ -1961,9 +2047,11 @@
       "item.dota.talisman_of_evasion.description_0": "§9 ПКМ с предметом в руке: скорость I на 8 сек",
       "item.dota.oblivion_staff": "Oblivion Staff",
       "item.dota.orchid_malevolence": "Orchid Malevolence",
-      "subtitles.item.bloodthorn": "",
-      "subtitles.item.orchid": "",
-      "item.dota.orchid_malevolence.description_0": "§9 ПКМ по цели: сбрасывает поиск пути"
+      "item.dota.bloodthorn": "Bloodthorn",
+      "item.dota.orchid_malevolence.description_0": "§9 ПКМ по цели: через 5 сек. наносит 16% от макс. здоровья",
+      "item.dota.bloodthorn.description_0": "§9 ПКМ по цели: через 5 сек. наносит 20% от макс. здоровья",
+      "item.dota.radiance": "Radiance",
+      "item.dota.radiance.description_0": "§9 ПКМ с предметом в руке: 8 сек. наносит магический урон всем сущностям в радиусе 8 блоков"
     }
   },
   "metadata": {
@@ -2004,7 +2092,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "1.7.1",
+    "version": "1.7.2",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",

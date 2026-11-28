@@ -22,10 +22,8 @@ public class DotaModTabs {
 				CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0).title(Component.translatable("item_group.dota.creative_tab_dota")).icon(() -> new ItemStack(DotaModItems.DIVINE_RAPIER)).displayItems((parameters, tabData) -> {
 					tabData.accept(DotaModItems.ABYSSAL_BLADE);
 					tabData.accept(DotaModItems.BATTLE_FURY);
-					tabData.accept(DotaModItems.BLADES_ATTACK);
-					tabData.accept(DotaModItems.BROADSWORD);
+					tabData.accept(DotaModItems.BLOODTHORN);
 					tabData.accept(DotaModItems.BUTTERFLY);
-					tabData.accept(DotaModItems.CLAYMORE);
 					tabData.accept(DotaModItems.CRYSTALYS);
 					tabData.accept(DotaModItems.DEMON_EDGE);
 					tabData.accept(DotaModItems.DESOLATOR);
@@ -34,13 +32,9 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.ECHO_SABRE);
 					tabData.accept(DotaModItems.FALCONE_BLADE);
 					tabData.accept(DotaModItems.HEAVENS_HALBERD);
-					tabData.accept(DotaModItems.JAVELIN);
-					tabData.accept(DotaModItems.MITHRIL_HAMMER);
 					tabData.accept(DotaModItems.MONKEY_KING_BAR);
 					tabData.accept(DotaModItems.PARASMA);
-					tabData.accept(DotaModItems.QUARTERSTAFF);
-					tabData.accept(DotaModItems.QUELLING_AXE);
-					tabData.accept(DotaModItems.SACRED_RELIC);
+					tabData.accept(DotaModItems.RADIANCE);
 					tabData.accept(DotaModItems.SATANIC);
 					tabData.accept(DotaModItems.SHADOW_BLADE);
 					tabData.accept(DotaModItems.SILVER_EDGE);
@@ -57,10 +51,18 @@ public class DotaModTabs {
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_GLORY.asItem());
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_INTELLIGENCE.asItem());
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_POWER.asItem());
+					tabData.accept(DotaModItems.QUELLING_AXE);
+					tabData.accept(DotaModItems.BLADES_ATTACK);
 					tabData.accept(DotaModItems.BLITZ_KNUCKLES);
-					tabData.accept(DotaModItems.TALISMAN_OF_EVASION);
+					tabData.accept(DotaModItems.BROADSWORD);
+					tabData.accept(DotaModItems.CLAYMORE);
+					tabData.accept(DotaModItems.MITHRIL_HAMMER);
+					tabData.accept(DotaModItems.JAVELIN);
+					tabData.accept(DotaModItems.QUARTERSTAFF);
 					tabData.accept(DotaModItems.OBLIVION_STAFF);
 					tabData.accept(DotaModItems.ORCHID_MALEVOLENCE);
+					tabData.accept(DotaModItems.TALISMAN_OF_EVASION);
+					tabData.accept(DotaModItems.SACRED_RELIC);
 				}).build());
 	}
 }

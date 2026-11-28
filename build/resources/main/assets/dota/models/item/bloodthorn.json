@@ -1,0 +1,7 @@
+{
+  "parent": "dota:custom/bloodthorn",
+  "textures": {
+    "0": "dota:block/bloodthorn",
+    "particle": "dota:item/bloodthorn"
+  }
+}

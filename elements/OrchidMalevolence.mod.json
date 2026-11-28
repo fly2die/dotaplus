@@ -31,7 +31,7 @@
     "attackSpeed": 1.2,
     "specialInformation": {
       "fixedValue": [
-        "§9 RMB on target: resets pathfinding"
+        "§9 RMB on target: after 5s, deals 16% of max health"
       ]
     },
     "glowCondition": {

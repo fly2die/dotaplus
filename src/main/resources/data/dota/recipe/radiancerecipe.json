@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dota:sacred_relic",
+    "dota:talisman_of_evasion"
+  ],
+  "result": {
+    "id": "dota:radiance",
+    "count": 1
+  }
+}

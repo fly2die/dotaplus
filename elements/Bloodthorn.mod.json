@@ -1,0 +1,38 @@
+{
+  "_fv": 91,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Sword",
+    "renderType": 1,
+    "blockingRenderType": 0,
+    "texture": "bloodthorn",
+    "customModelName": "bloodthorn:default",
+    "blockingModelName": "Normal blocking",
+    "guiTexture": "bloodthorn",
+    "name": "Bloodthorn",
+    "rarity": "RARE",
+    "specialInformation": {
+      "fixedValue": [
+        "§9 RMB on target: after 5s, deals 20% of max health"
+      ]
+    },
+    "creativeTabs": [
+      "CUSTOM:CreativeTabDota"
+    ],
+    "efficiency": 4.0,
+    "attackSpeed": 1.9000000000000001,
+    "enchantability": 5,
+    "damageVsEntity": 11.0,
+    "usageCount": 1100,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [],
+    "immuneToFire": false,
+    "blockDropsTier": "WOOD",
+    "blocksAffected": [],
+    "attributeModifiers": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false
+  }
+}

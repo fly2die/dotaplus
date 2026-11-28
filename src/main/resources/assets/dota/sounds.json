@@ -94,5 +94,13 @@
         "stream": false
       }
     ]
+  },
+  "item.radiance": {
+    "sounds": [
+      {
+        "name": "dota:item.radiance",
+        "stream": false
+      }
+    ]
   }
 }
