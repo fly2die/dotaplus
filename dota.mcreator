@@ -2065,18 +2065,18 @@
       "~BattleFury@CUSTOM:BattleFury"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
-      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya",
       "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
+      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
-      "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence"
+      "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
+      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
-      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
-      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya",
       "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
+      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
-      "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence"
+      "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
+      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory"
     ],
     "ITEMS:minecraft:enchantable/durability": [
       "~EulsScepter@CUSTOM:EulsScepter",
@@ -2337,7 +2337,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "1.8.6",
+    "version": "1.8.8",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",
