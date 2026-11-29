@@ -75,5 +75,7 @@
   "item.dota.force_staff.description_0": "§9 ПКМ с предметом в руке: отталкивает",
   "item.dota.rod_of_atos.description_0": "§9 ПКМ по цели: обездвиживание на 6 сек.",
   "item.dota.euls_scepter": "Euls Scepter",
-  "item.dota.euls_scepter.description_0": "§9 ПКМ по цели: подбрасывает вверх"
+  "item.dota.euls_scepter.description_0": "§9 ПКМ по цели: подбрасывает вверх",
+  "item.dota.disperser": "Disperser",
+  "item.dota.disperser.description_0": "§9 ПКМ по цели: замедление II цели на 5 сек., скорость I себе"
 }

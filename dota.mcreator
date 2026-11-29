@@ -1897,6 +1897,33 @@
           "src/main/resources/data/dota/recipe/eulsscepterrecipe.json"
         ]
       }
+    },
+    {
+      "name": "Disperser",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disperser",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/models/item/disperser_gui.json",
+          "src/main/resources/assets/dota/models/item/disperser.json",
+          "src/main/java/com/f2d/dota/item/DisperserItem.java",
+          "src/main/resources/assets/dota/items/disperser.json"
+        ]
+      }
+    },
+    {
+      "name": "Disperserrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "disperserrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/disperserrecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2032,6 +2059,7 @@
   ],
   "tag_elements": {
     "ITEMS:minecraft:swords": [
+      "~Disperser@CUSTOM:Disperser",
       "~Radiance@CUSTOM:Radiance",
       "~Bloodthorn@CUSTOM:Bloodthorn",
       "~WitchBlade@CUSTOM:WitchBlade",
@@ -2096,6 +2124,7 @@
       "DemonEdge",
       "Desolator",
       "DiffusalBlade",
+      "Disperser",
       "DivineRapier",
       "EchoSabre",
       "FalconeBlade",
@@ -2217,7 +2246,9 @@
       "item.dota.force_staff.description_0": "§9 RMB with item in hand: knocks back",
       "item.dota.rod_of_atos.description_0": "§9 RMB on target: immobilize for 6s",
       "item.dota.euls_scepter": "Euls Scepter",
-      "item.dota.euls_scepter.description_0": "§9 RMB on target: launches upward"
+      "item.dota.euls_scepter.description_0": "§9 RMB on target: launches upward",
+      "item.dota.disperser": "Disperser",
+      "item.dota.disperser.description_0": "§9 RMB on target: Slowness II on target for 5s, Speed I on self"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -2296,7 +2327,9 @@
       "item.dota.force_staff.description_0": "§9 ПКМ с предметом в руке: отталкивает",
       "item.dota.rod_of_atos.description_0": "§9 ПКМ по цели: обездвиживание на 6 сек.",
       "item.dota.euls_scepter": "Euls Scepter",
-      "item.dota.euls_scepter.description_0": "§9 ПКМ по цели: подбрасывает вверх"
+      "item.dota.euls_scepter.description_0": "§9 ПКМ по цели: подбрасывает вверх",
+      "item.dota.disperser": "Disperser",
+      "item.dota.disperser.description_0": "§9 ПКМ по цели: замедление II цели на 5 сек., скорость I себе"
     }
   },
   "metadata": {
@@ -2337,7 +2370,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "1.8.8",
+    "version": "1.9.0",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",

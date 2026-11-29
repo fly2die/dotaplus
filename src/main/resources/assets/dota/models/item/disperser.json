@@ -1,0 +1,7 @@
+{
+  "parent": "dota:custom/disperser",
+  "textures": {
+    "0": "dota:block/disperser",
+    "particle": "dota:item/disperser"
+  }
+}

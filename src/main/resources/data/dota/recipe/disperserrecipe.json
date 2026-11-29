@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dota:diffusal_blade",
+    "dota:crystal_glory",
+    "dota:blade_of_alacrity"
+  ],
+  "result": {
+    "id": "dota:disperser",
+    "count": 1
+  }
+}

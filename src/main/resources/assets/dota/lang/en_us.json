@@ -75,5 +75,7 @@
   "item.dota.force_staff.description_0": "§9 RMB with item in hand: knocks back",
   "item.dota.rod_of_atos.description_0": "§9 RMB on target: immobilize for 6s",
   "item.dota.euls_scepter": "Euls Scepter",
-  "item.dota.euls_scepter.description_0": "§9 RMB on target: launches upward"
+  "item.dota.euls_scepter.description_0": "§9 RMB on target: launches upward",
+  "item.dota.disperser": "Disperser",
+  "item.dota.disperser.description_0": "§9 RMB on target: Slowness II on target for 5s, Speed I on self"
 }

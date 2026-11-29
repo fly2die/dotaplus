@@ -84,8 +84,28 @@ public class ProccesPKMbyModProcedure {
 					_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 100, 1));
 			}
 		}
+		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.DISPERSER) {
+			if (!(sourceentity instanceof Player _plrCldCheck20 && _plrCldCheck20.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.DISPERSER)))) {
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.diffusal_blade")), SoundSource.PLAYERS, (float) 0.8,
+								(float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2));
+					} else {
+						_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.diffusal_blade")), SoundSource.PLAYERS, (float) 0.8, (float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2), false);
+					}
+				}
+				if (world instanceof ServerLevel _level)
+					_level.sendParticles(ParticleTypes.CLOUD, x, (y + 1), z, 8, 0.5, 1, 0.5, 0.1);
+				if (sourceentity instanceof Player _player)
+					_player.getCooldowns().addCooldown(new ItemStack(DotaModItems.DISPERSER), 200);
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 100, 1));
+				if (sourceentity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.SPEED, 100, 0));
+			}
+		}
 		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.HEAVENS_HALBERD) {
-			if (!(sourceentity instanceof Player _plrCldCheck20 && _plrCldCheck20.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.HEAVENS_HALBERD)))) {
+			if (!(sourceentity instanceof Player _plrCldCheck29 && _plrCldCheck29.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.HEAVENS_HALBERD)))) {
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
 						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.heaven_halberd")), SoundSource.PLAYERS, (float) 0.8,
@@ -103,7 +123,7 @@ public class ProccesPKMbyModProcedure {
 			}
 		}
 		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.SKYPIERCER) {
-			if (!(sourceentity instanceof Player _plrCldCheck28 && _plrCldCheck28.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.SKYPIERCER)))) {
+			if (!(sourceentity instanceof Player _plrCldCheck37 && _plrCldCheck37.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.SKYPIERCER)))) {
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
 						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.heaven_halberd")), SoundSource.PLAYERS, (float) 0.8,
@@ -121,7 +141,7 @@ public class ProccesPKMbyModProcedure {
 			}
 		}
 		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.ORCHID_MALEVOLENCE) {
-			if (!(sourceentity instanceof Player _plrCldCheck36 && _plrCldCheck36.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.ORCHID_MALEVOLENCE)))) {
+			if (!(sourceentity instanceof Player _plrCldCheck45 && _plrCldCheck45.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.ORCHID_MALEVOLENCE)))) {
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
 						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.orchid")), SoundSource.PLAYERS, (float) 0.8, (float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2));
@@ -145,7 +165,7 @@ public class ProccesPKMbyModProcedure {
 			}
 		}
 		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.BLOODTHORN) {
-			if (!(sourceentity instanceof Player _plrCldCheck47 && _plrCldCheck47.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.BLOODTHORN)))) {
+			if (!(sourceentity instanceof Player _plrCldCheck56 && _plrCldCheck56.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.BLOODTHORN)))) {
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
 						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.bloodthorn")), SoundSource.PLAYERS, (float) 0.8, (float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2));
@@ -169,7 +189,7 @@ public class ProccesPKMbyModProcedure {
 			}
 		}
 		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.ROD_OF_ATOS) {
-			if (!(sourceentity instanceof Player _plrCldCheck58 && _plrCldCheck58.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.ROD_OF_ATOS)))) {
+			if (!(sourceentity instanceof Player _plrCldCheck67 && _plrCldCheck67.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.ROD_OF_ATOS)))) {
 				if (world instanceof Level _level) {
 					if (!_level.isClientSide()) {
 						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.heaven_halberd")), SoundSource.PLAYERS, (float) 0.8,
@@ -188,7 +208,7 @@ public class ProccesPKMbyModProcedure {
 			}
 		}
 		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.EULS_SCEPTER) {
-			if (!(sourceentity instanceof Player _plrCldCheck67 && _plrCldCheck67.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.EULS_SCEPTER)))) {
+			if (!(sourceentity instanceof Player _plrCldCheck76 && _plrCldCheck76.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.EULS_SCEPTER)))) {
 				if (sourceentity instanceof Player _player)
 					_player.getCooldowns().addCooldown(new ItemStack(DotaModItems.EULS_SCEPTER), 240);
 				if (world instanceof Level _level) {
