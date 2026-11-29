@@ -110,5 +110,21 @@
         "stream": false
       }
     ]
+  },
+  "item.rod_of_atos": {
+    "sounds": [
+      {
+        "name": "dota:item.rod_of_atos",
+        "stream": false
+      }
+    ]
+  },
+  "item.euls_scepter": {
+    "sounds": [
+      {
+        "name": "dota:item.euls_scepter",
+        "stream": false
+      }
+    ]
   }
 }

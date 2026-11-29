@@ -67,6 +67,12 @@
   "item.dota.bloodthorn.description_0": "§9 RMB on target: after 5s, deals 20% of max health",
   "item.dota.radiance": "Radiance",
   "item.dota.radiance.description_0": "§9 RMB with item in hand: for 8s, deals magic damage to all entities within 8 blocks",
-  "subtitles.item.force_staff": "",
-  "item.dota.force_staff": "Force Staff"
+  "item.dota.force_staff": "Force Staff",
+  "item.dota.blade_of_alacrity": "Blade of Alacrity",
+  "item.dota.staff_of_wizardry": "Staff of Wizardry",
+  "item.dota.ogre_axe": "Ogre Axe",
+  "item.dota.rod_of_atos": "Rod of Atos",
+  "item.dota.force_staff.description_0": "§9 RMB with item in hand: knocks back",
+  "item.dota.rod_of_atos.description_0": "§9 RMB on target: immobilize for 6s",
+  "item.dota.euls_scepter": "Euls Scepter"
 }

@@ -67,9 +67,13 @@
   "item.dota.bloodthorn.description_0": "§9 ПКМ по цели: через 5 сек. наносит 20% от макс. здоровья",
   "item.dota.radiance": "Radiance",
   "item.dota.radiance.description_0": "§9 ПКМ с предметом в руке: 8 сек. наносит магический урон всем сущностям в радиусе 8 блоков",
-  "subtitles.item.force_staff": "",
   "item.dota.force_staff": "Force Staff",
   "item.dota.blade_of_alacrity": "Blade of Alacrity",
   "item.dota.staff_of_wizardry": "Staff of Wizardry",
-  "item.dota.ogre_axe": "Ogre Axe"
+  "item.dota.ogre_axe": "Ogre Axe",
+  "item.dota.rod_of_atos": "Rod of Atos",
+  "item.dota.force_staff.description_0": "§9 ПКМ с предметом в руке: отталкивает",
+  "item.dota.rod_of_atos.description_0": "§9 ПКМ по цели: обездвиживание на 6 сек.",
+  "item.dota.euls_scepter": "Euls Scepter",
+  "item.dota.euls_scepter.description_0": "§9 ПКМ по цели: подбрасывает вверх"
 }

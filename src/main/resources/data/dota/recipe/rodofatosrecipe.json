@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dota:staff_of_wizardry",
+    "dota:crystal_power",
+    "dota:crystal_glory"
+  ],
+  "result": {
+    "id": "dota:rod_of_atos",
+    "count": 1
+  }
+}

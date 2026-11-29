@@ -1845,6 +1845,58 @@
           "src/main/resources/data/dota/recipe/ogreaxerecipe.json"
         ]
       }
+    },
+    {
+      "name": "RodOfAtos",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rod_of_atos",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/item/RodOfAtosItem.java",
+          "src/main/resources/assets/dota/models/item/rod_of_atos.json",
+          "src/main/resources/assets/dota/items/rod_of_atos.json"
+        ]
+      }
+    },
+    {
+      "name": "Rodofatosrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "rodofatosrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/rodofatosrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "EulsScepter",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "euls_scepter",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/euls_scepter.json",
+          "src/main/java/com/f2d/dota/item/EulsScepterItem.java",
+          "src/main/resources/assets/dota/models/item/euls_scepter.json"
+        ]
+      }
+    },
+    {
+      "name": "Eulsscepterrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "eulsscepterrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/eulsscepterrecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -1960,6 +2012,22 @@
       ],
       "category": "player",
       "subtitle": ""
+    },
+    {
+      "name": "item.rod_of_atos",
+      "files": [
+        "item.rod_of_atos"
+      ],
+      "category": "player",
+      "subtitle": ""
+    },
+    {
+      "name": "item.euls_scepter",
+      "files": [
+        "item.euls_scepter"
+      ],
+      "category": "player",
+      "subtitle": ""
     }
   ],
   "tag_elements": {
@@ -2011,6 +2079,8 @@
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence"
     ],
     "ITEMS:minecraft:enchantable/durability": [
+      "~EulsScepter@CUSTOM:EulsScepter",
+      "~RodOfAtos@CUSTOM:RodOfAtos",
       "~ForceStaff@CUSTOM:ForceStaff",
       "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
     ]
@@ -2058,13 +2128,15 @@
       "Broadsword",
       "Claymore",
       "MithrilHammer",
+      "SacredRelic",
       "Javelin",
       "Quarterstaff",
       "OblivionStaff",
+      "RodOfAtos",
       "OrchidMalevolence",
+      "EulsScepter",
       "ForceStaff",
-      "TalismanOfEvasion",
-      "SacredRelic"
+      "TalismanOfEvasion"
     ]
   },
   "language_map": {
@@ -2137,11 +2209,15 @@
       "item.dota.bloodthorn.description_0": "§9 RMB on target: after 5s, deals 20% of max health",
       "item.dota.radiance": "Radiance",
       "item.dota.radiance.description_0": "§9 RMB with item in hand: for 8s, deals magic damage to all entities within 8 blocks",
-      "subtitles.item.force_staff": "",
       "item.dota.force_staff": "Force Staff",
       "item.dota.blade_of_alacrity": "Blade of Alacrity",
       "item.dota.staff_of_wizardry": "Staff of Wizardry",
-      "item.dota.ogre_axe": "Ogre Axe"
+      "item.dota.ogre_axe": "Ogre Axe",
+      "item.dota.rod_of_atos": "Rod of Atos",
+      "item.dota.force_staff.description_0": "§9 RMB with item in hand: knocks back",
+      "item.dota.rod_of_atos.description_0": "§9 RMB on target: immobilize for 6s",
+      "item.dota.euls_scepter": "Euls Scepter",
+      "item.dota.euls_scepter.description_0": "§9 RMB on target: launches upward"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -2212,11 +2288,15 @@
       "item.dota.bloodthorn.description_0": "§9 ПКМ по цели: через 5 сек. наносит 20% от макс. здоровья",
       "item.dota.radiance": "Radiance",
       "item.dota.radiance.description_0": "§9 ПКМ с предметом в руке: 8 сек. наносит магический урон всем сущностям в радиусе 8 блоков",
-      "subtitles.item.force_staff": "",
       "item.dota.force_staff": "Force Staff",
       "item.dota.blade_of_alacrity": "Blade of Alacrity",
       "item.dota.staff_of_wizardry": "Staff of Wizardry",
-      "item.dota.ogre_axe": "Ogre Axe"
+      "item.dota.ogre_axe": "Ogre Axe",
+      "item.dota.rod_of_atos": "Rod of Atos",
+      "item.dota.force_staff.description_0": "§9 ПКМ с предметом в руке: отталкивает",
+      "item.dota.rod_of_atos.description_0": "§9 ПКМ по цели: обездвиживание на 6 сек.",
+      "item.dota.euls_scepter": "Euls Scepter",
+      "item.dota.euls_scepter.description_0": "§9 ПКМ по цели: подбрасывает вверх"
     }
   },
   "metadata": {

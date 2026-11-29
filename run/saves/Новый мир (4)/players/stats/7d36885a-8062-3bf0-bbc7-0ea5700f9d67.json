@@ -1,0 +1,27 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 2623,
+      "minecraft:time_since_rest": 1596,
+      "minecraft:fall_one_cm": 325,
+      "minecraft:walk_one_cm": 2358,
+      "minecraft:total_world_time": 1604,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 12904,
+      "minecraft:play_time": 1596,
+      "minecraft:damage_dealt": 10,
+      "minecraft:jump": 40,
+      "minecraft:time_since_death": 1596
+    },
+    "minecraft:used": {
+      "minecraft:creeper_spawn_egg": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:dandelion": 1,
+      "minecraft:wildflowers": 2,
+      "minecraft:gunpowder": 2,
+      "minecraft:azure_bluet": 3
+    }
+  },
+  "DataVersion": 5023
+}

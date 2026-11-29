@@ -1,16 +1,11 @@
 {
-  "type": "minecraft:crafting_shaped",
+  "type": "minecraft:crafting_shapeless",
   "category": "misc",
-  "pattern": [
-    "ab",
-    "ca",
-    "c "
+  "ingredients": [
+    "dota:staff_of_wizardry",
+    "minecraft:emerald",
+    "dota:crystal_intelligence"
   ],
-  "key": {
-    "a": "dota:crystal_intelligence",
-    "b": "minecraft:emerald",
-    "c": "minecraft:stick"
-  },
   "result": {
     "id": "dota:force_staff",
     "count": 1

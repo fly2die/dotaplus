@@ -6,6 +6,7 @@ import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.entity.player.Player;
+import net.minecraft.world.entity.Mob;
 import net.minecraft.world.entity.LivingEntity;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.effect.MobEffects;
@@ -164,6 +165,86 @@ public class ProccesPKMbyModProcedure {
 									(float) ((entity instanceof LivingEntity _livEnt ? _livEnt.getMaxHealth() : -1) / 5d));
 						}
 					}
+				});
+			}
+		}
+		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.ROD_OF_ATOS) {
+			if (!(sourceentity instanceof Player _plrCldCheck58 && _plrCldCheck58.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.ROD_OF_ATOS)))) {
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.heaven_halberd")), SoundSource.PLAYERS, (float) 0.8,
+								(float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2));
+					} else {
+						_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.heaven_halberd")), SoundSource.PLAYERS, (float) 0.8, (float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2), false);
+					}
+				}
+				if (world instanceof ServerLevel _level)
+					_level.sendParticles(ParticleTypes.INFESTED, x, (y + 1), z, 8, 0.5, 1, 0.5, 0.1);
+				if (sourceentity instanceof Player _player)
+					_player.getCooldowns().addCooldown(new ItemStack(DotaModItems.ROD_OF_ATOS), 200);
+				entity.makeStuckInBlock(Blocks.AIR.defaultBlockState(), new Vec3(0.25, 0.05, 0.25));
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 120, 10));
+			}
+		}
+		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.EULS_SCEPTER) {
+			if (!(sourceentity instanceof Player _plrCldCheck67 && _plrCldCheck67.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.EULS_SCEPTER)))) {
+				if (sourceentity instanceof Player _player)
+					_player.getCooldowns().addCooldown(new ItemStack(DotaModItems.EULS_SCEPTER), 240);
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(entity.getX(), entity.getY(), entity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.euls_scepter")), SoundSource.PLAYERS, (float) 0.8,
+								(float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2));
+					} else {
+						_level.playLocalSound((entity.getX()), (entity.getY()), (entity.getZ()), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.euls_scepter")), SoundSource.PLAYERS, (float) 0.8,
+								(float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2), false);
+					}
+				}
+				if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+					_entity.addEffect(new MobEffectInstance(MobEffects.SLOWNESS, 50, 10));
+				if (entity instanceof Mob _entity)
+					_entity.getNavigation().stop();
+				entity.push(0, 0.9, 0);
+				if (world instanceof ServerLevel _level)
+					_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() + 0), (entity.getZ()), 2, 0.5, 1, 0.5, 0);
+				DotaMod.queueServerWork(10, () -> {
+					entity.push(0, 0.5, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() + 0), (entity.getZ()), 9, 0.5, 1, 0.5, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() - 1), (entity.getZ()), 7, 0.5, 1, 0.5, 0);
+				});
+				DotaMod.queueServerWork(20, () -> {
+					entity.push(0, 0.7, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() + 0), (entity.getZ()), 9, 0.5, 1, 0.5, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() - 1), (entity.getZ()), 7, 0.5, 1, 0.5, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() - 2), (entity.getZ()), 5, 0.5, 1, 0.5, 0);
+				});
+				DotaMod.queueServerWork(30, () -> {
+					entity.push(0, 0.7, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() + 0), (entity.getZ()), 9, 0.5, 1, 0.5, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() - 1), (entity.getZ()), 7, 0.5, 1, 0.5, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() - 2), (entity.getZ()), 5, 0.5, 1, 0.5, 0);
+				});
+				DotaMod.queueServerWork(40, () -> {
+					entity.push(0, 0.7, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() + 0), (entity.getZ()), 9, 0.5, 1, 0.5, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() - 1), (entity.getZ()), 7, 0.5, 1, 0.5, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() - 2), (entity.getZ()), 5, 0.5, 1, 0.5, 0);
+				});
+				DotaMod.queueServerWork(50, () -> {
+					entity.push(0, 0.7, 0);
+					if (world instanceof ServerLevel _level)
+						_level.sendParticles(ParticleTypes.CLOUD, (entity.getX()), (entity.getY() + 0), (entity.getZ()), 2, 0.5, 1, 0.5, 0);
 				});
 			}
 		}

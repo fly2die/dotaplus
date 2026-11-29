@@ -1,0 +1,6 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "dota:item/blade_of_alacrity"
+  }
+}

@@ -2,12 +2,12 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "pattern": [
-    "a",
-    "b"
+    "abc"
   ],
   "key": {
-    "a": "dota:crystal_agility",
-    "b": "minecraft:iron_sword"
+    "a": "dota:blade_of_alacrity",
+    "b": "dota:crystal_intelligence",
+    "c": "dota:crystal_glory"
   },
   "result": {
     "id": "dota:diffusal_blade",

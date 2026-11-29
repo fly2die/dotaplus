@@ -65,6 +65,8 @@ public class DotaModItems {
 	public static Item BLADE_OF_ALACRITY;
 	public static Item STAFF_OF_WIZARDRY;
 	public static Item OGRE_AXE;
+	public static Item ROD_OF_ATOS;
+	public static Item EULS_SCEPTER;
 
 	public static void load() {
 		BATTLE_FURY = register("battle_fury", BattleFuryItem::new);
@@ -114,6 +116,8 @@ public class DotaModItems {
 		BLADE_OF_ALACRITY = register("blade_of_alacrity", BladeOfAlacrityItem::new);
 		STAFF_OF_WIZARDRY = register("staff_of_wizardry", StaffOfWizardryItem::new);
 		OGRE_AXE = register("ogre_axe", OgreAxeItem::new);
+		ROD_OF_ATOS = register("rod_of_atos", RodOfAtosItem::new);
+		EULS_SCEPTER = register("euls_scepter", EulsScepterItem::new);
 	}
 
 	// Start of user code block custom items

@@ -30,7 +30,9 @@
     "damageVsEntity": 4.0,
     "attackSpeed": 1.2,
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "§9 RMB with item in hand: knocks back"
+      ]
     },
     "glowCondition": {
       "fixedValue": false

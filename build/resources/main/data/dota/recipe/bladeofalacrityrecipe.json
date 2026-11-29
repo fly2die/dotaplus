@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": "dota:crystal_agility"
+  },
+  "result": {
+    "id": "dota:blade_of_alacrity",
+    "count": 1
+  }
+}

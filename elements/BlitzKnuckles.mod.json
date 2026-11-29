@@ -4,7 +4,7 @@
   "definition": {
     "renderType": 0,
     "texture": "blitz_knuckles",
-    "customModelName": "Normal",
+    "customModelName": "Tool",
     "guiTexture": "",
     "customProperties": {},
     "states": [],
@@ -14,7 +14,7 @@
     "creativeTabs": [
       "CUSTOM:CreativeTabDota"
     ],
-    "stackSize": 64,
+    "stackSize": 1,
     "enchantability": 0,
     "useDuration": 0,
     "toolType": 1.0,
