@@ -24,6 +24,7 @@ public class DotaModSounds {
 	public static SoundEvent ITEM_BLOODTHORN;
 	public static SoundEvent ITEM_ORCHID;
 	public static SoundEvent ITEM_RADIANCE;
+	public static SoundEvent ITEM_FORCE_STAFF;
 
 	public static void load() {
 		ITEM_ABYSSAL_BLADE = register("item.abyssal_blade", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.abyssal_blade")));
@@ -39,6 +40,7 @@ public class DotaModSounds {
 		ITEM_BLOODTHORN = register("item.bloodthorn", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.bloodthorn")));
 		ITEM_ORCHID = register("item.orchid", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.orchid")));
 		ITEM_RADIANCE = register("item.radiance", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.radiance")));
+		ITEM_FORCE_STAFF = register("item.force_staff", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.force_staff")));
 	}
 
 	private static SoundEvent register(String registryname, SoundEvent element) {

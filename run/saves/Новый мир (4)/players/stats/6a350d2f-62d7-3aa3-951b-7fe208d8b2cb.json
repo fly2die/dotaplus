@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:spider_eye": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 9975,
+      "minecraft:time_since_rest": 2137,
+      "minecraft:walk_one_cm": 2568,
+      "minecraft:total_world_time": 2181,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 25314,
+      "minecraft:mob_kills": 1,
+      "minecraft:sneak_time": 18,
+      "minecraft:play_time": 2137,
+      "minecraft:damage_dealt": 107,
+      "minecraft:jump": 59,
+      "minecraft:time_since_death": 2137
+    },
+    "minecraft:killed": {
+      "minecraft:spider": 1
+    }
+  },
+  "DataVersion": 5023
+}

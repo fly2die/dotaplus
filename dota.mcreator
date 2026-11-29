@@ -1703,6 +1703,148 @@
           "src/main/resources/data/dota/recipe/radiancerecipe.json"
         ]
       }
+    },
+    {
+      "name": "ForceStaff",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "force_staff",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/item/ForceStaffItem.java",
+          "src/main/resources/assets/dota/models/item/force_staff.json",
+          "src/main/resources/assets/dota/items/force_staff.json"
+        ]
+      }
+    },
+    {
+      "name": "ForceStaffPr",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "force_staff_pr",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/ForceStaffPrProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Forcestaffrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "forcestaffrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/forcestaffrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BladeOfAlacrity",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blade_of_alacrity",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/item/BladeOfAlacrityItem.java",
+          "src/main/resources/assets/dota/items/blade_of_alacrity.json",
+          "src/main/resources/assets/dota/models/item/blade_of_alacrity.json"
+        ]
+      }
+    },
+    {
+      "name": "Bladeofalacrityrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bladeofalacrityrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/bladeofalacrityrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "StaffOfWizardry",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "staff_of_wizardry",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/item/StaffOfWizardryItem.java",
+          "src/main/resources/assets/dota/items/staff_of_wizardry.json",
+          "src/main/resources/assets/dota/models/item/staff_of_wizardry.json"
+        ]
+      }
+    },
+    {
+      "name": "Staffofwizardryrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "staffofwizardryrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/staffofwizardryrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "OgreAxe",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ogre_axe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/ogre_axe.json",
+          "src/main/java/com/f2d/dota/item/OgreAxeItem.java",
+          "src/main/resources/assets/dota/models/item/ogre_axe.json"
+        ]
+      }
+    },
+    {
+      "name": "Ogreaxerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ogreaxerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/ogreaxerecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -1810,6 +1952,14 @@
       ],
       "category": "player",
       "subtitle": ""
+    },
+    {
+      "name": "item.force_staff",
+      "files": [
+        "item.force_staff"
+      ],
+      "category": "player",
+      "subtitle": ""
     }
   ],
   "tag_elements": {
@@ -1861,6 +2011,7 @@
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence"
     ],
     "ITEMS:minecraft:enchantable/durability": [
+      "~ForceStaff@CUSTOM:ForceStaff",
       "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
     ]
   },
@@ -1888,11 +2039,14 @@
       "SkullBasher",
       "Skypiercer",
       "WitchBlade",
-      "CrystalAgility",
       "CrystalAlmighty",
       "CrystalGlory",
+      "CrystalAgility",
+      "BladeOfAlacrity",
       "CrystalIntelligence",
+      "StaffOfWizardry",
       "CrystalPower",
+      "OgreAxe",
       "DeepslateCrystalAgilitya",
       "DeepslateCrystalAlmighty",
       "DeepslateCrystalGlory",
@@ -1908,6 +2062,7 @@
       "Quarterstaff",
       "OblivionStaff",
       "OrchidMalevolence",
+      "ForceStaff",
       "TalismanOfEvasion",
       "SacredRelic"
     ]
@@ -1981,7 +2136,12 @@
       "item.dota.orchid_malevolence.description_0": "§9 RMB on target: after 5s, deals 16% of max health",
       "item.dota.bloodthorn.description_0": "§9 RMB on target: after 5s, deals 20% of max health",
       "item.dota.radiance": "Radiance",
-      "item.dota.radiance.description_0": "§9 RMB with item in hand: for 8s, deals magic damage to all entities within 8 blocks"
+      "item.dota.radiance.description_0": "§9 RMB with item in hand: for 8s, deals magic damage to all entities within 8 blocks",
+      "subtitles.item.force_staff": "",
+      "item.dota.force_staff": "Force Staff",
+      "item.dota.blade_of_alacrity": "Blade of Alacrity",
+      "item.dota.staff_of_wizardry": "Staff of Wizardry",
+      "item.dota.ogre_axe": "Ogre Axe"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -2051,7 +2211,12 @@
       "item.dota.orchid_malevolence.description_0": "§9 ПКМ по цели: через 5 сек. наносит 16% от макс. здоровья",
       "item.dota.bloodthorn.description_0": "§9 ПКМ по цели: через 5 сек. наносит 20% от макс. здоровья",
       "item.dota.radiance": "Radiance",
-      "item.dota.radiance.description_0": "§9 ПКМ с предметом в руке: 8 сек. наносит магический урон всем сущностям в радиусе 8 блоков"
+      "item.dota.radiance.description_0": "§9 ПКМ с предметом в руке: 8 сек. наносит магический урон всем сущностям в радиусе 8 блоков",
+      "subtitles.item.force_staff": "",
+      "item.dota.force_staff": "Force Staff",
+      "item.dota.blade_of_alacrity": "Blade of Alacrity",
+      "item.dota.staff_of_wizardry": "Staff of Wizardry",
+      "item.dota.ogre_axe": "Ogre Axe"
     }
   },
   "metadata": {
@@ -2092,7 +2257,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "1.7.2",
+    "version": "1.8.4",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",

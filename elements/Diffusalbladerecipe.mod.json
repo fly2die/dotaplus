@@ -12,12 +12,12 @@
     "craftingBookCategory": "MISC",
     "recipeShapeless": false,
     "recipeSlots": [
-      "CUSTOM:CrystalAgility",
       "",
       "",
-      "Items.IRON_SWORD",
       "",
-      "",
+      "CUSTOM:BladeOfAlacrity",
+      "CUSTOM:CrystalIntelligence",
+      "CUSTOM:CrystalGlory",
       "",
       "",
       ""

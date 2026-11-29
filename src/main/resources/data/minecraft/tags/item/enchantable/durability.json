@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "dota:force_staff",
     "dota:orchid_malevolence"
   ]
 }

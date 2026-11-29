@@ -66,5 +66,7 @@
   "item.dota.orchid_malevolence.description_0": "§9 RMB on target: after 5s, deals 16% of max health",
   "item.dota.bloodthorn.description_0": "§9 RMB on target: after 5s, deals 20% of max health",
   "item.dota.radiance": "Radiance",
-  "item.dota.radiance.description_0": "§9 RMB with item in hand: for 8s, deals magic damage to all entities within 8 blocks"
+  "item.dota.radiance.description_0": "§9 RMB with item in hand: for 8s, deals magic damage to all entities within 8 blocks",
+  "subtitles.item.force_staff": "",
+  "item.dota.force_staff": "Force Staff"
 }

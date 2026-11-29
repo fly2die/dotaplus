@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a",
+    "a",
+    "a"
+  ],
+  "key": {
+    "a": "dota:crystal_power"
+  },
+  "result": {
+    "id": "dota:ogre_axe",
+    "count": 1
+  }
+}

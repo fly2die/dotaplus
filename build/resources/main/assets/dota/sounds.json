@@ -102,5 +102,13 @@
         "stream": false
       }
     ]
+  },
+  "item.force_staff": {
+    "sounds": [
+      {
+        "name": "dota:item.force_staff",
+        "stream": false
+      }
+    ]
   }
 }

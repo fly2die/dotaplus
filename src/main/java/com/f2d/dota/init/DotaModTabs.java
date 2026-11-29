@@ -63,6 +63,10 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.ORCHID_MALEVOLENCE);
 					tabData.accept(DotaModItems.TALISMAN_OF_EVASION);
 					tabData.accept(DotaModItems.SACRED_RELIC);
+					tabData.accept(DotaModItems.FORCE_STAFF);
+					tabData.accept(DotaModItems.BLADE_OF_ALACRITY);
+					tabData.accept(DotaModItems.STAFF_OF_WIZARDRY);
+					tabData.accept(DotaModItems.OGRE_AXE);
 				}).build());
 	}
 }

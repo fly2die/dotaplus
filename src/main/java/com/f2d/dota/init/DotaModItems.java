@@ -61,6 +61,10 @@ public class DotaModItems {
 	public static Item ORCHID_MALEVOLENCE;
 	public static Item BLOODTHORN;
 	public static Item RADIANCE;
+	public static Item FORCE_STAFF;
+	public static Item BLADE_OF_ALACRITY;
+	public static Item STAFF_OF_WIZARDRY;
+	public static Item OGRE_AXE;
 
 	public static void load() {
 		BATTLE_FURY = register("battle_fury", BattleFuryItem::new);
@@ -106,6 +110,10 @@ public class DotaModItems {
 		ORCHID_MALEVOLENCE = register("orchid_malevolence", OrchidMalevolenceItem::new);
 		BLOODTHORN = register("bloodthorn", BloodthornItem::new);
 		RADIANCE = register("radiance", RadianceItem::new);
+		FORCE_STAFF = register("force_staff", ForceStaffItem::new);
+		BLADE_OF_ALACRITY = register("blade_of_alacrity", BladeOfAlacrityItem::new);
+		STAFF_OF_WIZARDRY = register("staff_of_wizardry", StaffOfWizardryItem::new);
+		OGRE_AXE = register("ogre_axe", OgreAxeItem::new);
 	}
 
 	// Start of user code block custom items

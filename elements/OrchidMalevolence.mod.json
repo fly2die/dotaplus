@@ -4,7 +4,7 @@
   "definition": {
     "renderType": 0,
     "texture": "orchid_malevolence",
-    "customModelName": "Normal",
+    "customModelName": "Tool",
     "guiTexture": "",
     "customProperties": {},
     "states": [],
