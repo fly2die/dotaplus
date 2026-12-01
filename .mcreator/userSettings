@@ -10,7 +10,8 @@
   "leftDockState": {
     "dockSizes": {
       "project_browser": 170,
-      "local_history": 407
+      "local_history": 407,
+      "plugins": 280
     }
   },
   "rightDockState": {

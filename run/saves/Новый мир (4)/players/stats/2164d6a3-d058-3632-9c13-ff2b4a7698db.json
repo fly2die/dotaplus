@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:vindicator": 1
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 4671,
+      "minecraft:time_since_rest": 1468,
+      "minecraft:walk_one_cm": 5438,
+      "minecraft:total_world_time": 1554,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 17039,
+      "minecraft:mob_kills": 1,
+      "minecraft:play_time": 1468,
+      "minecraft:damage_dealt": 10,
+      "minecraft:jump": 62,
+      "minecraft:time_since_death": 1468
+    }
+  },
+  "DataVersion": 5023
+}
