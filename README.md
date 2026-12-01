@@ -11,6 +11,7 @@
 | Demon Edge      | 5     | 600       | sword | 9,8  | 1,2      | -      | нечастая |
 | Desolator       | 10    | 1100      | sword | 13,3 | 1,2      | +      | редкая   |
 | Diffusal Blade  | 15    | 800       | sword | 6,6  | 1,4      | +      | редкая   |
+| Disperser       | 15    | 1200      | sword | 12   | 2        | +      | редкая   |
 | Divine Rapier   | 2     | 780       | sword | 26   | 1,2      | +      | эпик     |
 | Echo Sabre      | 12    | 1100      | sword | 6,9  | 1,2      | +      | редкая   |
 | Falcone Blade   | 15    | 700       | sword | 7    | 1,2      | +      | редкая   |
