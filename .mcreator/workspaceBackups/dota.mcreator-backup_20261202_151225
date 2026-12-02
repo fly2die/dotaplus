@@ -2058,53 +2058,60 @@
     }
   ],
   "tag_elements": {
-    "ITEMS:minecraft:swords": [
-      "~Disperser@CUSTOM:Disperser",
-      "~Radiance@CUSTOM:Radiance",
-      "~Bloodthorn@CUSTOM:Bloodthorn",
-      "~WitchBlade@CUSTOM:WitchBlade",
-      "~SilverEdge@CUSTOM:SilverEdge",
-      "~ShadowBlade@CUSTOM:ShadowBlade",
-      "~Satanic@CUSTOM:Satanic",
-      "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
-      "~Skypiercer@CUSTOM:Skypiercer",
-      "~HeavensHalberd@CUSTOM:HeavensHalberd",
-      "~FalconeBlade@CUSTOM:FalconeBlade",
-      "~EchoSabre@CUSTOM:EchoSabre",
-      "~DivineRapier@CUSTOM:DivineRapier",
-      "~DiffusalBlade@CUSTOM:DiffusalBlade",
-      "~Desolator@CUSTOM:Desolator",
-      "~Crystalys@CUSTOM:Crystalys",
-      "~Butterfly@CUSTOM:Butterfly",
-      "~SkullBasher@CUSTOM:SkullBasher",
-      "~AbyssalBlade@CUSTOM:AbyssalBlade",
-      "~Quarterstaff@CUSTOM:Quarterstaff",
-      "~SacredRelic@CUSTOM:SacredRelic",
-      "~MithrilHammer@CUSTOM:MithrilHammer",
-      "~DemonEdge@CUSTOM:DemonEdge",
-      "~Claymore@CUSTOM:Claymore",
-      "~Broadsword@CUSTOM:Broadsword",
-      "~BladesAttack@CUSTOM:BladesAttack",
-      "~Javelin@CUSTOM:Javelin"
-    ],
     "ITEMS:minecraft:axes": [
       "~QuellingAxe@CUSTOM:QuellingAxe",
       "~Parasma@CUSTOM:Parasma",
       "~BattleFury@CUSTOM:BattleFury"
     ],
+    "ITEMS:minecraft:swords": [
+      "~Disperser@CUSTOM:Disperser",
+      "~Radiance@CUSTOM:Radiance",
+      "~Bloodthorn@CUSTOM:Bloodthorn",
+      "~Skypiercer@CUSTOM:Skypiercer",
+      "~Quarterstaff@CUSTOM:Quarterstaff",
+      "~SkullBasher@CUSTOM:SkullBasher",
+      "~MithrilHammer@CUSTOM:MithrilHammer",
+      "~SacredRelic@CUSTOM:SacredRelic",
+      "~BladesAttack@CUSTOM:BladesAttack",
+      "~Claymore@CUSTOM:Claymore",
+      "~Broadsword@CUSTOM:Broadsword",
+      "~Javelin@CUSTOM:Javelin",
+      "~DemonEdge@CUSTOM:DemonEdge",
+      "~ShadowBlade@CUSTOM:ShadowBlade",
+      "~HeavensHalberd@CUSTOM:HeavensHalberd",
+      "~DiffusalBlade@CUSTOM:DiffusalBlade",
+      "~SilverEdge@CUSTOM:SilverEdge",
+      "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
+      "~Crystalys@CUSTOM:Crystalys",
+      "~WitchBlade@CUSTOM:WitchBlade",
+      "~FalconeBlade@CUSTOM:FalconeBlade",
+      "~EchoSabre@CUSTOM:EchoSabre",
+      "~AbyssalBlade@CUSTOM:AbyssalBlade",
+      "~Satanic@CUSTOM:Satanic",
+      "~DivineRapier@CUSTOM:DivineRapier",
+      "~Desolator@CUSTOM:Desolator",
+      "~Butterfly@CUSTOM:Butterfly"
+    ],
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
-      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
-      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory"
+      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
+      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
+      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
-      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
-      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory"
+      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
+      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
+      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
+    ],
+    "BLOCKS:minecraft:blocks_motion": [
+      "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
+      "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
+      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
+      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
+      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
     ],
     "ITEMS:minecraft:enchantable/durability": [
       "~EulsScepter@CUSTOM:EulsScepter",
@@ -2212,7 +2219,7 @@
       "item.dota.abyssal_blade.description_1": "§9 RMB on target: immobilize and disarm for 3s",
       "item.dota.skull_basher.description_0": "§2 20% chance to root the target for 1s",
       "item.dota.battle_fury.description_0": "§2 Passively deals area damage",
-      "item.dota.butterfly.description_0": "§9 RMB with item in hand: Speed II for 8s",
+      "item.dota.butterfly.description_0": "§9 RMB with item in hand: Speed I for 8s",
       "item.dota.crystalys.description_0": "§2 25% chance to deal 5 bonus damage",
       "item.dota.desolator.description_0": "§2 +4 magic damage",
       "item.dota.diffusal_blade.description_0": "§9 RMB on target: Slowness II for 5s",
@@ -2339,13 +2346,12 @@
       "src/main/java/com/f2d/dota/mixin/ServerPlayerMixin.java",
       "src/main/java/com/f2d/dota/init/DotaModItems.java",
       "src/main/java/com/f2d/dota/init/DotaModBlocks.java",
-      "src/main/java/com/f2d/dota/init/DotaModFeatures.java",
+      "src/main/resources/META-INF/dota.classtweaker",
       "src/main/java/com/f2d/dota/event/ItemEvents.java",
       "src/main/resources/dota.mixins.json",
       "src/main/java/com/f2d/dota/mixin/BoneMealItemMixin.java",
       "src/main/resources/fabric.mod.json",
       "src/main/java/com/f2d/dota/init/DotaModSounds.java",
-      "src/main/resources/META-INF/dota.classtweaker",
       "src/main/resources/assets/dota/sounds.json",
       "src/main/java/com/f2d/dota/event/LivingEntityEvents.java",
       "src/main/java/com/f2d/dota/mixin/CommandsMixin.java",
@@ -2370,7 +2376,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "1.9.0",
+    "version": "1.9.2",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",
@@ -2386,5 +2392,5 @@
     "credits": "https://github.com/fly2die/dotaplus",
     "modElementsPackage": "com.f2d.dota"
   },
-  "mcreatorVersion": 202600341718
+  "mcreatorVersion": 202600348716
 }
