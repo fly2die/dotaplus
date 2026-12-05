@@ -12,9 +12,12 @@
     "CommandsMixin",
     "ExperienceOrbMixin",
     "RepairItemRecipeMixin",
-    "ServerPlayerMixin"
+    "ServerPlayerMixin",
+    "PiglinAiMixin"
   ],
-  "client": [],
+  "client": [
+    "EquipmentLayerRendererMixin"
+  ],
   "injectors": {
     "defaultRequire": 1
   },

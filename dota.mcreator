@@ -1924,6 +1924,177 @@
           "src/main/resources/data/dota/recipe/disperserrecipe.json"
         ]
       }
+    },
+    {
+      "name": "Chainmaildota",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chainmaildota",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/equipment/chainmaildota.json",
+          "src/main/resources/assets/dota/items/chainmaildota_boots.json",
+          "src/main/resources/assets/dota/items/chainmaildota_chestplate.json",
+          "src/main/java/com/f2d/dota/item/ChainmaildotaItem.java",
+          "src/main/resources/assets/dota/items/chainmaildota_leggings.json",
+          "src/main/resources/assets/dota/models/item/chainmaildota_chestplate.json",
+          "src/main/resources/assets/dota/items/chainmaildota_helmet.json",
+          "src/main/java/com/f2d/dota/client/renderer/item/ChainmaildotaArmor.java"
+        ]
+      }
+    },
+    {
+      "name": "Chainmaildotarecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "chainmaildotarecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/chainmaildotarecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Splintmail",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "splintmail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/models/item/splintmail_chestplate.json",
+          "src/main/resources/assets/dota/equipment/splintmail.json",
+          "src/main/resources/assets/dota/items/splintmail_helmet.json",
+          "src/main/java/com/f2d/dota/item/SplintmailItem.java",
+          "src/main/resources/assets/dota/items/splintmail_leggings.json",
+          "src/main/resources/assets/dota/items/splintmail_chestplate.json",
+          "src/main/java/com/f2d/dota/client/renderer/item/SplintmailArmor.java",
+          "src/main/resources/assets/dota/items/splintmail_boots.json"
+        ]
+      }
+    },
+    {
+      "name": "Splintmailrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "splintmailrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/splintmailrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BladeMail",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blade_mail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/blade_mail_helmet.json",
+          "src/main/resources/assets/dota/equipment/blade_mail.json",
+          "src/main/resources/assets/dota/models/item/blade_mail_chestplate.json",
+          "src/main/resources/assets/dota/items/blade_mail_leggings.json",
+          "src/main/java/com/f2d/dota/item/BladeMailItem.java",
+          "src/main/resources/assets/dota/items/blade_mail_boots.json",
+          "src/main/java/com/f2d/dota/client/renderer/item/BladeMailArmor.java",
+          "src/main/resources/assets/dota/items/blade_mail_chestplate.json"
+        ]
+      }
+    },
+    {
+      "name": "Blademailrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blademailrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/blademailrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BladeMailTik",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blade_mail_tik",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/BladeMailTikProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "AssaultCuirassTik",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assault_cuirass_tik",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/AssaultCuirassTikProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "AssaultCuirass",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assault_cuirass",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/assault_cuirass_leggings.json",
+          "src/main/java/com/f2d/dota/item/AssaultCuirassItem.java",
+          "src/main/resources/assets/dota/items/assault_cuirass_boots.json",
+          "src/main/resources/assets/dota/equipment/assault_cuirass.json",
+          "src/main/resources/assets/dota/models/item/assault_cuirass_chestplate.json",
+          "src/main/resources/assets/dota/items/assault_cuirass_helmet.json",
+          "src/main/java/com/f2d/dota/client/renderer/item/AssaultCuirassArmor.java",
+          "src/main/resources/assets/dota/items/assault_cuirass_chestplate.json"
+        ]
+      }
+    },
+    {
+      "name": "Platemail",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "platemail",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/platemail_chestplate.json",
+          "src/main/resources/assets/dota/equipment/platemail.json",
+          "src/main/java/com/f2d/dota/item/PlatemailItem.java",
+          "src/main/resources/assets/dota/items/platemail_leggings.json",
+          "src/main/resources/assets/dota/models/item/platemail_chestplate.json",
+          "src/main/resources/assets/dota/items/platemail_boots.json",
+          "src/main/java/com/f2d/dota/client/renderer/item/PlatemailArmor.java",
+          "src/main/resources/assets/dota/items/platemail_helmet.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2118,6 +2289,19 @@
       "~RodOfAtos@CUSTOM:RodOfAtos",
       "~ForceStaff@CUSTOM:ForceStaff",
       "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
+    ],
+    "ITEMS:dota:chainmaildota_repair_items": [
+      "~Chainmaildota@Items.IRON_INGOT"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~Platemail@CUSTOM:Platemail.body",
+      "~AssaultCuirass@CUSTOM:AssaultCuirass.body",
+      "~BladeMail@CUSTOM:BladeMail.body",
+      "~Splintmail@CUSTOM:Splintmail.body",
+      "~Chainmaildota@CUSTOM:Chainmaildota.body"
+    ],
+    "ITEMS:dota:splintmail_repair_items": [
+      "~Splintmail@Items.IRON_INGOT"
     ]
   },
   "tab_element_order": {
@@ -2172,7 +2356,12 @@
       "OrchidMalevolence",
       "EulsScepter",
       "ForceStaff",
-      "TalismanOfEvasion"
+      "TalismanOfEvasion",
+      "Chainmaildota",
+      "Splintmail",
+      "BladeMail",
+      "AssaultCuirass",
+      "Platemail"
     ]
   },
   "language_map": {
@@ -2255,7 +2444,14 @@
       "item.dota.euls_scepter": "Euls Scepter",
       "item.dota.euls_scepter.description_0": "§9 RMB on target: launches upward",
       "item.dota.disperser": "Disperser",
-      "item.dota.disperser.description_0": "§9 RMB on target: Slowness II on target for 5s, Speed I on self"
+      "item.dota.disperser.description_0": "§9 RMB on target: Slowness II on target for 5s, Speed I on self",
+      "item.dota.chainmaildota_chestplate": "Chainmail",
+      "item.dota.splintmail_chestplate": "Splintmail",
+      "item.dota.blade_mail_chestplate": "Blade Mail",
+      "item.dota.blade_mail_chestplate.description_0": "§2 Applies Thorns VII",
+      "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
+      "item.dota.assault_cuirass_chestplate.description_0": "§2 Applies Resistance III",
+      "item.dota.platemail_chestplate": "Platemail"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -2336,12 +2532,22 @@
       "item.dota.euls_scepter": "Euls Scepter",
       "item.dota.euls_scepter.description_0": "§9 ПКМ по цели: подбрасывает вверх",
       "item.dota.disperser": "Disperser",
-      "item.dota.disperser.description_0": "§9 ПКМ по цели: замедление II цели на 5 сек., скорость I себе"
+      "item.dota.disperser.description_0": "§9 ПКМ по цели: замедление II цели на 5 сек., скорость I себе",
+      "item.dota.chainmaildota_chestplate": "Chainmail",
+      "item.dota.splintmail_chestplate": "Splintmail",
+      "item.dota.blade_mail_chestplate": "Blade Mail",
+      "item.dota.blade_mail_chestplate.description_0": "§2 Накладывает шипы VII",
+      "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
+      "item.dota.assault_cuirass_chestplate.description_0": "§2 Накладывает сопротивление III",
+      "item.dota.platemail_chestplate": "Platemail"
     }
   },
   "metadata": {
     "files": [
       "src/main/java/com/f2d/dota/init/DotaModProcedures.java",
+      "src/main/java/com/f2d/dota/mixin/EquipmentLayerRendererMixin.java",
+      "src/main/java/com/f2d/dota/mixin/PiglinAiMixin.java",
+      "src/main/java/com/f2d/dota/init/DotaModArmorModels.java",
       "src/main/java/com/f2d/dota/mixin/RepairItemRecipeMixin.java",
       "src/main/java/com/f2d/dota/mixin/ServerPlayerMixin.java",
       "src/main/java/com/f2d/dota/init/DotaModItems.java",

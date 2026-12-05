@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "dota:splintmail_chestplate",
+    "dota:chainmaildota_chestplate",
+    "dota:assault_cuirass_chestplate",
+    "dota:blade_mail_chestplate"
+  ]
+}

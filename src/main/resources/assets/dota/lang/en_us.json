@@ -77,5 +77,11 @@
   "item.dota.euls_scepter": "Euls Scepter",
   "item.dota.euls_scepter.description_0": "§9 RMB on target: launches upward",
   "item.dota.disperser": "Disperser",
-  "item.dota.disperser.description_0": "§9 RMB on target: Slowness II on target for 5s, Speed I on self"
+  "item.dota.disperser.description_0": "§9 RMB on target: Slowness II on target for 5s, Speed I on self",
+  "item.dota.chainmaildota_chestplate": "Chainmail",
+  "item.dota.splintmail_chestplate": "Splintmail",
+  "item.dota.blade_mail_chestplate": "Blade Mail",
+  "item.dota.blade_mail_chestplate.description_0": "§2 Applies Thorns VII",
+  "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
+  "item.dota.assault_cuirass_chestplate.description_0": "§2 Applies Resistance III"
 }

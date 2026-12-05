@@ -77,5 +77,10 @@
   "item.dota.euls_scepter": "Euls Scepter",
   "item.dota.euls_scepter.description_0": "§9 ПКМ по цели: подбрасывает вверх",
   "item.dota.disperser": "Disperser",
-  "item.dota.disperser.description_0": "§9 ПКМ по цели: замедление II цели на 5 сек., скорость I себе"
+  "item.dota.disperser.description_0": "§9 ПКМ по цели: замедление II цели на 5 сек., скорость I себе",
+  "item.dota.chainmaildota_chestplate": "Chainmail",
+  "item.dota.splintmail_chestplate": "Splintmail",
+  "item.dota.blade_mail_chestplate": "Blade Mail",
+  "item.dota.blade_mail_chestplate.description_0": "§2 Накладывает шипы VII",
+  "item.dota.assault_cuirass_chestplate": "Assault Cuirass"
 }

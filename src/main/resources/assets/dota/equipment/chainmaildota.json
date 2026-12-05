@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dota:chainmail_dota_layer_1"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dota:chainmail_dota_layer_2"
+      }
+    ]
+  }
+}

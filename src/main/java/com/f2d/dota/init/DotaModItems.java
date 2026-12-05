@@ -69,6 +69,11 @@ public class DotaModItems {
 	public static Item ROD_OF_ATOS;
 	public static Item EULS_SCEPTER;
 	public static Item DISPERSER;
+	public static Item CHAINMAILDOTA_CHESTPLATE;
+	public static Item SPLINTMAIL_CHESTPLATE;
+	public static Item BLADE_MAIL_CHESTPLATE;
+	public static Item ASSAULT_CUIRASS_CHESTPLATE;
+	public static Item PLATEMAIL_CHESTPLATE;
 
 	public static void load() {
 		BATTLE_FURY = register("battle_fury", BattleFuryItem::new);
@@ -121,6 +126,11 @@ public class DotaModItems {
 		ROD_OF_ATOS = register("rod_of_atos", RodOfAtosItem::new);
 		EULS_SCEPTER = register("euls_scepter", EulsScepterItem::new);
 		DISPERSER = register("disperser", DisperserItem::new);
+		CHAINMAILDOTA_CHESTPLATE = register("chainmaildota_chestplate", ChainmaildotaItem.Chestplate::new);
+		SPLINTMAIL_CHESTPLATE = register("splintmail_chestplate", SplintmailItem.Chestplate::new);
+		BLADE_MAIL_CHESTPLATE = register("blade_mail_chestplate", BladeMailItem.Chestplate::new);
+		ASSAULT_CUIRASS_CHESTPLATE = register("assault_cuirass_chestplate", AssaultCuirassItem.Chestplate::new);
+		PLATEMAIL_CHESTPLATE = register("platemail_chestplate", PlatemailItem.Chestplate::new);
 	}
 
 	// Start of user code block custom items

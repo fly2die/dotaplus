@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "dota:broadsword",
+    "b": "dota:crystal_glory",
+    "c": "dota:splintmail_chestplate"
+  },
+  "result": {
+    "id": "dota:blade_mail_chestplate",
+    "count": 1
+  }
+}

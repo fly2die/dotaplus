@@ -4,12 +4,15 @@ import net.fabricmc.api.Environment;
 import net.fabricmc.api.EnvType;
 import net.fabricmc.api.ClientModInitializer;
 
+import com.f2d.dota.init.DotaModArmorModels;
+
 @Environment(EnvType.CLIENT)
 public class DotaModClient implements ClientModInitializer {
 	@Override
 	public void onInitializeClient() {
 		// Start of user code block mod constructor
 		// End of user code block mod constructor
+		DotaModArmorModels.clientLoad();
 		// Start of user code block mod init
 		// End of user code block mod init
 	}

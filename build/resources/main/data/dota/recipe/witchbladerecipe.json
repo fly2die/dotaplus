@@ -2,9 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
+    "dota:chainmaildota_chestplate",
     "dota:crystal_intelligence",
-    "dota:oblivion_staff",
-    "dota:crystal_intelligence"
+    "dota:oblivion_staff"
   ],
   "result": {
     "id": "dota:witch_blade",

@@ -1,0 +1,38 @@
+{
+  "stats": {
+    "minecraft:picked_up": {
+      "minecraft:white_banner": 1,
+      "minecraft:leather": 1,
+      "minecraft:beef": 3
+    },
+    "minecraft:killed": {
+      "minecraft:cow": 1,
+      "minecraft:vindicator": 1
+    },
+    "minecraft:used": {
+      "dota:chainmaildota_chestplate": 1,
+      "minecraft:vindicator_spawn_egg": 1,
+      "dota:divine_rapier": 3,
+      "dota:blade_mail_chestplate": 1
+    },
+    "minecraft:mined": {
+      "minecraft:short_grass": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 1314,
+      "minecraft:walk_one_cm": 2770,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 2,
+      "minecraft:damage_taken": 160,
+      "minecraft:play_time": 1314,
+      "minecraft:damage_dealt": 300,
+      "minecraft:jump": 1,
+      "minecraft:time_since_death": 1314,
+      "minecraft:sprint_one_cm": 1675,
+      "minecraft:total_world_time": 1337,
+      "minecraft:fly_one_cm": 333,
+      "minecraft:sneak_time": 11
+    }
+  },
+  "DataVersion": 5023
+}
