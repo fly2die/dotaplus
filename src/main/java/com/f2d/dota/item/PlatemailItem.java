@@ -15,7 +15,7 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import java.util.Map;
 
 public abstract class PlatemailItem extends Item {
-	public static ArmorMaterial ARMOR_MATERIAL = new ArmorMaterial(10, Map.of(ArmorType.BOOTS, 0, ArmorType.LEGGINGS, 0, ArmorType.CHESTPLATE, 8, ArmorType.HELMET, 0, ArmorType.BODY, 8), 9,
+	public static ArmorMaterial ARMOR_MATERIAL = new ArmorMaterial(18, Map.of(ArmorType.BOOTS, 0, ArmorType.LEGGINGS, 0, ArmorType.CHESTPLATE, 7, ArmorType.HELMET, 0, ArmorType.BODY, 7), 20,
 			BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), 1f, 0f, TagKey.create(Registries.ITEM, Identifier.parse("dota:platemail_repair_items")), ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.parse("dota:platemail")));
 
 	private PlatemailItem(Item.Properties properties) {

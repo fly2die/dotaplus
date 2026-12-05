@@ -9,7 +9,9 @@ public class AssaultCuirassTikProcedure {
 	public static void execute(Entity entity) {
 		if (entity == null)
 			return;
-		if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
-			_entity.addEffect(new MobEffectInstance(MobEffects.RESISTANCE, 60, 2));
+		if (!(entity instanceof LivingEntity _livEnt0 && _livEnt0.hasEffect(MobEffects.RESISTANCE))) {
+			if (entity instanceof LivingEntity _entity && !_entity.level().isClientSide())
+				_entity.addEffect(new MobEffectInstance(MobEffects.RESISTANCE, 60, 2));
+		}
 	}
 }

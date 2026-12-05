@@ -28,8 +28,8 @@ import java.util.Map;
 import com.f2d.dota.procedures.AssaultCuirassTikProcedure;
 
 public abstract class AssaultCuirassItem extends Item {
-	public static ArmorMaterial ARMOR_MATERIAL = new ArmorMaterial(33, Map.of(ArmorType.BOOTS, 0, ArmorType.LEGGINGS, 0, ArmorType.CHESTPLATE, 8, ArmorType.HELMET, 2, ArmorType.BODY, 8), 15,
-			BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), 1f, 0f, TagKey.create(Registries.ITEM, Identifier.parse("dota:assault_cuirass_repair_items")),
+	public static ArmorMaterial ARMOR_MATERIAL = new ArmorMaterial(33, Map.of(ArmorType.BOOTS, 0, ArmorType.LEGGINGS, 0, ArmorType.CHESTPLATE, 8, ArmorType.HELMET, 0, ArmorType.BODY, 8), 15,
+			BuiltInRegistries.SOUND_EVENT.wrapAsHolder(SoundEvents.EMPTY), 2f, 0f, TagKey.create(Registries.ITEM, Identifier.parse("dota:assault_cuirass_repair_items")),
 			ResourceKey.create(EquipmentAssets.ROOT_ID, Identifier.parse("dota:assault_cuirass")));
 
 	private AssaultCuirassItem(Item.Properties properties) {

@@ -86,19 +86,17 @@
     "bootsPiglinNeutral": {
       "fixedValue": false
     },
-    "maxDamage": 30,
+    "maxDamage": 20,
     "damageValueHelmet": 0,
     "damageValueBody": 8,
     "damageValueLeggings": 0,
     "damageValueBoots": 0,
     "enchantability": 9,
-    "toughness": 1.5,
+    "toughness": 0.0,
     "knockbackResistance": 0.0,
     "equipSound": "item.armor.equip_iron",
-    "repairItems": [
-      "Items.IRON_INGOT"
-    ],
-    "rarity": "UNCOMMON",
+    "repairItems": [],
+    "rarity": "COMMON",
     "attributeModifiers": []
   }
 }

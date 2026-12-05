@@ -2095,6 +2095,109 @@
           "src/main/resources/assets/dota/items/platemail_helmet.json"
         ]
       }
+    },
+    {
+      "name": "Platemailrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "platemailrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/platemailrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Assaultcuirassrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assaultcuirassrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/assaultcuirassrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AghanimsScepter",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aghanims_scepter",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/models/item/aghanims_scepter_gui.json",
+          "src/main/resources/assets/dota/models/item/aghanims_scepter.json",
+          "src/main/java/com/f2d/dota/item/AghanimsScepterItem.java",
+          "src/main/resources/assets/dota/items/aghanims_scepter.json"
+        ]
+      }
+    },
+    {
+      "name": "VitalityBooster",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitality_booster",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/models/item/vitality_booster.json",
+          "src/main/java/com/f2d/dota/item/VitalityBoosterItem.java",
+          "src/main/resources/assets/dota/items/vitality_booster.json"
+        ]
+      }
+    },
+    {
+      "name": "Vitalityboosterrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "vitalityboosterrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/vitalityboosterrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "PointBooster",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "point_booster",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/point_booster.json",
+          "src/main/resources/assets/dota/models/item/point_booster.json",
+          "src/main/java/com/f2d/dota/item/PointBoosterItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Pointboosterrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "pointboosterrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/pointboosterrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Aghanimsscepterrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "aghanimsscepterrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/aghanimsscepterrecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2294,19 +2397,18 @@
       "~Chainmaildota@Items.IRON_INGOT"
     ],
     "ITEMS:minecraft:chest_armor": [
-      "~Platemail@CUSTOM:Platemail.body",
       "~AssaultCuirass@CUSTOM:AssaultCuirass.body",
-      "~BladeMail@CUSTOM:BladeMail.body",
+      "~Platemail@CUSTOM:Platemail.body",
       "~Splintmail@CUSTOM:Splintmail.body",
+      "~BladeMail@CUSTOM:BladeMail.body",
       "~Chainmaildota@CUSTOM:Chainmaildota.body"
     ],
-    "ITEMS:dota:splintmail_repair_items": [
-      "~Splintmail@Items.IRON_INGOT"
-    ]
+    "ITEMS:dota:splintmail_repair_items": []
   },
   "tab_element_order": {
     "COMBAT": [],
     "CUSTOM:CreativeTabDota": [
+      "AghanimsScepter",
       "AbyssalBlade",
       "BattleFury",
       "Bloodthorn",
@@ -2337,6 +2439,8 @@
       "StaffOfWizardry",
       "CrystalPower",
       "OgreAxe",
+      "VitalityBooster",
+      "PointBooster",
       "DeepslateCrystalAgilitya",
       "DeepslateCrystalAlmighty",
       "DeepslateCrystalGlory",
@@ -2359,9 +2463,9 @@
       "TalismanOfEvasion",
       "Chainmaildota",
       "Splintmail",
+      "Platemail",
       "BladeMail",
-      "AssaultCuirass",
-      "Platemail"
+      "AssaultCuirass"
     ]
   },
   "language_map": {
@@ -2451,7 +2555,10 @@
       "item.dota.blade_mail_chestplate.description_0": "§2 Applies Thorns VII",
       "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
       "item.dota.assault_cuirass_chestplate.description_0": "§2 Applies Resistance III",
-      "item.dota.platemail_chestplate": "Platemail"
+      "item.dota.platemail_chestplate": "Platemail",
+      "item.dota.aghanims_scepter": "Aghanims Scepter",
+      "item.dota.vitality_booster": "Vitality Booster",
+      "item.dota.point_booster": "Point Booster"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -2539,7 +2646,10 @@
       "item.dota.blade_mail_chestplate.description_0": "§2 Накладывает шипы VII",
       "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
       "item.dota.assault_cuirass_chestplate.description_0": "§2 Накладывает сопротивление III",
-      "item.dota.platemail_chestplate": "Platemail"
+      "item.dota.platemail_chestplate": "Platemail",
+      "item.dota.aghanims_scepter": "Aghanims Scepter",
+      "item.dota.vitality_booster": "Vitality Booster",
+      "item.dota.point_booster": "Point Booster"
     }
   },
   "metadata": {
@@ -2582,7 +2692,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "1.9.6",
+    "version": "2.0.0",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",

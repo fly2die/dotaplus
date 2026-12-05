@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dota:crystal_agility",
+    "dota:crystal_intelligence",
+    "dota:crystal_glory",
+    "dota:crystal_power"
+  ],
+  "result": {
+    "id": "dota:point_booster",
+    "count": 1
+  }
+}

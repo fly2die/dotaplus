@@ -83,5 +83,9 @@
   "item.dota.blade_mail_chestplate": "Blade Mail",
   "item.dota.blade_mail_chestplate.description_0": "§2 Applies Thorns VII",
   "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
-  "item.dota.assault_cuirass_chestplate.description_0": "§2 Applies Resistance III"
+  "item.dota.assault_cuirass_chestplate.description_0": "§2 Applies Resistance III",
+  "item.dota.platemail_chestplate": "Platemail",
+  "item.dota.aghanims_scepter": "Aghanims Scepter",
+  "item.dota.vitality_booster": "Vitality Booster",
+  "item.dota.point_booster": "Point Booster"
 }

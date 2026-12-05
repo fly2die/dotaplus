@@ -86,12 +86,12 @@
     "bootsPiglinNeutral": {
       "fixedValue": false
     },
-    "maxDamage": 10,
+    "maxDamage": 18,
     "damageValueHelmet": 0,
-    "damageValueBody": 8,
+    "damageValueBody": 7,
     "damageValueLeggings": 0,
     "damageValueBoots": 0,
-    "enchantability": 9,
+    "enchantability": 20,
     "toughness": 1.0,
     "knockbackResistance": 0.0,
     "equipSound": "",

@@ -19,7 +19,8 @@ public class DotaModTabs {
 
 	public static void load() {
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, TAB_CREATIVE_TAB_DOTA,
-				CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0).title(Component.translatable("item_group.dota.creative_tab_dota")).icon(() -> new ItemStack(DotaModItems.DIVINE_RAPIER)).displayItems((parameters, tabData) -> {
+				CreativeModeTab.builder(CreativeModeTab.Row.TOP, 0).title(Component.translatable("item_group.dota.creative_tab_dota")).icon(() -> new ItemStack(DotaModItems.AGHANIMS_SCEPTER)).displayItems((parameters, tabData) -> {
+					tabData.accept(DotaModItems.AGHANIMS_SCEPTER);
 					tabData.accept(DotaModItems.ABYSSAL_BLADE);
 					tabData.accept(DotaModItems.BATTLE_FURY);
 					tabData.accept(DotaModItems.BLOODTHORN);
@@ -50,6 +51,8 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.STAFF_OF_WIZARDRY);
 					tabData.accept(DotaModItems.CRYSTAL_POWER);
 					tabData.accept(DotaModItems.OGRE_AXE);
+					tabData.accept(DotaModItems.VITALITY_BOOSTER);
+					tabData.accept(DotaModItems.POINT_BOOSTER);
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_AGILITYA.asItem());
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_ALMIGHTY.asItem());
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_GLORY.asItem());
@@ -72,6 +75,7 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.TALISMAN_OF_EVASION);
 					tabData.accept(DotaModItems.CHAINMAILDOTA_CHESTPLATE);
 					tabData.accept(DotaModItems.SPLINTMAIL_CHESTPLATE);
+					tabData.accept(DotaModItems.PLATEMAIL_CHESTPLATE);
 					tabData.accept(DotaModItems.BLADE_MAIL_CHESTPLATE);
 					tabData.accept(DotaModItems.ASSAULT_CUIRASS_CHESTPLATE);
 				}).build());

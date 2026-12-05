@@ -74,6 +74,9 @@ public class DotaModItems {
 	public static Item BLADE_MAIL_CHESTPLATE;
 	public static Item ASSAULT_CUIRASS_CHESTPLATE;
 	public static Item PLATEMAIL_CHESTPLATE;
+	public static Item AGHANIMS_SCEPTER;
+	public static Item VITALITY_BOOSTER;
+	public static Item POINT_BOOSTER;
 
 	public static void load() {
 		BATTLE_FURY = register("battle_fury", BattleFuryItem::new);
@@ -131,6 +134,9 @@ public class DotaModItems {
 		BLADE_MAIL_CHESTPLATE = register("blade_mail_chestplate", BladeMailItem.Chestplate::new);
 		ASSAULT_CUIRASS_CHESTPLATE = register("assault_cuirass_chestplate", AssaultCuirassItem.Chestplate::new);
 		PLATEMAIL_CHESTPLATE = register("platemail_chestplate", PlatemailItem.Chestplate::new);
+		AGHANIMS_SCEPTER = register("aghanims_scepter", AghanimsScepterItem::new);
+		VITALITY_BOOSTER = register("vitality_booster", VitalityBoosterItem::new);
+		POINT_BOOSTER = register("point_booster", PointBoosterItem::new);
 	}
 
 	// Start of user code block custom items

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bbb",
+    "bbb"
+  ],
+  "key": {
+    "a": "dota:crystal_power",
+    "b": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "dota:platemail_chestplate",
+    "count": 1
+  }
+}
