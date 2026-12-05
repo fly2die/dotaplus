@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:interact_with_crafting_table": 1,
+      "minecraft:sprint_one_cm": 643,
+      "minecraft:time_since_rest": 1112,
+      "minecraft:walk_one_cm": 907,
+      "minecraft:total_world_time": 1123,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 1179,
+      "minecraft:play_time": 1112,
+      "minecraft:jump": 6,
+      "minecraft:time_since_death": 1112,
+      "minecraft:drop": 1
+    },
+    "minecraft:dropped": {
+      "dota:aghanims_scepter": 1
+    },
+    "minecraft:crafted": {
+      "dota:crystal_power": 5,
+      "dota:crystal_agility": 3,
+      "dota:crystal_intelligence": 4
+    },
+    "minecraft:picked_up": {
+      "dota:aghanims_scepter": 1
+    }
+  },
+  "DataVersion": 5023
+}

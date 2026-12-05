@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aa",
+    "aa"
+  ],
+  "key": {
+    "a": "dota:crystal_intelligence"
+  },
+  "result": {
+    "id": "dota:energy_booster",
+    "count": 1
+  }
+}

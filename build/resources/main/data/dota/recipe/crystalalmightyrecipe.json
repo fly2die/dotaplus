@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dota:aghanims_scepter",
+    "dota:crystal_glory",
+    "dota:crystal_glory",
+    "dota:crystal_glory",
+    "dota:crystal_glory",
+    "dota:crystal_glory",
+    "dota:crystal_glory",
+    "dota:crystal_glory",
+    "dota:crystal_glory"
+  ],
+  "result": {
+    "id": "dota:crystal_almighty",
+    "count": 1
+  }
+}

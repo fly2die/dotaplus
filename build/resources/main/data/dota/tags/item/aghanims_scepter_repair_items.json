@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "dota:energy_booster",
+    "dota:vitality_booster",
+    "dota:point_booster"
+  ]
+}

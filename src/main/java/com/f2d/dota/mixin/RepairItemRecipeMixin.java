@@ -13,6 +13,8 @@ import java.util.ArrayList;
 
 import com.google.common.collect.Lists;
 
+import com.f2d.dota.init.DotaModItems;
+
 @Mixin(RepairItemRecipe.class)
 public abstract class RepairItemRecipeMixin {
 	@Inject(method = "assemble(Lnet/minecraft/world/item/crafting/CraftingInput;)Lnet/minecraft/world/item/ItemStack;", at = @At("HEAD"))
@@ -26,5 +28,7 @@ public abstract class RepairItemRecipeMixin {
 			list.add(itemStack);
 		}
 		itemStack3 = list.get(0);
+		if (itemStack3.is(DotaModItems.AGHANIMS_SCEPTER))
+			cir.setReturnValue(ItemStack.EMPTY);
 	}
 }

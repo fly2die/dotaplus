@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dota:aghanims_scepter",
+    "dota:ogre_axe"
+  ],
+  "result": {
+    "id": "dota:blade_of_alacrity",
+    "count": 1
+  }
+}

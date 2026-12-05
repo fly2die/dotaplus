@@ -2198,6 +2198,128 @@
           "src/main/resources/data/dota/recipe/aghanimsscepterrecipe.json"
         ]
       }
+    },
+    {
+      "name": "Crystalagilityrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalagilityrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalagilityrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalintelligencerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalintelligencerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalintelligencerecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalpowerrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalpowerrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalpowerrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalalmightyrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalalmightyrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalalmightyrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalgloryrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalgloryrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalgloryrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Bladeofalacrityrecipe2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bladeofalacrityrecipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/bladeofalacrityrecipe_2.json"
+        ]
+      }
+    },
+    {
+      "name": "Ogreaxerecipe2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ogreaxerecipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/ogreaxerecipe_2.json"
+        ]
+      }
+    },
+    {
+      "name": "Staffofwizardryrecipe2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "staffofwizardryrecipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/staffofwizardryrecipe_2.json"
+        ]
+      }
+    },
+    {
+      "name": "EnergyBooster",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "energy_booster",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/item/EnergyBoosterItem.java",
+          "src/main/resources/assets/dota/models/item/energy_booster.json",
+          "src/main/resources/assets/dota/items/energy_booster.json"
+        ]
+      }
+    },
+    {
+      "name": "Energyboosterrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "energyboosterrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/energyboosterrecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2338,6 +2460,7 @@
       "~BattleFury@CUSTOM:BattleFury"
     ],
     "ITEMS:minecraft:swords": [
+      "~HeavensHalberd@CUSTOM:HeavensHalberd",
       "~Disperser@CUSTOM:Disperser",
       "~Radiance@CUSTOM:Radiance",
       "~Bloodthorn@CUSTOM:Bloodthorn",
@@ -2352,7 +2475,6 @@
       "~Javelin@CUSTOM:Javelin",
       "~DemonEdge@CUSTOM:DemonEdge",
       "~ShadowBlade@CUSTOM:ShadowBlade",
-      "~HeavensHalberd@CUSTOM:HeavensHalberd",
       "~DiffusalBlade@CUSTOM:DiffusalBlade",
       "~SilverEdge@CUSTOM:SilverEdge",
       "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
@@ -2367,43 +2489,45 @@
       "~Butterfly@CUSTOM:Butterfly"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
       "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
+      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
       "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
     ],
     "BLOCKS:minecraft:blocks_motion": [
+      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
       "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
     ],
     "ITEMS:minecraft:enchantable/durability": [
+      "~AghanimsScepter@CUSTOM:AghanimsScepter",
       "~EulsScepter@CUSTOM:EulsScepter",
       "~RodOfAtos@CUSTOM:RodOfAtos",
       "~ForceStaff@CUSTOM:ForceStaff",
       "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
     ],
-    "ITEMS:dota:chainmaildota_repair_items": [
-      "~Chainmaildota@Items.IRON_INGOT"
-    ],
     "ITEMS:minecraft:chest_armor": [
+      "~Chainmaildota@CUSTOM:Chainmaildota.body",
       "~AssaultCuirass@CUSTOM:AssaultCuirass.body",
       "~Platemail@CUSTOM:Platemail.body",
       "~Splintmail@CUSTOM:Splintmail.body",
-      "~BladeMail@CUSTOM:BladeMail.body",
-      "~Chainmaildota@CUSTOM:Chainmaildota.body"
+      "~BladeMail@CUSTOM:BladeMail.body"
     ],
-    "ITEMS:dota:splintmail_repair_items": []
+    "ITEMS:dota:aghanims_scepter_repair_items": [
+      "~AghanimsScepter@CUSTOM:EnergyBooster",
+      "~AghanimsScepter@CUSTOM:VitalityBooster",
+      "~AghanimsScepter@CUSTOM:PointBooster"
+    ]
   },
   "tab_element_order": {
     "COMBAT": [],
@@ -2431,19 +2555,20 @@
       "SkullBasher",
       "Skypiercer",
       "WitchBlade",
-      "CrystalAlmighty",
       "CrystalGlory",
+      "CrystalAlmighty",
       "CrystalAgility",
-      "BladeOfAlacrity",
       "CrystalIntelligence",
-      "StaffOfWizardry",
       "CrystalPower",
+      "BladeOfAlacrity",
+      "StaffOfWizardry",
       "OgreAxe",
       "VitalityBooster",
       "PointBooster",
-      "DeepslateCrystalAgilitya",
-      "DeepslateCrystalAlmighty",
+      "EnergyBooster",
       "DeepslateCrystalGlory",
+      "DeepslateCrystalAlmighty",
+      "DeepslateCrystalAgilitya",
       "DeepslateCrystalIntelligence",
       "DeepslateCrystalPower",
       "QuellingAxe",
@@ -2558,7 +2683,9 @@
       "item.dota.platemail_chestplate": "Platemail",
       "item.dota.aghanims_scepter": "Aghanims Scepter",
       "item.dota.vitality_booster": "Vitality Booster",
-      "item.dota.point_booster": "Point Booster"
+      "item.dota.point_booster": "Point Booster",
+      "item.dota.energy_booster": "Energy Booster",
+      "item.dota.aghanims_scepter.description_0": "§7 Later we will learn the full power of this item"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -2649,7 +2776,9 @@
       "item.dota.platemail_chestplate": "Platemail",
       "item.dota.aghanims_scepter": "Aghanims Scepter",
       "item.dota.vitality_booster": "Vitality Booster",
-      "item.dota.point_booster": "Point Booster"
+      "item.dota.point_booster": "Point Booster",
+      "item.dota.energy_booster": "Energy Booster",
+      "item.dota.aghanims_scepter.description_0": "§7 Позже мы узнаем всю силу этого предмета"
     }
   },
   "metadata": {

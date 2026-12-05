@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dota:aghanims_scepter",
+    "dota:crystal_power"
+  ],
+  "result": {
+    "id": "dota:crystal_agility",
+    "count": 1
+  }
+}

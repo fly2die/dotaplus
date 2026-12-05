@@ -18,19 +18,25 @@
     "enchantability": 0,
     "useDuration": 0,
     "toolType": 1.0,
-    "damageCount": 0,
+    "damageCount": 245,
     "recipeRemainder": "",
     "destroyAnyBlock": false,
     "immuneToFire": false,
     "isPiglinCurrency": false,
-    "repairItems": [],
-    "stayInGridWhenCrafting": false,
-    "damageOnCrafting": false,
+    "repairItems": [
+      "CUSTOM:PointBooster",
+      "CUSTOM:VitalityBooster",
+      "CUSTOM:EnergyBooster"
+    ],
+    "stayInGridWhenCrafting": true,
+    "damageOnCrafting": true,
     "enableMeleeDamage": false,
     "damageVsEntity": 4.0,
     "attackSpeed": 1.2,
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "§7 Later we will learn the full power of this item"
+      ]
     },
     "glowCondition": {
       "fixedValue": false

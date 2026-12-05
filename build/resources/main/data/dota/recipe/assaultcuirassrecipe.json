@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "bcb",
+    " b "
+  ],
+  "key": {
+    "a": "dota:crystal_almighty",
+    "b": "dota:crystal_agility",
+    "c": "dota:platemail_chestplate"
+  },
+  "result": {
+    "id": "dota:assault_cuirass_chestplate",
+    "count": 1
+  }
+}

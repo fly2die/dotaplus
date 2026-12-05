@@ -1,0 +1,7 @@
+{
+  "parent": "dota:custom/aghanims_scepter",
+  "textures": {
+    "0": "dota:block/aghanims_scepter",
+    "particle": "dota:item/aghanims_scepter"
+  }
+}

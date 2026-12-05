@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dota:aghanims_scepter",
+    "dota:staff_of_wizardry"
+  ],
+  "result": {
+    "id": "dota:ogre_axe",
+    "count": 1
+  }
+}
