@@ -2454,13 +2454,17 @@
     }
   ],
   "tag_elements": {
+    "ITEMS:dota:aghanims_scepter_repair_items": [
+      "~AghanimsScepter@CUSTOM:EnergyBooster",
+      "~AghanimsScepter@CUSTOM:VitalityBooster",
+      "~AghanimsScepter@CUSTOM:PointBooster"
+    ],
     "ITEMS:minecraft:axes": [
       "~QuellingAxe@CUSTOM:QuellingAxe",
       "~Parasma@CUSTOM:Parasma",
       "~BattleFury@CUSTOM:BattleFury"
     ],
     "ITEMS:minecraft:swords": [
-      "~HeavensHalberd@CUSTOM:HeavensHalberd",
       "~Disperser@CUSTOM:Disperser",
       "~Radiance@CUSTOM:Radiance",
       "~Bloodthorn@CUSTOM:Bloodthorn",
@@ -2475,6 +2479,7 @@
       "~Javelin@CUSTOM:Javelin",
       "~DemonEdge@CUSTOM:DemonEdge",
       "~ShadowBlade@CUSTOM:ShadowBlade",
+      "~HeavensHalberd@CUSTOM:HeavensHalberd",
       "~DiffusalBlade@CUSTOM:DiffusalBlade",
       "~SilverEdge@CUSTOM:SilverEdge",
       "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
@@ -2489,24 +2494,24 @@
       "~Butterfly@CUSTOM:Butterfly"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
       "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
+      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
     ],
     "BLOCKS:minecraft:needs_diamond_tool": [
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
       "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
+      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
     ],
     "BLOCKS:minecraft:blocks_motion": [
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
       "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
+      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
       "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
     ],
     "ITEMS:minecraft:enchantable/durability": [
@@ -2517,16 +2522,11 @@
       "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
     ],
     "ITEMS:minecraft:chest_armor": [
-      "~Chainmaildota@CUSTOM:Chainmaildota.body",
-      "~AssaultCuirass@CUSTOM:AssaultCuirass.body",
       "~Platemail@CUSTOM:Platemail.body",
+      "~AssaultCuirass@CUSTOM:AssaultCuirass.body",
+      "~BladeMail@CUSTOM:BladeMail.body",
       "~Splintmail@CUSTOM:Splintmail.body",
-      "~BladeMail@CUSTOM:BladeMail.body"
-    ],
-    "ITEMS:dota:aghanims_scepter_repair_items": [
-      "~AghanimsScepter@CUSTOM:EnergyBooster",
-      "~AghanimsScepter@CUSTOM:VitalityBooster",
-      "~AghanimsScepter@CUSTOM:PointBooster"
+      "~Chainmaildota@CUSTOM:Chainmaildota.body"
     ]
   },
   "tab_element_order": {
@@ -2837,5 +2837,5 @@
     "credits": "https://github.com/fly2die/dotaplus",
     "modElementsPackage": "com.f2d.dota"
   },
-  "mcreatorVersion": 202600348716
+  "mcreatorVersion": 202600349611
 }

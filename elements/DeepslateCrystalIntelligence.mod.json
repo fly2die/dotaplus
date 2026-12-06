@@ -132,6 +132,6 @@
     "frequencyPerChunks": 1,
     "frequencyOnChunk": 4,
     "minGenerateHeight": -64,
-    "maxGenerateHeight": -56
+    "maxGenerateHeight": -40
   }
 }
