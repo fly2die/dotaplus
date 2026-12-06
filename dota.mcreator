@@ -2320,6 +2320,54 @@
           "src/main/resources/data/dota/recipe/energyboosterrecipe.json"
         ]
       }
+    },
+    {
+      "name": "Crystalagilityrecipe2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalagilityrecipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalagilityrecipe_2.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalgloryrecipe2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalgloryrecipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalgloryrecipe_2.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalintelligencerecipe2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalintelligencerecipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalintelligencerecipe_2.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalpowerrecipe2",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalpowerrecipe_2",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalpowerrecipe_2.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2821,7 +2869,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",
