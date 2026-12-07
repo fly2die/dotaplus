@@ -1,0 +1,41 @@
+{
+  "_fv": 92,
+  "_type": "tool",
+  "definition": {
+    "toolType": "Pickaxe",
+    "renderType": 1,
+    "blockingRenderType": 0,
+    "texture": "daedalus",
+    "customModelName": "daedalus:default",
+    "blockingModelName": "Normal blocking",
+    "guiTexture": "daedalus",
+    "name": "Daedalus",
+    "rarity": "RARE",
+    "specialInformation": {
+      "fixedValue": [
+        "§2 25% chance to deal 12 bonus damage"
+      ]
+    },
+    "creativeTabs": [
+      "CUSTOM:CreativeTabDota"
+    ],
+    "efficiency": 8.5,
+    "attackSpeed": 1.0,
+    "enchantability": 15,
+    "damageVsEntity": 8.0,
+    "usageCount": 100,
+    "glowCondition": {
+      "fixedValue": false
+    },
+    "repairItems": [
+      "CUSTOM:CrystalPower"
+    ],
+    "immuneToFire": false,
+    "blockDropsTier": "WOOD",
+    "blocksAffected": [],
+    "attributeModifiers": [],
+    "stayInGridWhenCrafting": false,
+    "damageOnCrafting": false,
+    "onEntityHitWith": "DaedalusPr"
+  }
+}

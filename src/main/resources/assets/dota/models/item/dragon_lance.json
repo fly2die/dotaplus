@@ -1,0 +1,7 @@
+{
+  "parent": "dota:custom/dragon_lance",
+  "textures": {
+    "0": "dota:block/dragon_lance",
+    "particle": "dota:item/dragon_lance"
+  }
+}

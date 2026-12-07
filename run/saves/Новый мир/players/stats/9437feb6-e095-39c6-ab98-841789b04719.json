@@ -1,0 +1,28 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:chicken": 1,
+      "minecraft:cow": 1
+    },
+    "minecraft:picked_up": {
+      "minecraft:slime_ball": 2
+    },
+    "minecraft:used": {
+      "dota:daedalus": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 2387,
+      "minecraft:time_since_rest": 1223,
+      "minecraft:walk_one_cm": 1428,
+      "minecraft:total_world_time": 1232,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 6989,
+      "minecraft:mob_kills": 2,
+      "minecraft:play_time": 1223,
+      "minecraft:damage_dealt": 120,
+      "minecraft:jump": 21,
+      "minecraft:time_since_death": 1223
+    }
+  },
+  "DataVersion": 5023
+}

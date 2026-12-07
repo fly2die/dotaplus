@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "dota:crystal_power",
+    "b": "dota:blade_of_alacrity",
+    "c": "dota:crystal_glory"
+  },
+  "result": {
+    "id": "dota:dragon_lance",
+    "count": 1
+  }
+}

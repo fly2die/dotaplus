@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "dota:demon_edge",
+    "b": "dota:crystal_almighty",
+    "c": "dota:crystalys"
+  },
+  "result": {
+    "id": "dota:daedalus",
+    "count": 1
+  }
+}

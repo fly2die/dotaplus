@@ -18,7 +18,7 @@ import java.util.function.Consumer;
 import com.f2d.dota.procedures.BattleFuryPrProcedure;
 
 public class BattleFuryItem extends Item {
-	private static final ToolMaterial TOOL_MATERIAL = new ToolMaterial(BlockTags.INCORRECT_FOR_DIAMOND_TOOL, 1200, 4f, 0, 10, TagKey.create(Registries.ITEM, Identifier.parse("dota:battle_fury_repair_items")));
+	private static final ToolMaterial TOOL_MATERIAL = new ToolMaterial(BlockTags.INCORRECT_FOR_DIAMOND_TOOL, 1200, 8.5f, 0, 10, TagKey.create(Registries.ITEM, Identifier.parse("dota:battle_fury_repair_items")));
 
 	public BattleFuryItem(Item.Properties properties) {
 		super(properties.axe(TOOL_MATERIAL, 11f, -2.6f).rarity(Rarity.RARE));
@@ -27,7 +27,7 @@ public class BattleFuryItem extends Item {
 	@Override
 	public void hurtEnemy(ItemStack itemstack, LivingEntity entity, LivingEntity sourceentity) {
 		super.hurtEnemy(itemstack, entity, sourceentity);
-		BattleFuryPrProcedure.execute(entity.level(), entity.getX(), entity.getY(), entity.getZ(), sourceentity, itemstack);
+		BattleFuryPrProcedure.execute(entity.level(), entity.getX(), entity.getY(), entity.getZ(), entity, sourceentity, itemstack);
 	}
 
 	@Override

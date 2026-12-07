@@ -1,0 +1,7 @@
+{
+  "parent": "dota:custom/daedalus",
+  "textures": {
+    "0": "dota:block/daedalus",
+    "particle": "dota:item/daedalus"
+  }
+}

@@ -339,6 +339,10 @@
       "metadata": {
         "dependencies": [
           {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
             "name": "sourceentity",
             "type": "entity"
           },
@@ -2368,6 +2372,98 @@
           "src/main/resources/data/dota/recipe/crystalpowerrecipe_2.json"
         ]
       }
+    },
+    {
+      "name": "DragonLance",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dragon_lance",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/item/DragonLanceItem.java",
+          "src/main/resources/assets/dota/items/dragon_lance.json",
+          "src/main/resources/assets/dota/models/item/dragon_lance.json",
+          "src/main/resources/assets/dota/models/item/dragon_lance_gui.json"
+        ]
+      }
+    },
+    {
+      "name": "Daedalus",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "daedalus",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/models/item/daedalus_gui.json",
+          "src/main/java/com/f2d/dota/item/DaedalusItem.java",
+          "src/main/resources/assets/dota/models/item/daedalus.json",
+          "src/main/resources/assets/dota/items/daedalus.json"
+        ]
+      }
+    },
+    {
+      "name": "DaedalusPr",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "daedalus_pr",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/DaedalusPrProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Dragonlancerecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "dragonlancerecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/dragonlancerecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Daedalusrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "daedalusrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/daedalusrecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2508,17 +2604,31 @@
       "~AghanimsScepter@CUSTOM:PointBooster"
     ],
     "ITEMS:minecraft:axes": [
-      "~QuellingAxe@CUSTOM:QuellingAxe",
+      "~BattleFury@CUSTOM:BattleFury",
       "~Parasma@CUSTOM:Parasma",
-      "~BattleFury@CUSTOM:BattleFury"
+      "~QuellingAxe@CUSTOM:QuellingAxe"
     ],
     "ITEMS:minecraft:swords": [
-      "~Disperser@CUSTOM:Disperser",
-      "~Radiance@CUSTOM:Radiance",
-      "~Bloodthorn@CUSTOM:Bloodthorn",
+      "~WitchBlade@CUSTOM:WitchBlade",
       "~Skypiercer@CUSTOM:Skypiercer",
-      "~Quarterstaff@CUSTOM:Quarterstaff",
       "~SkullBasher@CUSTOM:SkullBasher",
+      "~SilverEdge@CUSTOM:SilverEdge",
+      "~ShadowBlade@CUSTOM:ShadowBlade",
+      "~Satanic@CUSTOM:Satanic",
+      "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
+      "~HeavensHalberd@CUSTOM:HeavensHalberd",
+      "~FalconeBlade@CUSTOM:FalconeBlade",
+      "~EchoSabre@CUSTOM:EchoSabre",
+      "~DragonLance@CUSTOM:DragonLance",
+      "~Disperser@CUSTOM:Disperser",
+      "~DiffusalBlade@CUSTOM:DiffusalBlade",
+      "~Desolator@CUSTOM:Desolator",
+      "~Crystalys@CUSTOM:Crystalys",
+      "~Butterfly@CUSTOM:Butterfly",
+      "~Bloodthorn@CUSTOM:Bloodthorn",
+      "~AbyssalBlade@CUSTOM:AbyssalBlade",
+      "~Radiance@CUSTOM:Radiance",
+      "~Quarterstaff@CUSTOM:Quarterstaff",
       "~MithrilHammer@CUSTOM:MithrilHammer",
       "~SacredRelic@CUSTOM:SacredRelic",
       "~BladesAttack@CUSTOM:BladesAttack",
@@ -2526,20 +2636,7 @@
       "~Broadsword@CUSTOM:Broadsword",
       "~Javelin@CUSTOM:Javelin",
       "~DemonEdge@CUSTOM:DemonEdge",
-      "~ShadowBlade@CUSTOM:ShadowBlade",
-      "~HeavensHalberd@CUSTOM:HeavensHalberd",
-      "~DiffusalBlade@CUSTOM:DiffusalBlade",
-      "~SilverEdge@CUSTOM:SilverEdge",
-      "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
-      "~Crystalys@CUSTOM:Crystalys",
-      "~WitchBlade@CUSTOM:WitchBlade",
-      "~FalconeBlade@CUSTOM:FalconeBlade",
-      "~EchoSabre@CUSTOM:EchoSabre",
-      "~AbyssalBlade@CUSTOM:AbyssalBlade",
-      "~Satanic@CUSTOM:Satanic",
-      "~DivineRapier@CUSTOM:DivineRapier",
-      "~Desolator@CUSTOM:Desolator",
-      "~Butterfly@CUSTOM:Butterfly"
+      "~DivineRapier@CUSTOM:DivineRapier"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
@@ -2575,6 +2672,73 @@
       "~BladeMail@CUSTOM:BladeMail.body",
       "~Splintmail@CUSTOM:Splintmail.body",
       "~Chainmaildota@CUSTOM:Chainmaildota.body"
+    ],
+    "ITEMS:dota:abyssal_blade_repair_items": [
+      "~AbyssalBlade@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:dota:battle_fury_repair_items": [
+      "~BattleFury@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:bloodthorn_repair_items": [
+      "~Bloodthorn@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:dota:butterfly_repair_items": [
+      "~Butterfly@CUSTOM:CrystalAgility"
+    ],
+    "ITEMS:dota:crystalys_repair_items": [
+      "~Crystalys@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~Daedalus@CUSTOM:Daedalus"
+    ],
+    "ITEMS:dota:daedalus_repair_items": [
+      "~Daedalus@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:dota:desolator_repair_items": [
+      "~Desolator@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:dota:diffusal_blade_repair_items": [
+      "~DiffusalBlade@CUSTOM:CrystalAgility"
+    ],
+    "ITEMS:dota:disperser_repair_items": [
+      "~Disperser@CUSTOM:CrystalAgility"
+    ],
+    "ITEMS:dota:dragon_lance_repair_items": [
+      "~DragonLance@CUSTOM:CrystalAgility"
+    ],
+    "ITEMS:dota:echo_sabre_repair_items": [
+      "~EchoSabre@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:dota:falcone_blade_repair_items": [
+      "~FalconeBlade@CUSTOM:CrystalIntelligence"
+    ],
+    "ITEMS:dota:heavens_halberd_repair_items": [
+      "~HeavensHalberd@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:dota:monkey_king_bar_repair_items": [
+      "~MonkeyKingBar@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:parasma_repair_items": [
+      "~Parasma@CUSTOM:CrystalIntelligence"
+    ],
+    "ITEMS:dota:satanic_repair_items": [
+      "~Satanic@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:dota:shadow_blade_repair_items": [
+      "~ShadowBlade@CUSTOM:CrystalIntelligence"
+    ],
+    "ITEMS:dota:silver_edge_repair_items": [
+      "~SilverEdge@CUSTOM:CrystalAgility"
+    ],
+    "ITEMS:dota:skull_basher_repair_items": [
+      "~SkullBasher@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:dota:skypiercer_repair_items": [
+      "~Skypiercer@CUSTOM:CrystalPower",
+      "~Skypiercer@CUSTOM:CrystalAgility"
+    ],
+    "ITEMS:dota:witch_blade_repair_items": [
+      "~WitchBlade@CUSTOM:CrystalIntelligence"
     ]
   },
   "tab_element_order": {
@@ -2586,11 +2750,13 @@
       "Bloodthorn",
       "Butterfly",
       "Crystalys",
+      "Daedalus",
       "DemonEdge",
       "Desolator",
       "DiffusalBlade",
       "Disperser",
       "DivineRapier",
+      "DragonLance",
       "EchoSabre",
       "FalconeBlade",
       "HeavensHalberd",
@@ -2733,7 +2899,10 @@
       "item.dota.vitality_booster": "Vitality Booster",
       "item.dota.point_booster": "Point Booster",
       "item.dota.energy_booster": "Energy Booster",
-      "item.dota.aghanims_scepter.description_0": "§7 Later we will learn the full power of this item"
+      "item.dota.aghanims_scepter.description_0": "§7 Later we will learn the full power of this item",
+      "item.dota.dragon_lance": "Dragon Lance",
+      "item.dota.daedalus": "Daedalus",
+      "item.dota.daedalus.description_0": "§2 25% chance to deal 12 bonus damage"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -2826,7 +2995,10 @@
       "item.dota.vitality_booster": "Vitality Booster",
       "item.dota.point_booster": "Point Booster",
       "item.dota.energy_booster": "Energy Booster",
-      "item.dota.aghanims_scepter.description_0": "§7 Позже мы узнаем всю силу этого предмета"
+      "item.dota.aghanims_scepter.description_0": "§7 Позже мы узнаем всю силу этого предмета",
+      "item.dota.dragon_lance": "Dragon Lance",
+      "item.dota.daedalus": "Daedalus",
+      "item.dota.daedalus.description_0": "§2 25% шанс нанести 12 доп. урона"
     }
   },
   "metadata": {
@@ -2869,7 +3041,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "2.0.1",
+    "version": "2.1.0",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",
