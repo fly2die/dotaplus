@@ -2508,6 +2508,100 @@
           "src/main/java/com/f2d/dota/item/TangoItem.java"
         ]
       }
+    },
+    {
+      "name": "Tangopart",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tangopart",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/particles/tangopart.json",
+          "src/main/java/com/f2d/dota/client/particle/TangopartParticle.java"
+        ]
+      }
+    },
+    {
+      "name": "Tangorecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "tangorecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/tangorecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Harpoon",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "harpoon",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/models/item/harpoon.json",
+          "src/main/resources/assets/dota/models/item/harpoon_gui.json",
+          "src/main/resources/assets/dota/items/harpoon.json",
+          "src/main/java/com/f2d/dota/item/HarpoonItem.java"
+        ]
+      }
+    },
+    {
+      "name": "HarpoonPr",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "harpoon_pr",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "sourceentity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/HarpoonPrProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Harpoonrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "harpoonrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/harpoonrecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2639,6 +2733,14 @@
       ],
       "category": "player",
       "subtitle": ""
+    },
+    {
+      "name": "item.harpoon",
+      "files": [
+        "item.harpoon"
+      ],
+      "category": "player",
+      "subtitle": ""
     }
   ],
   "tag_elements": {
@@ -2653,6 +2755,7 @@
       "~QuellingAxe@CUSTOM:QuellingAxe"
     ],
     "ITEMS:minecraft:swords": [
+      "~Harpoon@CUSTOM:Harpoon",
       "~WitchBlade@CUSTOM:WitchBlade",
       "~Skypiercer@CUSTOM:Skypiercer",
       "~SkullBasher@CUSTOM:SkullBasher",
@@ -2783,6 +2886,9 @@
     ],
     "ITEMS:dota:witch_blade_repair_items": [
       "~WitchBlade@CUSTOM:CrystalIntelligence"
+    ],
+    "ITEMS:dota:harpoon_repair_items": [
+      "~Harpoon@CUSTOM:CrystalPower"
     ]
   },
   "tab_element_order": {
@@ -2803,6 +2909,7 @@
       "DragonLance",
       "EchoSabre",
       "FalconeBlade",
+      "Harpoon",
       "HeavensHalberd",
       "MonkeyKingBar",
       "Parasma",
@@ -2813,22 +2920,6 @@
       "SkullBasher",
       "Skypiercer",
       "WitchBlade",
-      "CrystalGlory",
-      "CrystalAlmighty",
-      "CrystalAgility",
-      "CrystalIntelligence",
-      "CrystalPower",
-      "BladeOfAlacrity",
-      "StaffOfWizardry",
-      "OgreAxe",
-      "VitalityBooster",
-      "PointBooster",
-      "EnergyBooster",
-      "DeepslateCrystalGlory",
-      "DeepslateCrystalAlmighty",
-      "DeepslateCrystalAgilitya",
-      "DeepslateCrystalIntelligence",
-      "DeepslateCrystalPower",
       "QuellingAxe",
       "BladesAttack",
       "BlitzKnuckles",
@@ -2849,7 +2940,23 @@
       "Platemail",
       "BladeMail",
       "AssaultCuirass",
-      "Tango"
+      "DeepslateCrystalGlory",
+      "DeepslateCrystalAlmighty",
+      "DeepslateCrystalAgilitya",
+      "DeepslateCrystalIntelligence",
+      "DeepslateCrystalPower",
+      "Tango",
+      "VitalityBooster",
+      "PointBooster",
+      "EnergyBooster",
+      "OgreAxe",
+      "StaffOfWizardry",
+      "BladeOfAlacrity",
+      "CrystalPower",
+      "CrystalIntelligence",
+      "CrystalAgility",
+      "CrystalAlmighty",
+      "CrystalGlory"
     ]
   },
   "language_map": {
@@ -2950,7 +3057,10 @@
       "item.dota.daedalus.description_0": "§2 25% chance to deal 12 bonus damage",
       "effect.dota.tangoeffect": "Tango",
       "item.dota.tango": "Tango",
-      "item.dota.tango.description_0": "§9 On eat: Tango effect for 30s"
+      "item.dota.tango.description_0": "§9 On eat: Tango effect for 30s",
+      "item.dota.harpoon": "Harpoon",
+      "item.dota.harpoon.description_0": "§2 On hit: strikes the target a second time",
+      "item.dota.harpoon.description_1": "§9 RMB on target: pulls in"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -3049,7 +3159,10 @@
       "item.dota.daedalus.description_0": "§2 25% шанс нанести 12 доп. урона",
       "effect.dota.tangoeffect": "Tango",
       "item.dota.tango": "Tango",
-      "item.dota.tango.description_0": "§9 При поедании: эффект Tango на 30 сек."
+      "item.dota.tango.description_0": "§9 При поедании: эффект Tango на 30 сек.",
+      "item.dota.harpoon": "Harpoon",
+      "item.dota.harpoon.description_0": "§2 При атаке: наносит второй удар по цели",
+      "item.dota.harpoon.description_1": "§9 ПКМ по цели: притягивает"
     }
   },
   "metadata": {
@@ -3059,6 +3172,8 @@
       "src/main/java/com/f2d/dota/mixin/PiglinAiMixin.java",
       "src/main/java/com/f2d/dota/init/DotaModArmorModels.java",
       "src/main/java/com/f2d/dota/init/DotaModMobEffects.java",
+      "src/main/java/com/f2d/dota/init/DotaModParticleTypes.java",
+      "src/main/java/com/f2d/dota/init/DotaModParticles.java",
       "src/main/java/com/f2d/dota/mixin/RepairItemRecipeMixin.java",
       "src/main/java/com/f2d/dota/mixin/ServerPlayerMixin.java",
       "src/main/java/com/f2d/dota/init/DotaModItems.java",
@@ -3093,7 +3208,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "2.1.0",
+    "version": "2.2.3",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",

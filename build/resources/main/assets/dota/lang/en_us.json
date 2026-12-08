@@ -97,5 +97,6 @@
   "item.dota.tango": "Tango",
   "item.dota.tango.description_0": "§9 On eat: Tango effect for 30s",
   "item.dota.harpoon": "Harpoon",
-  "item.dota.harpoon.description_0": "§2 On hit: strikes the target a second time"
+  "item.dota.harpoon.description_0": "§2 On hit: strikes the target a second time",
+  "item.dota.harpoon.description_1": "§9 RMB on target: pulls in"
 }

@@ -97,5 +97,6 @@
   "item.dota.tango": "Tango",
   "item.dota.tango.description_0": "§9 При поедании: эффект Tango на 30 сек.",
   "item.dota.harpoon": "Harpoon",
-  "item.dota.harpoon.description_0": "§2 При атаке: наносит второй удар по цели"
+  "item.dota.harpoon.description_0": "§2 При атаке: наносит второй удар по цели",
+  "item.dota.harpoon.description_1": "§9 ПКМ по цели: притягивает"
 }

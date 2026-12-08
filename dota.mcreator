@@ -2755,6 +2755,7 @@
       "~QuellingAxe@CUSTOM:QuellingAxe"
     ],
     "ITEMS:minecraft:swords": [
+      "~EchoSabre@CUSTOM:EchoSabre",
       "~Harpoon@CUSTOM:Harpoon",
       "~WitchBlade@CUSTOM:WitchBlade",
       "~Skypiercer@CUSTOM:Skypiercer",
@@ -2765,7 +2766,6 @@
       "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
       "~HeavensHalberd@CUSTOM:HeavensHalberd",
       "~FalconeBlade@CUSTOM:FalconeBlade",
-      "~EchoSabre@CUSTOM:EchoSabre",
       "~DragonLance@CUSTOM:DragonLance",
       "~Disperser@CUSTOM:Disperser",
       "~DiffusalBlade@CUSTOM:DiffusalBlade",
@@ -3208,7 +3208,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "2.2.0",
+    "version": "2.2.3",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",
