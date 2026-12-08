@@ -1,0 +1,26 @@
+{
+  "_fv": 92,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Tango",
+    "icon": "tangoeffect",
+    "color": {
+      "value": -13369498,
+      "falpha": 0.0
+    },
+    "particle": "CUSTOM:Tangopart",
+    "onAddedSound": "",
+    "isInstant": false,
+    "mobEffectCategory": "BENEFICIAL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "attribute": "MAX_HEALTH",
+        "amount": 2.0,
+        "operation": "ADD_VALUE"
+      }
+    ]
+  }
+}

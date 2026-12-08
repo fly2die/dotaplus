@@ -27,6 +27,7 @@ public class DotaModSounds {
 	public static SoundEvent ITEM_FORCE_STAFF;
 	public static SoundEvent ITEM_ROD_OF_ATOS;
 	public static SoundEvent ITEM_EULS_SCEPTER;
+	public static SoundEvent ITEM_HARPOON;
 
 	public static void load() {
 		ITEM_ABYSSAL_BLADE = register("item.abyssal_blade", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.abyssal_blade")));
@@ -45,6 +46,7 @@ public class DotaModSounds {
 		ITEM_FORCE_STAFF = register("item.force_staff", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.force_staff")));
 		ITEM_ROD_OF_ATOS = register("item.rod_of_atos", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.rod_of_atos")));
 		ITEM_EULS_SCEPTER = register("item.euls_scepter", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.euls_scepter")));
+		ITEM_HARPOON = register("item.harpoon", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.harpoon")));
 	}
 
 	private static SoundEvent register(String registryname, SoundEvent element) {

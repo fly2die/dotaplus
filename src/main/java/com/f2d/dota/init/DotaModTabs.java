@@ -35,6 +35,7 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.DRAGON_LANCE);
 					tabData.accept(DotaModItems.ECHO_SABRE);
 					tabData.accept(DotaModItems.FALCONE_BLADE);
+					tabData.accept(DotaModItems.HARPOON);
 					tabData.accept(DotaModItems.HEAVENS_HALBERD);
 					tabData.accept(DotaModItems.MONKEY_KING_BAR);
 					tabData.accept(DotaModItems.PARASMA);
@@ -45,22 +46,6 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.SKULL_BASHER);
 					tabData.accept(DotaModItems.SKYPIERCER);
 					tabData.accept(DotaModItems.WITCH_BLADE);
-					tabData.accept(DotaModItems.CRYSTAL_GLORY);
-					tabData.accept(DotaModItems.CRYSTAL_ALMIGHTY);
-					tabData.accept(DotaModItems.CRYSTAL_AGILITY);
-					tabData.accept(DotaModItems.CRYSTAL_INTELLIGENCE);
-					tabData.accept(DotaModItems.CRYSTAL_POWER);
-					tabData.accept(DotaModItems.BLADE_OF_ALACRITY);
-					tabData.accept(DotaModItems.STAFF_OF_WIZARDRY);
-					tabData.accept(DotaModItems.OGRE_AXE);
-					tabData.accept(DotaModItems.VITALITY_BOOSTER);
-					tabData.accept(DotaModItems.POINT_BOOSTER);
-					tabData.accept(DotaModItems.ENERGY_BOOSTER);
-					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_GLORY.asItem());
-					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_ALMIGHTY.asItem());
-					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_AGILITYA.asItem());
-					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_INTELLIGENCE.asItem());
-					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_POWER.asItem());
 					tabData.accept(DotaModItems.QUELLING_AXE);
 					tabData.accept(DotaModItems.BLADES_ATTACK);
 					tabData.accept(DotaModItems.BLITZ_KNUCKLES);
@@ -81,6 +66,23 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.PLATEMAIL_CHESTPLATE);
 					tabData.accept(DotaModItems.BLADE_MAIL_CHESTPLATE);
 					tabData.accept(DotaModItems.ASSAULT_CUIRASS_CHESTPLATE);
+					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_GLORY.asItem());
+					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_ALMIGHTY.asItem());
+					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_AGILITYA.asItem());
+					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_INTELLIGENCE.asItem());
+					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_POWER.asItem());
+					tabData.accept(DotaModItems.TANGO);
+					tabData.accept(DotaModItems.VITALITY_BOOSTER);
+					tabData.accept(DotaModItems.POINT_BOOSTER);
+					tabData.accept(DotaModItems.ENERGY_BOOSTER);
+					tabData.accept(DotaModItems.OGRE_AXE);
+					tabData.accept(DotaModItems.STAFF_OF_WIZARDRY);
+					tabData.accept(DotaModItems.BLADE_OF_ALACRITY);
+					tabData.accept(DotaModItems.CRYSTAL_POWER);
+					tabData.accept(DotaModItems.CRYSTAL_INTELLIGENCE);
+					tabData.accept(DotaModItems.CRYSTAL_AGILITY);
+					tabData.accept(DotaModItems.CRYSTAL_ALMIGHTY);
+					tabData.accept(DotaModItems.CRYSTAL_GLORY);
 				}).build());
 	}
 }

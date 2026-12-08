@@ -1,0 +1,31 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "dota:tango": 6
+    },
+    "minecraft:dropped": {
+      "minecraft:feather": 1,
+      "minecraft:chicken": 1
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 505,
+      "minecraft:time_since_rest": 1535,
+      "minecraft:walk_one_cm": 1549,
+      "minecraft:leave_game": 1,
+      "minecraft:damage_taken": 337,
+      "minecraft:play_time": 1535,
+      "minecraft:jump": 60,
+      "minecraft:time_since_death": 1535,
+      "minecraft:drop": 2,
+      "minecraft:sprint_one_cm": 3244,
+      "minecraft:fall_one_cm": 5860,
+      "minecraft:total_world_time": 1553,
+      "minecraft:fly_one_cm": 13179
+    },
+    "minecraft:picked_up": {
+      "minecraft:feather": 1,
+      "minecraft:chicken": 1
+    }
+  },
+  "DataVersion": 5023
+}

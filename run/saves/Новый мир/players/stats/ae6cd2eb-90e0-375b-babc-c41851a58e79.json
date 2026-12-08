@@ -1,0 +1,30 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 2006,
+      "minecraft:time_since_rest": 338,
+      "minecraft:walk_one_cm": 576,
+      "minecraft:total_world_time": 346,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 6331,
+      "minecraft:mob_kills": 4,
+      "minecraft:play_time": 338,
+      "minecraft:damage_dealt": 360,
+      "minecraft:jump": 8,
+      "minecraft:time_since_death": 338
+    },
+    "minecraft:used": {
+      "dota:harpoon": 4
+    },
+    "minecraft:killed": {
+      "minecraft:sheep": 2,
+      "minecraft:cow": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:white_wool": 2,
+      "minecraft:mutton": 3,
+      "minecraft:beef": 4
+    }
+  },
+  "DataVersion": 5023
+}

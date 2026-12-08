@@ -1,0 +1,24 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "dota:tango": 2
+    },
+    "minecraft:picked_up": {
+      "minecraft:slime_ball": 1
+    },
+    "minecraft:custom": {
+      "minecraft:damage_resisted": 9,
+      "minecraft:sprint_one_cm": 2469,
+      "minecraft:time_since_rest": 568,
+      "minecraft:walk_one_cm": 4561,
+      "minecraft:total_world_time": 575,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 806,
+      "minecraft:damage_taken": 6,
+      "minecraft:play_time": 568,
+      "minecraft:jump": 6,
+      "minecraft:time_since_death": 568
+    }
+  },
+  "DataVersion": 5023
+}

@@ -92,5 +92,11 @@
   "item.dota.aghanims_scepter.description_0": "§7 Later we will learn the full power of this item",
   "item.dota.dragon_lance": "Dragon Lance",
   "item.dota.daedalus": "Daedalus",
-  "item.dota.daedalus.description_0": "§2 25% chance to deal 12 bonus damage"
+  "item.dota.daedalus.description_0": "§2 25% chance to deal 12 bonus damage",
+  "effect.dota.tangoeffect": "Tango",
+  "item.dota.tango": "Tango",
+  "item.dota.tango.description_0": "§9 On eat: Tango effect for 30s",
+  "item.dota.harpoon": "Harpoon",
+  "item.dota.harpoon.description_0": "§2 On hit: strikes the target a second time",
+  "item.dota.harpoon.description_1": "§9 RMB on target: pulls in"
 }

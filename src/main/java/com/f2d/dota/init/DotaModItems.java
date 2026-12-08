@@ -80,6 +80,8 @@ public class DotaModItems {
 	public static Item ENERGY_BOOSTER;
 	public static Item DRAGON_LANCE;
 	public static Item DAEDALUS;
+	public static Item TANGO;
+	public static Item HARPOON;
 
 	public static void load() {
 		BATTLE_FURY = register("battle_fury", BattleFuryItem::new);
@@ -143,6 +145,8 @@ public class DotaModItems {
 		ENERGY_BOOSTER = register("energy_booster", EnergyBoosterItem::new);
 		DRAGON_LANCE = register("dragon_lance", DragonLanceItem::new);
 		DAEDALUS = register("daedalus", DaedalusItem::new);
+		TANGO = register("tango", TangoItem::new);
+		HARPOON = register("harpoon", HarpoonItem::new);
 	}
 
 	// Start of user code block custom items

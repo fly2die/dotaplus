@@ -13,13 +13,13 @@
     "recipeShapeless": true,
     "recipeSlots": [
       "",
-      "CUSTOM:CrystalAlmighty",
       "",
-      "CUSTOM:CrystalPower",
-      "",
-      "CUSTOM:CrystalPower",
       "",
       "CUSTOM:SkullBasher",
+      "CUSTOM:CrystalAlmighty",
+      "CUSTOM:DragonLance",
+      "",
+      "",
       ""
     ],
     "recipeReturnStack": "CUSTOM:AbyssalBlade",

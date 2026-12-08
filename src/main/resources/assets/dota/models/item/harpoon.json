@@ -1,0 +1,7 @@
+{
+  "parent": "dota:custom/harpoon",
+  "textures": {
+    "0": "dota:block/harpoon",
+    "particle": "dota:item/harpoon"
+  }
+}

@@ -2,10 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
+    "dota:skull_basher",
     "dota:crystal_almighty",
-    "dota:crystal_power",
-    "dota:crystal_power",
-    "dota:skull_basher"
+    "dota:dragon_lance"
   ],
   "result": {
     "id": "dota:abyssal_blade",

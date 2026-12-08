@@ -268,5 +268,19 @@ public class ProccesPKMbyModProcedure {
 				});
 			}
 		}
+		if ((sourceentity instanceof LivingEntity _livEnt ? _livEnt.getMainHandItem() : ItemStack.EMPTY).getItem() == DotaModItems.HARPOON) {
+			if (!(sourceentity instanceof Player _plrCldCheck150 && _plrCldCheck150.getCooldowns().isOnCooldown(new ItemStack(DotaModItems.HARPOON)))) {
+				if (sourceentity instanceof Player _player)
+					_player.getCooldowns().addCooldown(new ItemStack(DotaModItems.HARPOON), 200);
+				if (world instanceof Level _level) {
+					if (!_level.isClientSide()) {
+						_level.playSound(null, BlockPos.containing(x, y, z), BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.harpoon")), SoundSource.PLAYERS, (float) 0.8, (float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2));
+					} else {
+						_level.playLocalSound(x, y, z, BuiltInRegistries.SOUND_EVENT.getValue(Identifier.parse("dota:item.harpoon")), SoundSource.PLAYERS, (float) 0.8, (float) Mth.nextDouble(RandomSource.create(), 0.8, 1.2), false);
+					}
+				}
+				sourceentity.push((entity.getLookAngle().x), (entity.getLookAngle().y), (entity.getLookAngle().z));
+			}
+		}
 	}
 }

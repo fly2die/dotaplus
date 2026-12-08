@@ -92,5 +92,10 @@
   "item.dota.aghanims_scepter.description_0": "§7 Позже мы узнаем всю силу этого предмета",
   "item.dota.dragon_lance": "Dragon Lance",
   "item.dota.daedalus": "Daedalus",
-  "item.dota.daedalus.description_0": "§2 25% шанс нанести 12 доп. урона"
+  "item.dota.daedalus.description_0": "§2 25% шанс нанести 12 доп. урона",
+  "effect.dota.tangoeffect": "Tango",
+  "item.dota.tango": "Tango",
+  "item.dota.tango.description_0": "§9 При поедании: эффект Tango на 30 сек.",
+  "item.dota.harpoon": "Harpoon",
+  "item.dota.harpoon.description_0": "§2 При атаке: наносит второй удар по цели"
 }

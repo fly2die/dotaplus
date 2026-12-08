@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:used": {
+      "dota:tango": 2
+    },
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 2052,
+      "minecraft:time_since_rest": 337,
+      "minecraft:walk_one_cm": 3059,
+      "minecraft:total_world_time": 345,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 349,
+      "minecraft:play_time": 337,
+      "minecraft:jump": 3,
+      "minecraft:time_since_death": 337
+    }
+  },
+  "DataVersion": 5023
+}

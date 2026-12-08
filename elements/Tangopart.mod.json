@@ -1,0 +1,25 @@
+{
+  "_fv": 92,
+  "_type": "particle",
+  "definition": {
+    "texture": "tangopart",
+    "animate": true,
+    "frameDuration": 3,
+    "width": 0.2,
+    "height": 0.2,
+    "scale": {
+      "fixedValue": 1.0
+    },
+    "fixedScale": false,
+    "speedFactor": 0.0,
+    "gravity": 0.19999999999999998,
+    "maxAge": 20,
+    "maxAgeDiff": 5,
+    "angularVelocity": 0.0,
+    "angularAcceleration": 0.0,
+    "canCollide": true,
+    "alwaysShow": false,
+    "emissiveRendering": false,
+    "renderType": "OPAQUE"
+  }
+}
