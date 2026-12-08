@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "dota:block/crystal_power_block"
+    }
+  }
+}

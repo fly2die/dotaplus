@@ -47,6 +47,8 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.SKYPIERCER);
 					tabData.accept(DotaModItems.WITCH_BLADE);
 					tabData.accept(DotaModItems.QUELLING_AXE);
+					tabData.accept(DotaModItems.TANGO);
+					tabData.accept(DotaModItems.TOWN_PORTAL_SCROLL);
 					tabData.accept(DotaModItems.BLADES_ATTACK);
 					tabData.accept(DotaModItems.BLITZ_KNUCKLES);
 					tabData.accept(DotaModItems.BROADSWORD);
@@ -69,9 +71,11 @@ public class DotaModTabs {
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_GLORY.asItem());
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_ALMIGHTY.asItem());
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_AGILITYA.asItem());
+					tabData.accept(DotaModBlocks.CRYSTAL_AGILITY_BLOCK.asItem());
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_INTELLIGENCE.asItem());
+					tabData.accept(DotaModBlocks.CRYSTAL_INTELLIGENCE_BLOCK.asItem());
 					tabData.accept(DotaModBlocks.DEEPSLATE_CRYSTAL_POWER.asItem());
-					tabData.accept(DotaModItems.TANGO);
+					tabData.accept(DotaModBlocks.CRYSTAL_POWER_BLOCK.asItem());
 					tabData.accept(DotaModItems.VITALITY_BOOSTER);
 					tabData.accept(DotaModItems.POINT_BOOSTER);
 					tabData.accept(DotaModItems.ENERGY_BOOSTER);

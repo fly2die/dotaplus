@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    "b "
+  ],
+  "key": {
+    "a": "minecraft:paper",
+    "b": "dota:crystal_glory"
+  },
+  "result": {
+    "id": "dota:town_portal_scroll",
+    "count": 1
+  }
+}

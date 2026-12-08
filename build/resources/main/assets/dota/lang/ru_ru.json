@@ -65,7 +65,7 @@
   "item.dota.bloodthorn": "Bloodthorn",
   "item.dota.orchid_malevolence.description_0": "§9 ПКМ по цели: через 5 сек. наносит 16% от макс. здоровья",
   "item.dota.bloodthorn.description_0": "§9 ПКМ по цели: через 5 сек. наносит 20% от макс. здоровья",
-  "item.dota.radiance": "Radiance",
+  "item.dota.radiance": "Radian",
   "item.dota.radiance.description_0": "§9 ПКМ с предметом в руке: 8 сек. наносит магический урон всем сущностям в радиусе 8 блоков",
   "item.dota.force_staff": "Force Staff",
   "item.dota.blade_of_alacrity": "Blade of Alacrity",
@@ -98,5 +98,11 @@
   "item.dota.tango.description_0": "§9 При поедании: эффект Tango на 30 сек.",
   "item.dota.harpoon": "Harpoon",
   "item.dota.harpoon.description_0": "§2 При атаке: наносит второй удар по цели",
-  "item.dota.harpoon.description_1": "§9 ПКМ по цели: притягивает"
+  "item.dota.harpoon.description_1": "§9 ПКМ по цели: притягивает",
+  "item.dota.town_portal_scroll": "Town Portal Scroll",
+  "effect.dota.townportalscrolleffect": "Телепортация",
+  "item.dota.town_portal_scroll.description_0": "§9 При использовании: телепортирует в точку возврата через 3 сек.",
+  "item.dota.crystal_agility_block": "Блок Кристалла Ловкости",
+  "item.dota.crystal_intelligence_block": "Блок Кристалла Интеллекта",
+  "item.dota.crystal_power_block": "Блок Кристалла Силы"
 }

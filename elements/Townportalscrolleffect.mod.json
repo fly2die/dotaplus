@@ -1,0 +1,28 @@
+{
+  "_fv": 92,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Teleport",
+    "icon": "townportalscrolleffect",
+    "color": {
+      "value": -13312,
+      "falpha": 0.0
+    },
+    "particle": "CUSTOM:Townportalscrollpart",
+    "onAddedSound": "",
+    "isInstant": false,
+    "mobEffectCategory": "NEUTRAL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "attribute": "MOVEMENT_SPEED",
+        "amount": -0.1,
+        "operation": "ADD_VALUE"
+      }
+    ],
+    "onStarted": "TownportalscrolleffectPr1",
+    "onExpired": "TownportalscrolleffectPr2"
+  }
+}

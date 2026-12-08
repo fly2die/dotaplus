@@ -134,5 +134,13 @@
         "stream": false
       }
     ]
+  },
+  "item.town_portal_scroll": {
+    "sounds": [
+      {
+        "name": "dota:item.town_portal_scroll",
+        "stream": false
+      }
+    ]
   }
 }

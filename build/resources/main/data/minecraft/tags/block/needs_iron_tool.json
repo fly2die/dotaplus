@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "dota:crystal_intelligence_block",
+    "dota:crystal_power_block",
+    "dota:crystal_agility_block"
+  ]
+}

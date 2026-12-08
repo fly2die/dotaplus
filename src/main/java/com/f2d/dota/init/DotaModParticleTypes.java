@@ -14,9 +14,11 @@ import com.f2d.dota.DotaMod;
 
 public class DotaModParticleTypes {
 	public static final SimpleParticleType TANGOPART = FabricParticleTypes.simple();
+	public static final SimpleParticleType TOWNPORTALSCROLLPART = FabricParticleTypes.simple();
 
 	public static void load() {
 		register("tangopart", TANGOPART);
+		register("townportalscrollpart", TOWNPORTALSCROLLPART);
 	}
 
 	private static void register(String registryname, SimpleParticleType element) {

@@ -1,10 +1,13 @@
 {
   "replace": false,
   "values": [
+    "dota:crystal_intelligence_block",
     "dota:deepslate_crystal_agilitya",
     "dota:deepslate_crystal_glory",
+    "dota:crystal_power_block",
     "dota:deepslate_crystal_intelligence",
     "dota:deepslate_crystal_power",
+    "dota:crystal_agility_block",
     "dota:deepslate_crystal_almighty"
   ]
 }

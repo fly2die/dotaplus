@@ -12,11 +12,7 @@ import net.minecraft.core.registries.Registries;
 
 import java.util.function.Function;
 
-import com.f2d.dota.block.DeepslateCrystalPowerBlock;
-import com.f2d.dota.block.DeepslateCrystalIntelligenceBlock;
-import com.f2d.dota.block.DeepslateCrystalGloryBlock;
-import com.f2d.dota.block.DeepslateCrystalAlmightyBlock;
-import com.f2d.dota.block.DeepslateCrystalAgilityaBlock;
+import com.f2d.dota.block.*;
 import com.f2d.dota.DotaMod;
 
 public class DotaModBlocks {
@@ -25,6 +21,9 @@ public class DotaModBlocks {
 	public static Block DEEPSLATE_CRYSTAL_GLORY;
 	public static Block DEEPSLATE_CRYSTAL_INTELLIGENCE;
 	public static Block DEEPSLATE_CRYSTAL_POWER;
+	public static Block CRYSTAL_AGILITY_BLOCK;
+	public static Block CRYSTAL_INTELLIGENCE_BLOCK;
+	public static Block CRYSTAL_POWER_BLOCK;
 
 	public static void load() {
 		DEEPSLATE_CRYSTAL_AGILITYA = register("deepslate_crystal_agilitya", DeepslateCrystalAgilityaBlock::new);
@@ -32,6 +31,9 @@ public class DotaModBlocks {
 		DEEPSLATE_CRYSTAL_GLORY = register("deepslate_crystal_glory", DeepslateCrystalGloryBlock::new);
 		DEEPSLATE_CRYSTAL_INTELLIGENCE = register("deepslate_crystal_intelligence", DeepslateCrystalIntelligenceBlock::new);
 		DEEPSLATE_CRYSTAL_POWER = register("deepslate_crystal_power", DeepslateCrystalPowerBlock::new);
+		CRYSTAL_AGILITY_BLOCK = register("crystal_agility_block", CrystalAgilityBlockBlock::new);
+		CRYSTAL_INTELLIGENCE_BLOCK = register("crystal_intelligence_block", CrystalIntelligenceBlockBlock::new);
+		CRYSTAL_POWER_BLOCK = register("crystal_power_block", CrystalPowerBlockBlock::new);
 	}
 
 	// Start of user code block custom blocks

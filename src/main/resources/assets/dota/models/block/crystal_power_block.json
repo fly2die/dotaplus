@@ -1,0 +1,7 @@
+{
+  "parent": "block/cube_all",
+  "textures": {
+    "all": "dota:block/crystal_power_block",
+    "particle": "dota:block/crystal_power_block"
+  }
+}
