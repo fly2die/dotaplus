@@ -2661,6 +2661,10 @@
       "metadata": {
         "dependencies": [
           {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
             "name": "x",
             "type": "number"
           },
@@ -2683,24 +2687,6 @@
       }
     },
     {
-      "name": "TownportalscrolleffectPr2",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "townportalscrolleffect_pr_2",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ],
-        "files": [
-          "src/main/java/com/f2d/dota/procedures/TownportalscrolleffectPr2Procedure.java"
-        ]
-      }
-    },
-    {
       "name": "Townportalscrolleffect",
       "type": "potioneffect",
       "compiles": true,
@@ -2709,6 +2695,105 @@
       "metadata": {
         "files": [
           "src/main/java/com/f2d/dota/potion/TownportalscrolleffectMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "CrystalAgilityBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystal_agility_block",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/block/CrystalAgilityBlockBlock.java",
+          "src/main/resources/data/dota/loot_table/blocks/crystal_agility_block.json",
+          "src/main/resources/assets/dota/models/block/crystal_agility_block.json",
+          "src/main/resources/assets/dota/models/item/crystal_agility_block.json",
+          "src/main/resources/assets/dota/blockstates/crystal_agility_block.json",
+          "src/main/resources/assets/dota/items/crystal_agility_block.json"
+        ]
+      }
+    },
+    {
+      "name": "CrystalIntelligenceBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystal_intelligence_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/models/block/crystal_intelligence_block.json",
+          "src/main/resources/assets/dota/models/item/crystal_intelligence_block.json",
+          "src/main/resources/assets/dota/blockstates/crystal_intelligence_block.json",
+          "src/main/java/com/f2d/dota/block/CrystalIntelligenceBlockBlock.java",
+          "src/main/resources/data/dota/loot_table/blocks/crystal_intelligence_block.json",
+          "src/main/resources/assets/dota/items/crystal_intelligence_block.json"
+        ]
+      }
+    },
+    {
+      "name": "CrystalPowerBlock",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystal_power_block",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/models/block/crystal_power_block.json",
+          "src/main/resources/assets/dota/blockstates/crystal_power_block.json",
+          "src/main/resources/assets/dota/items/crystal_power_block.json",
+          "src/main/java/com/f2d/dota/block/CrystalPowerBlockBlock.java",
+          "src/main/resources/assets/dota/models/item/crystal_power_block.json",
+          "src/main/resources/data/dota/loot_table/blocks/crystal_power_block.json"
+        ]
+      }
+    },
+    {
+      "name": "Townportalscrollrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "townportalscrollrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/townportalscrollrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalagilityblockrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalagilityblockrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalagilityblockrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalintelligenceblockrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalintelligenceblockrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalintelligenceblockrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "CrystalpowerblockRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalpowerblock_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalpowerblock_recipe.json"
         ]
       }
     }
@@ -2903,6 +2988,9 @@
       "~DivineRapier@CUSTOM:DivineRapier"
     ],
     "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
+      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
+      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
       "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
@@ -2917,6 +3005,9 @@
       "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
     ],
     "BLOCKS:minecraft:blocks_motion": [
+      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
+      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
+      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock",
       "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
       "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
       "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
@@ -2951,9 +3042,6 @@
     ],
     "ITEMS:dota:crystalys_repair_items": [
       "~Crystalys@CUSTOM:CrystalPower"
-    ],
-    "ITEMS:minecraft:pickaxes": [
-      "~Daedalus@CUSTOM:Daedalus"
     ],
     "ITEMS:dota:daedalus_repair_items": [
       "~Daedalus@CUSTOM:CrystalPower"
@@ -3006,6 +3094,14 @@
     ],
     "ITEMS:dota:harpoon_repair_items": [
       "~Harpoon@CUSTOM:CrystalPower"
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
+      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
+      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~Daedalus@CUSTOM:Daedalus"
     ]
   },
   "tab_element_order": {
@@ -3062,8 +3158,11 @@
       "DeepslateCrystalGlory",
       "DeepslateCrystalAlmighty",
       "DeepslateCrystalAgilitya",
+      "CrystalAgilityBlock",
       "DeepslateCrystalIntelligence",
+      "CrystalIntelligenceBlock",
       "DeepslateCrystalPower",
+      "CrystalPowerBlock",
       "VitalityBooster",
       "PointBooster",
       "EnergyBooster",
@@ -3173,15 +3272,18 @@
       "item.dota.dragon_lance": "Dragon Lance",
       "item.dota.daedalus": "Daedalus",
       "item.dota.daedalus.description_0": "§2 25% chance to deal 12 bonus damage",
-      "effect.dota.tangoeffect": "Tango",
+      "effect.dota.tangoeffect": "Танго",
       "item.dota.tango": "Tango",
       "item.dota.tango.description_0": "§9 On eat: Tango effect for 30s",
       "item.dota.harpoon": "Harpoon",
       "item.dota.harpoon.description_0": "§2 On hit: strikes the target a second time",
       "item.dota.harpoon.description_1": "§9 RMB on target: pulls in",
-      "subtitles.item.town_portal_scroll": "",
       "item.dota.town_portal_scroll": "Town Portal Scroll",
-      "effect.dota.townportalscrolleffect": "Teleport"
+      "effect.dota.townportalscrolleffect": "Teleport",
+      "item.dota.town_portal_scroll.description_0": "§9 On use: teleports to the return point after 3s",
+      "item.dota.crystal_agility_block": "Crystal Agility Block",
+      "item.dota.crystal_intelligence_block": "Crystal Intelligence Block",
+      "item.dota.crystal_power_block": "Crystal Power Block"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -3250,7 +3352,7 @@
       "item.dota.bloodthorn": "Bloodthorn",
       "item.dota.orchid_malevolence.description_0": "§9 ПКМ по цели: через 5 сек. наносит 16% от макс. здоровья",
       "item.dota.bloodthorn.description_0": "§9 ПКМ по цели: через 5 сек. наносит 20% от макс. здоровья",
-      "item.dota.radiance": "Radiance",
+      "item.dota.radiance": "Radian",
       "item.dota.radiance.description_0": "§9 ПКМ с предметом в руке: 8 сек. наносит магический урон всем сущностям в радиусе 8 блоков",
       "item.dota.force_staff": "Force Staff",
       "item.dota.blade_of_alacrity": "Blade of Alacrity",
@@ -3284,9 +3386,12 @@
       "item.dota.harpoon": "Harpoon",
       "item.dota.harpoon.description_0": "§2 При атаке: наносит второй удар по цели",
       "item.dota.harpoon.description_1": "§9 ПКМ по цели: притягивает",
-      "subtitles.item.town_portal_scroll": "",
       "item.dota.town_portal_scroll": "Town Portal Scroll",
-      "effect.dota.townportalscrolleffect": "Teleport"
+      "effect.dota.townportalscrolleffect": "Телепортация",
+      "item.dota.town_portal_scroll.description_0": "§9 При использовании: телепортирует в точку возврата через 3 сек.",
+      "item.dota.crystal_agility_block": "Блок Кристалла Ловкости",
+      "item.dota.crystal_intelligence_block": "Блок Кристалла Интеллекта",
+      "item.dota.crystal_power_block": "Блок Кристалла Силы"
     }
   },
   "metadata": {
@@ -3332,7 +3437,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "2.2.3",
+    "version": "2.2.9",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",
