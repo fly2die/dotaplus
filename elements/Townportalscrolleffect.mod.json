@@ -21,8 +21,6 @@
         "amount": -0.1,
         "operation": "ADD_VALUE"
       }
-    ],
-    "onStarted": "TownportalscrolleffectPr1",
-    "onExpired": "TownportalscrolleffectPr2"
+    ]
   }
 }

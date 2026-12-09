@@ -18,7 +18,7 @@ import java.util.function.Consumer;
 import com.f2d.dota.procedures.DaedalusPrProcedure;
 
 public class DaedalusItem extends Item {
-	private static final ToolMaterial TOOL_MATERIAL = new ToolMaterial(BlockTags.INCORRECT_FOR_WOODEN_TOOL, 100, 8.5f, 0, 15, TagKey.create(Registries.ITEM, Identifier.parse("dota:daedalus_repair_items")));
+	private static final ToolMaterial TOOL_MATERIAL = new ToolMaterial(BlockTags.INCORRECT_FOR_WOODEN_TOOL, 1700, 8.5f, 0, 15, TagKey.create(Registries.ITEM, Identifier.parse("dota:daedalus_repair_items")));
 
 	public DaedalusItem(Item.Properties properties) {
 		super(properties.pickaxe(TOOL_MATERIAL, 7f, -3f).rarity(Rarity.RARE));

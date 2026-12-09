@@ -1,0 +1,23 @@
+{
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "minecraft:frozen_river": "2026-12-09 22:23:15 +0300",
+      "minecraft:taiga": "2026-12-09 22:23:22 +0300",
+      "minecraft:deep_dark": "2026-12-09 22:23:10 +0300",
+      "minecraft:grove": "2026-12-09 22:22:44 +0300",
+      "minecraft:stony_shore": "2026-12-09 22:23:23 +0300",
+      "minecraft:lush_caves": "2026-12-09 22:23:03 +0300",
+      "minecraft:old_growth_spruce_taiga": "2026-12-09 22:24:22 +0300",
+      "minecraft:dripstone_caves": "2026-12-09 22:22:56 +0300",
+      "minecraft:snowy_taiga": "2026-12-09 22:23:01 +0300"
+    },
+    "done": false
+  },
+  "minecraft:recipes/decorations/crafting_table": {
+    "criteria": {
+      "unlock_right_away": "2026-12-09 22:22:43 +0300"
+    },
+    "done": true
+  },
+  "DataVersion": 5023
+}

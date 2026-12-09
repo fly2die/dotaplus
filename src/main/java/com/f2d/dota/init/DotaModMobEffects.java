@@ -9,8 +9,6 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.Registry;
 import net.minecraft.core.Holder;
 
-import net.fabricmc.fabric.api.entity.event.v1.effect.ServerMobEffectEvents;
-
 import java.util.function.Supplier;
 
 import com.f2d.dota.potion.TownportalscrolleffectMobEffect;
@@ -24,11 +22,6 @@ public class DotaModMobEffects {
 	public static void load() {
 		TANGOEFFECT = register("tangoeffect", TangoeffectMobEffect::new);
 		TOWNPORTALSCROLLEFFECT = register("townportalscrolleffect", TownportalscrolleffectMobEffect::new);
-		ServerMobEffectEvents.AFTER_REMOVE.register((effect, entity, ctx) -> {
-			if (!ctx.isFromCommand()) {
-				TownportalscrolleffectMobEffect.onExpired(effect, entity);
-			}
-		});
 	}
 
 	private static Holder<MobEffect> register(String registryname, Supplier<MobEffect> element) {

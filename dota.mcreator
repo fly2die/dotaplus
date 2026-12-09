@@ -2661,6 +2661,10 @@
       "metadata": {
         "dependencies": [
           {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
             "name": "x",
             "type": "number"
           },
@@ -2679,24 +2683,6 @@
         ],
         "files": [
           "src/main/java/com/f2d/dota/procedures/TownportalscrolleffectPr1Procedure.java"
-        ]
-      }
-    },
-    {
-      "name": "TownportalscrolleffectPr2",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "townportalscrolleffect_pr_2",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ],
-        "files": [
-          "src/main/java/com/f2d/dota/procedures/TownportalscrolleffectPr2Procedure.java"
         ]
       }
     },
@@ -2772,6 +2758,42 @@
       "metadata": {
         "files": [
           "src/main/resources/data/dota/recipe/townportalscrollrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalagilityblockrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalagilityblockrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalagilityblockrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Crystalintelligenceblockrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalintelligenceblockrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalintelligenceblockrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "CrystalpowerblockRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "crystalpowerblock_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/crystalpowerblock_recipe.json"
         ]
       }
     }
@@ -3021,9 +3043,6 @@
     "ITEMS:dota:crystalys_repair_items": [
       "~Crystalys@CUSTOM:CrystalPower"
     ],
-    "ITEMS:minecraft:pickaxes": [
-      "~Daedalus@CUSTOM:Daedalus"
-    ],
     "ITEMS:dota:daedalus_repair_items": [
       "~Daedalus@CUSTOM:CrystalPower"
     ],
@@ -3080,6 +3099,9 @@
       "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
       "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
       "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~Daedalus@CUSTOM:Daedalus"
     ]
   },
   "tab_element_order": {
@@ -3415,7 +3437,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "2.2.6",
+    "version": "2.2.9",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",

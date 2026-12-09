@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "dota:crystal_agility"
+  },
+  "result": {
+    "id": "dota:crystal_agility_block",
+    "count": 1
+  }
+}

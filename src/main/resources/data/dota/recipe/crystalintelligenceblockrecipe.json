@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "dota:crystal_intelligence"
+  },
+  "result": {
+    "id": "dota:crystal_intelligence_block",
+    "count": 1
+  }
+}
