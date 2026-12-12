@@ -1,0 +1,20 @@
+{
+  "_fv": 92,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Enchanted Mango",
+    "icon": "enchantedmangoeffect",
+    "color": {
+      "value": -1,
+      "falpha": 0.0
+    },
+    "particle": "CUSTOM:Enchantedmangopart",
+    "onAddedSound": "CUSTOM:item.enchanted_mango",
+    "isInstant": true,
+    "mobEffectCategory": "NEUTRAL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": []
+  }
+}

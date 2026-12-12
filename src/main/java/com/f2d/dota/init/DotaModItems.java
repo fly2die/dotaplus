@@ -87,6 +87,8 @@ public class DotaModItems {
 	public static Item CRYSTAL_INTELLIGENCE_BLOCK;
 	public static Item CRYSTAL_POWER_BLOCK;
 	public static Item BLINK_DAGGER;
+	public static Item ENCHANTED_MANGO;
+	public static Item HEALING_SALVE;
 
 	public static void load() {
 		BATTLE_FURY = register("battle_fury", BattleFuryItem::new);
@@ -157,6 +159,8 @@ public class DotaModItems {
 		CRYSTAL_INTELLIGENCE_BLOCK = block(DotaModBlocks.CRYSTAL_INTELLIGENCE_BLOCK, "crystal_intelligence_block");
 		CRYSTAL_POWER_BLOCK = block(DotaModBlocks.CRYSTAL_POWER_BLOCK, "crystal_power_block");
 		BLINK_DAGGER = register("blink_dagger", BlinkDaggerItem::new);
+		ENCHANTED_MANGO = register("enchanted_mango", EnchantedMangoItem::new);
+		HEALING_SALVE = register("healing_salve", HealingSalveItem::new);
 	}
 
 	// Start of user code block custom items

@@ -48,6 +48,8 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.WITCH_BLADE);
 					tabData.accept(DotaModItems.QUELLING_AXE);
 					tabData.accept(DotaModItems.TANGO);
+					tabData.accept(DotaModItems.ENCHANTED_MANGO);
+					tabData.accept(DotaModItems.HEALING_SALVE);
 					tabData.accept(DotaModItems.TOWN_PORTAL_SCROLL);
 					tabData.accept(DotaModItems.BLADES_ATTACK);
 					tabData.accept(DotaModItems.BLITZ_KNUCKLES);

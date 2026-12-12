@@ -106,5 +106,11 @@
   "item.dota.crystal_intelligence_block": "Блок Кристалла Интеллекта",
   "item.dota.crystal_power_block": "Блок Кристалла Силы",
   "item.dota.blink_dagger": "Blink Dagger",
-  "subtitles.item.blink_dagger": ""
+  "item.dota.blink_dagger.description_0": "§9 При использовании: телепортирует на 6 блоков",
+  "effect.dota.enchantedmangoeffect": "Волшебное Манго",
+  "item.dota.enchanted_mango": "Enchanted Mango",
+  "item.dota.healing_salve": "Healing Salve",
+  "effect.dota.healingsalveeffect": "Healing Salve",
+  "item.dota.enchanted_mango.description_0": "§9 При поедании: эффект Enchanted Mango",
+  "item.dota.healing_salve.description_0": "§9 При выпивании: эффект Healing Salve"
 }

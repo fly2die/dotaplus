@@ -1,0 +1,21 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 3563,
+      "minecraft:time_since_rest": 955,
+      "minecraft:walk_one_cm": 2853,
+      "minecraft:total_world_time": 968,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 3044,
+      "minecraft:play_time": 955,
+      "minecraft:jump": 14,
+      "minecraft:time_since_death": 955
+    },
+    "minecraft:used": {
+      "dota:crystal_agility_block": 4,
+      "dota:crystal_intelligence_block": 3,
+      "dota:crystal_power_block": 3
+    }
+  },
+  "DataVersion": 5023
+}

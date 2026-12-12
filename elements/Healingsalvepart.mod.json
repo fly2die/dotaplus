@@ -1,0 +1,25 @@
+{
+  "_fv": 92,
+  "_type": "particle",
+  "definition": {
+    "texture": "healingsalvepart",
+    "animate": true,
+    "frameDuration": 1,
+    "width": 0.2,
+    "height": 0.2,
+    "scale": {
+      "fixedValue": 1.0
+    },
+    "fixedScale": false,
+    "speedFactor": 0.1,
+    "gravity": -0.1,
+    "maxAge": 8,
+    "maxAgeDiff": 2,
+    "angularVelocity": 0.0,
+    "angularAcceleration": 0.0,
+    "canCollide": true,
+    "alwaysShow": false,
+    "emissiveRendering": true,
+    "renderType": "OPAQUE"
+  }
+}

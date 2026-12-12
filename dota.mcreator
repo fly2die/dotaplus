@@ -2873,6 +2873,189 @@
           "src/main/resources/assets/dota/particles/blinkdaggerpart.json"
         ]
       }
+    },
+    {
+      "name": "EnchantedMangoPr",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "enchanted_mango_pr",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/EnchantedMangoPrProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Enchantedmangopart",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "enchantedmangopart",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/client/particle/EnchantedmangopartParticle.java",
+          "src/main/resources/assets/dota/particles/enchantedmangopart.json"
+        ]
+      }
+    },
+    {
+      "name": "Enchantedmangoeffect",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "enchantedmangoeffect",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/potion/EnchantedmangoeffectMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "EnchantedMango",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "enchanted_mango",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/item/EnchantedMangoItem.java",
+          "src/main/resources/assets/dota/models/item/enchanted_mango.json",
+          "src/main/resources/assets/dota/items/enchanted_mango.json"
+        ]
+      }
+    },
+    {
+      "name": "Enchantedmangorecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "enchantedmangorecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/enchantedmangorecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "HealingSalve",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "healing_salve",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/models/item/healing_salve.json",
+          "src/main/java/com/f2d/dota/item/HealingSalveItem.java",
+          "src/main/resources/assets/dota/items/healing_salve.json"
+        ]
+      }
+    },
+    {
+      "name": "Healingsalvepart",
+      "type": "particle",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "healingsalvepart",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/client/particle/HealingsalvepartParticle.java",
+          "src/main/resources/assets/dota/particles/healingsalvepart.json"
+        ]
+      }
+    },
+    {
+      "name": "Healingsalveeffect",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "healingsalveeffect",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/potion/HealingsalveeffectMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "HealingSalvePr",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "healing_salve_pr",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/HealingSalvePrProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "HealingsalveeffectPr",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "healingsalveeffect_pr",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/HealingsalveeffectPrProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Healingsalverecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "healingsalverecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/healingsalverecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -3025,6 +3208,22 @@
       "name": "item.blink_dagger",
       "files": [
         "item.blink_dagger"
+      ],
+      "category": "player",
+      "subtitle": ""
+    },
+    {
+      "name": "item.enchanted_mango",
+      "files": [
+        "item.enchanted_mango"
+      ],
+      "category": "player",
+      "subtitle": ""
+    },
+    {
+      "name": "item.healing_salve",
+      "files": [
+        "item.healing_salve"
       ],
       "category": "player",
       "subtitle": ""
@@ -3220,6 +3419,8 @@
       "WitchBlade",
       "QuellingAxe",
       "Tango",
+      "EnchantedMango",
+      "HealingSalve",
       "TownPortalScroll",
       "BladesAttack",
       "BlitzKnuckles",
@@ -3358,7 +3559,7 @@
       "item.dota.dragon_lance": "Dragon Lance",
       "item.dota.daedalus": "Daedalus",
       "item.dota.daedalus.description_0": "§2 25% chance to deal 12 bonus damage",
-      "effect.dota.tangoeffect": "Танго",
+      "effect.dota.tangoeffect": "Tango",
       "item.dota.tango": "Tango",
       "item.dota.tango.description_0": "§9 On eat: Tango effect for 30s",
       "item.dota.harpoon": "Harpoon",
@@ -3371,7 +3572,13 @@
       "item.dota.crystal_intelligence_block": "Crystal Intelligence Block",
       "item.dota.crystal_power_block": "Crystal Power Block",
       "item.dota.blink_dagger": "Blink Dagger",
-      "item.dota.blink_dagger.description_0": "§9 On use: teleports 6 blocks"
+      "item.dota.blink_dagger.description_0": "§9 On use: teleports 6 blocks",
+      "effect.dota.enchantedmangoeffect": "Enchanted Mango",
+      "item.dota.enchanted_mango": "Enchanted Mango",
+      "item.dota.healing_salve": "Healing Salve",
+      "effect.dota.healingsalveeffect": "Healing Salve",
+      "item.dota.enchanted_mango.description_0": "§9 On eat: Enchanted Mango effect",
+      "item.dota.healing_salve.description_0": "§9 On drink: Healing Salve effect"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -3481,7 +3688,13 @@
       "item.dota.crystal_intelligence_block": "Блок Кристалла Интеллекта",
       "item.dota.crystal_power_block": "Блок Кристалла Силы",
       "item.dota.blink_dagger": "Blink Dagger",
-      "item.dota.blink_dagger.description_0": "§9 При использовании: телепортирует на 6 блоков"
+      "item.dota.blink_dagger.description_0": "§9 При использовании: телепортирует на 6 блоков",
+      "effect.dota.enchantedmangoeffect": "Волшебное Манго",
+      "item.dota.enchanted_mango": "Enchanted Mango",
+      "item.dota.healing_salve": "Healing Salve",
+      "effect.dota.healingsalveeffect": "Healing Salve",
+      "item.dota.enchanted_mango.description_0": "§9 При поедании: эффект Enchanted Mango",
+      "item.dota.healing_salve.description_0": "§9 При выпивании: эффект Healing Salve"
     }
   },
   "metadata": {
@@ -3527,7 +3740,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "2.4.2",
+    "version": "2.5.1",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",

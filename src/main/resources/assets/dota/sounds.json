@@ -150,5 +150,21 @@
         "stream": false
       }
     ]
+  },
+  "item.enchanted_mango": {
+    "sounds": [
+      {
+        "name": "dota:item.enchanted_mango",
+        "stream": false
+      }
+    ]
+  },
+  "item.healing_salve": {
+    "sounds": [
+      {
+        "name": "dota:item.healing_salve",
+        "stream": false
+      }
+    ]
   }
 }

@@ -1,0 +1,20 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 435,
+      "minecraft:time_since_rest": 858,
+      "minecraft:walk_one_cm": 4427,
+      "minecraft:total_world_time": 864,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 2471,
+      "minecraft:play_time": 858,
+      "minecraft:jump": 14,
+      "minecraft:time_since_death": 858
+    },
+    "minecraft:used": {
+      "dota:tango": 2,
+      "dota:enchanted_mango": 3
+    }
+  },
+  "DataVersion": 5023
+}

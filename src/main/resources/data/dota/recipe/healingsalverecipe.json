@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    "b "
+  ],
+  "key": {
+    "a": "minecraft:emerald",
+    "b": "dota:tango"
+  },
+  "result": {
+    "id": "dota:healing_salve",
+    "count": 1
+  }
+}

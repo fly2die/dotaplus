@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "ab",
+    "ba"
+  ],
+  "key": {
+    "a": "minecraft:glow_berries",
+    "b": "minecraft:lapis_lazuli"
+  },
+  "result": {
+    "id": "dota:enchanted_mango",
+    "count": 2
+  }
+}

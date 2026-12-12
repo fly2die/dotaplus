@@ -16,11 +16,15 @@ public class DotaModParticleTypes {
 	public static final SimpleParticleType TANGOPART = FabricParticleTypes.simple();
 	public static final SimpleParticleType TOWNPORTALSCROLLPART = FabricParticleTypes.simple();
 	public static final SimpleParticleType BLINKDAGGERPART = FabricParticleTypes.simple();
+	public static final SimpleParticleType ENCHANTEDMANGOPART = FabricParticleTypes.simple();
+	public static final SimpleParticleType HEALINGSALVEPART = FabricParticleTypes.simple();
 
 	public static void load() {
 		register("tangopart", TANGOPART);
 		register("townportalscrollpart", TOWNPORTALSCROLLPART);
 		register("blinkdaggerpart", BLINKDAGGERPART);
+		register("enchantedmangopart", ENCHANTEDMANGOPART);
+		register("healingsalvepart", HEALINGSALVEPART);
 	}
 
 	private static void register(String registryname, SimpleParticleType element) {

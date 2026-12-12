@@ -93,7 +93,7 @@
   "item.dota.dragon_lance": "Dragon Lance",
   "item.dota.daedalus": "Daedalus",
   "item.dota.daedalus.description_0": "§2 25% chance to deal 12 bonus damage",
-  "effect.dota.tangoeffect": "Танго",
+  "effect.dota.tangoeffect": "Tango",
   "item.dota.tango": "Tango",
   "item.dota.tango.description_0": "§9 On eat: Tango effect for 30s",
   "item.dota.harpoon": "Harpoon",
@@ -106,5 +106,11 @@
   "item.dota.crystal_intelligence_block": "Crystal Intelligence Block",
   "item.dota.crystal_power_block": "Crystal Power Block",
   "item.dota.blink_dagger": "Blink Dagger",
-  "subtitles.item.blink_dagger": ""
+  "item.dota.blink_dagger.description_0": "§9 On use: teleports 6 blocks",
+  "effect.dota.enchantedmangoeffect": "Enchanted Mango",
+  "item.dota.enchanted_mango": "Enchanted Mango",
+  "item.dota.healing_salve": "Healing Salve",
+  "effect.dota.healingsalveeffect": "Healing Salve",
+  "item.dota.enchanted_mango.description_0": "§9 On eat: Enchanted Mango effect",
+  "item.dota.healing_salve.description_0": "§9 On drink: Healing Salve effect"
 }
