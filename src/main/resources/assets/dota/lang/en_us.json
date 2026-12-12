@@ -104,5 +104,7 @@
   "item.dota.town_portal_scroll.description_0": "§9 On use: teleports to the return point after 3s",
   "item.dota.crystal_agility_block": "Crystal Agility Block",
   "item.dota.crystal_intelligence_block": "Crystal Intelligence Block",
-  "item.dota.crystal_power_block": "Crystal Power Block"
+  "item.dota.crystal_power_block": "Crystal Power Block",
+  "item.dota.blink_dagger": "Blink Dagger",
+  "subtitles.item.blink_dagger": ""
 }

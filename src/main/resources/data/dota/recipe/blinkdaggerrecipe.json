@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "  a",
+    " ba",
+    "a  "
+  ],
+  "key": {
+    "a": "minecraft:diamond",
+    "b": "dota:crystal_almighty"
+  },
+  "result": {
+    "id": "dota:blink_dagger",
+    "count": 1
+  }
+}

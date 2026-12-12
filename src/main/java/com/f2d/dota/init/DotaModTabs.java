@@ -60,6 +60,7 @@ public class DotaModTabs {
 					tabData.accept(DotaModItems.OBLIVION_STAFF);
 					tabData.accept(DotaModItems.ROD_OF_ATOS);
 					tabData.accept(DotaModItems.ORCHID_MALEVOLENCE);
+					tabData.accept(DotaModItems.BLINK_DAGGER);
 					tabData.accept(DotaModItems.EULS_SCEPTER);
 					tabData.accept(DotaModItems.FORCE_STAFF);
 					tabData.accept(DotaModItems.TALISMAN_OF_EVASION);

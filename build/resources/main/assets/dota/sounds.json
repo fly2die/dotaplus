@@ -142,5 +142,13 @@
         "stream": false
       }
     ]
+  },
+  "item.blink_dagger": {
+    "sounds": [
+      {
+        "name": "dota:item.blink_dagger",
+        "stream": false
+      }
+    ]
   }
 }

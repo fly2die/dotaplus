@@ -2796,6 +2796,71 @@
           "src/main/resources/data/dota/recipe/crystalpowerblock_recipe.json"
         ]
       }
+    },
+    {
+      "name": "BlinkDagger",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blink_dagger",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/blink_dagger.json",
+          "src/main/resources/assets/dota/models/item/blink_dagger.json",
+          "src/main/java/com/f2d/dota/item/BlinkDaggerItem.java"
+        ]
+      }
+    },
+    {
+      "name": "BlinkDaggerPr",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blink_dagger_pr",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/BlinkDaggerPrProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Blinkdaggerrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blinkdaggerrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/blinkdaggerrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BlinkDaggerTik",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blink_dagger_tik",
+      "metadata": {
+        "dependencies": [],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/BlinkDaggerTikProcedure.java"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -2940,6 +3005,14 @@
       "name": "item.town_portal_scroll",
       "files": [
         "item.town_portal_scroll"
+      ],
+      "category": "player",
+      "subtitle": ""
+    },
+    {
+      "name": "item.blink_dagger",
+      "files": [
+        "item.blink_dagger"
       ],
       "category": "player",
       "subtitle": ""
@@ -3147,6 +3220,7 @@
       "OblivionStaff",
       "RodOfAtos",
       "OrchidMalevolence",
+      "BlinkDagger",
       "EulsScepter",
       "ForceStaff",
       "TalismanOfEvasion",
@@ -3283,7 +3357,9 @@
       "item.dota.town_portal_scroll.description_0": "§9 On use: teleports to the return point after 3s",
       "item.dota.crystal_agility_block": "Crystal Agility Block",
       "item.dota.crystal_intelligence_block": "Crystal Intelligence Block",
-      "item.dota.crystal_power_block": "Crystal Power Block"
+      "item.dota.crystal_power_block": "Crystal Power Block",
+      "item.dota.blink_dagger": "Blink Dagger",
+      "subtitles.item.blink_dagger": ""
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -3391,7 +3467,9 @@
       "item.dota.town_portal_scroll.description_0": "§9 При использовании: телепортирует в точку возврата через 3 сек.",
       "item.dota.crystal_agility_block": "Блок Кристалла Ловкости",
       "item.dota.crystal_intelligence_block": "Блок Кристалла Интеллекта",
-      "item.dota.crystal_power_block": "Блок Кристалла Силы"
+      "item.dota.crystal_power_block": "Блок Кристалла Силы",
+      "item.dota.blink_dagger": "Blink Dagger",
+      "subtitles.item.blink_dagger": ""
     }
   },
   "metadata": {

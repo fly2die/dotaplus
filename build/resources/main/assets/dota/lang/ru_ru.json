@@ -104,5 +104,7 @@
   "item.dota.town_portal_scroll.description_0": "§9 При использовании: телепортирует в точку возврата через 3 сек.",
   "item.dota.crystal_agility_block": "Блок Кристалла Ловкости",
   "item.dota.crystal_intelligence_block": "Блок Кристалла Интеллекта",
-  "item.dota.crystal_power_block": "Блок Кристалла Силы"
+  "item.dota.crystal_power_block": "Блок Кристалла Силы",
+  "item.dota.blink_dagger": "Blink Dagger",
+  "subtitles.item.blink_dagger": ""
 }
