@@ -2828,6 +2828,18 @@
             "type": "itemstack"
           },
           {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
             "name": "world",
             "type": "world"
           }
@@ -2850,15 +2862,15 @@
       }
     },
     {
-      "name": "BlinkDaggerTik",
-      "type": "procedure",
+      "name": "Blinkdaggerpart",
+      "type": "particle",
       "compiles": true,
       "locked_code": false,
-      "registry_name": "blink_dagger_tik",
+      "registry_name": "blinkdaggerpart",
       "metadata": {
-        "dependencies": [],
         "files": [
-          "src/main/java/com/f2d/dota/procedures/BlinkDaggerTikProcedure.java"
+          "src/main/java/com/f2d/dota/client/particle/BlinkdaggerpartParticle.java",
+          "src/main/resources/assets/dota/particles/blinkdaggerpart.json"
         ]
       }
     }
@@ -3359,7 +3371,7 @@
       "item.dota.crystal_intelligence_block": "Crystal Intelligence Block",
       "item.dota.crystal_power_block": "Crystal Power Block",
       "item.dota.blink_dagger": "Blink Dagger",
-      "subtitles.item.blink_dagger": ""
+      "item.dota.blink_dagger.description_0": "§9 On use: teleports 6 blocks"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -3469,7 +3481,7 @@
       "item.dota.crystal_intelligence_block": "Блок Кристалла Интеллекта",
       "item.dota.crystal_power_block": "Блок Кристалла Силы",
       "item.dota.blink_dagger": "Blink Dagger",
-      "subtitles.item.blink_dagger": ""
+      "item.dota.blink_dagger.description_0": "§9 При использовании: телепортирует на 6 блоков"
     }
   },
   "metadata": {
@@ -3515,7 +3527,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "2.3.0",
+    "version": "2.4.2",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",

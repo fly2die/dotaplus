@@ -9,11 +9,13 @@ import net.fabricmc.api.EnvType;
 
 import com.f2d.dota.client.particle.TownportalscrollpartParticle;
 import com.f2d.dota.client.particle.TangopartParticle;
+import com.f2d.dota.client.particle.BlinkdaggerpartParticle;
 
 @Environment(EnvType.CLIENT)
 public class DotaModParticles {
 	public static void clientLoad() {
 		ParticleProviderRegistry.getInstance().register(DotaModParticleTypes.TANGOPART, TangopartParticle::provider);
 		ParticleProviderRegistry.getInstance().register(DotaModParticleTypes.TOWNPORTALSCROLLPART, TownportalscrollpartParticle::provider);
+		ParticleProviderRegistry.getInstance().register(DotaModParticleTypes.BLINKDAGGERPART, BlinkdaggerpartParticle::provider);
 	}
 }

@@ -30,7 +30,9 @@
     "damageVsEntity": 4.0,
     "attackSpeed": 1.2,
     "specialInformation": {
-      "fixedValue": []
+      "fixedValue": [
+        "§9 On use: teleports 6 blocks"
+      ]
     },
     "glowCondition": {
       "fixedValue": false
@@ -41,7 +43,6 @@
     "inventorySize": 9,
     "inventoryStackSize": 99,
     "onRightClickedInAir": "BlinkDaggerPr",
-    "onItemInUseTick": "BlinkDaggerTik",
     "enableRanged": false,
     "shootConstantly": false,
     "rangedItemChargesPower": false,

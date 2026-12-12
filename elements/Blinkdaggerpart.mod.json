@@ -1,0 +1,25 @@
+{
+  "_fv": 92,
+  "_type": "particle",
+  "definition": {
+    "texture": "blinkdaggerpart",
+    "animate": true,
+    "frameDuration": 2,
+    "width": 0.2,
+    "height": 0.2,
+    "scale": {
+      "fixedValue": 1.0
+    },
+    "fixedScale": false,
+    "speedFactor": 0.19999999999999998,
+    "gravity": 0.0,
+    "maxAge": 10,
+    "maxAgeDiff": 2,
+    "angularVelocity": 0.049999999999999996,
+    "angularAcceleration": 0.01,
+    "canCollide": false,
+    "alwaysShow": false,
+    "emissiveRendering": true,
+    "renderType": "OPAQUE"
+  }
+}
