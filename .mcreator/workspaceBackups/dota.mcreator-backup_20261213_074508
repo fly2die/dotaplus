@@ -9,9 +9,9 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/models/item/battle_fury_gui.json",
-          "src/main/java/com/f2d/dota/item/BattleFuryItem.java",
+          "src/main/resources/assets/dota/models/item/battle_fury.json",
           "src/main/resources/assets/dota/items/battle_fury.json",
-          "src/main/resources/assets/dota/models/item/battle_fury.json"
+          "src/main/java/com/f2d/dota/item/BattleFuryItem.java"
         ]
       }
     },
@@ -23,9 +23,9 @@
       "registry_name": "butterfly",
       "metadata": {
         "files": [
-          "src/main/java/com/f2d/dota/item/ButterflyItem.java",
           "src/main/resources/assets/dota/models/item/butterfly_gui.json",
           "src/main/resources/assets/dota/models/item/butterfly.json",
+          "src/main/java/com/f2d/dota/item/ButterflyItem.java",
           "src/main/resources/assets/dota/items/butterfly.json"
         ]
       }
@@ -38,9 +38,9 @@
       "registry_name": "desolator",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/desolator_gui.json",
-          "src/main/resources/assets/dota/models/item/desolator.json",
           "src/main/resources/assets/dota/items/desolator.json",
+          "src/main/resources/assets/dota/models/item/desolator.json",
+          "src/main/resources/assets/dota/models/item/desolator_gui.json",
           "src/main/java/com/f2d/dota/item/DesolatorItem.java"
         ]
       }
@@ -53,10 +53,10 @@
       "registry_name": "divine_rapier",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/divine_rapier_gui.json",
-          "src/main/java/com/f2d/dota/item/DivineRapierItem.java",
           "src/main/resources/assets/dota/items/divine_rapier.json",
-          "src/main/resources/assets/dota/models/item/divine_rapier.json"
+          "src/main/resources/assets/dota/models/item/divine_rapier.json",
+          "src/main/java/com/f2d/dota/item/DivineRapierItem.java",
+          "src/main/resources/assets/dota/models/item/divine_rapier_gui.json"
         ]
       }
     },
@@ -69,9 +69,9 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/models/item/satanic.json",
+          "src/main/java/com/f2d/dota/item/SatanicItem.java",
           "src/main/resources/assets/dota/items/satanic.json",
-          "src/main/resources/assets/dota/models/item/satanic_gui.json",
-          "src/main/java/com/f2d/dota/item/SatanicItem.java"
+          "src/main/resources/assets/dota/models/item/satanic_gui.json"
         ]
       }
     },
@@ -83,10 +83,10 @@
       "registry_name": "abyssal_blade",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/abyssal_blade.json",
           "src/main/resources/assets/dota/models/item/abyssal_blade.json",
+          "src/main/resources/assets/dota/models/item/abyssal_blade_gui.json",
           "src/main/java/com/f2d/dota/item/AbyssalBladeItem.java",
-          "src/main/resources/assets/dota/models/item/abyssal_blade_gui.json"
+          "src/main/resources/assets/dota/items/abyssal_blade.json"
         ]
       }
     },
@@ -98,10 +98,10 @@
       "registry_name": "echo_sabre",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/echo_sabre.json",
           "src/main/resources/assets/dota/models/item/echo_sabre_gui.json",
+          "src/main/resources/assets/dota/models/item/echo_sabre.json",
           "src/main/java/com/f2d/dota/item/EchoSabreItem.java",
-          "src/main/resources/assets/dota/models/item/echo_sabre.json"
+          "src/main/resources/assets/dota/items/echo_sabre.json"
         ]
       }
     },
@@ -113,10 +113,10 @@
       "registry_name": "falcone_blade",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/falcone_blade.json",
-          "src/main/resources/assets/dota/items/falcone_blade.json",
           "src/main/java/com/f2d/dota/item/FalconeBladeItem.java",
-          "src/main/resources/assets/dota/models/item/falcone_blade_gui.json"
+          "src/main/resources/assets/dota/models/item/falcone_blade.json",
+          "src/main/resources/assets/dota/models/item/falcone_blade_gui.json",
+          "src/main/resources/assets/dota/items/falcone_blade.json"
         ]
       }
     },
@@ -128,10 +128,10 @@
       "registry_name": "witch_blade",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/witch_blade.json",
-          "src/main/java/com/f2d/dota/item/WitchBladeItem.java",
+          "src/main/resources/assets/dota/models/item/witch_blade.json",
           "src/main/resources/assets/dota/models/item/witch_blade_gui.json",
-          "src/main/resources/assets/dota/models/item/witch_blade.json"
+          "src/main/resources/assets/dota/items/witch_blade.json",
+          "src/main/java/com/f2d/dota/item/WitchBladeItem.java"
         ]
       }
     },
@@ -143,10 +143,10 @@
       "registry_name": "crystalys",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/crystalys.json",
           "src/main/java/com/f2d/dota/item/CrystalysItem.java",
           "src/main/resources/assets/dota/models/item/crystalys_gui.json",
-          "src/main/resources/assets/dota/items/crystalys.json"
+          "src/main/resources/assets/dota/items/crystalys.json",
+          "src/main/resources/assets/dota/models/item/crystalys.json"
         ]
       }
     },
@@ -159,9 +159,9 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/models/item/monkey_king_bar.json",
-          "src/main/resources/assets/dota/models/item/monkey_king_bar_gui.json",
+          "src/main/resources/assets/dota/items/monkey_king_bar.json",
           "src/main/java/com/f2d/dota/item/MonkeyKingBarItem.java",
-          "src/main/resources/assets/dota/items/monkey_king_bar.json"
+          "src/main/resources/assets/dota/models/item/monkey_king_bar_gui.json"
         ]
       }
     },
@@ -173,9 +173,9 @@
       "registry_name": "silver_edge",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/silver_edge.json",
           "src/main/resources/assets/dota/models/item/silver_edge.json",
           "src/main/resources/assets/dota/models/item/silver_edge_gui.json",
+          "src/main/resources/assets/dota/items/silver_edge.json",
           "src/main/java/com/f2d/dota/item/SilverEdgeItem.java"
         ]
       }
@@ -188,10 +188,10 @@
       "registry_name": "diffusal_blade",
       "metadata": {
         "files": [
+          "src/main/java/com/f2d/dota/item/DiffusalBladeItem.java",
           "src/main/resources/assets/dota/models/item/diffusal_blade.json",
-          "src/main/resources/assets/dota/items/diffusal_blade.json",
           "src/main/resources/assets/dota/models/item/diffusal_blade_gui.json",
-          "src/main/java/com/f2d/dota/item/DiffusalBladeItem.java"
+          "src/main/resources/assets/dota/items/diffusal_blade.json"
         ]
       }
     },
@@ -203,10 +203,10 @@
       "registry_name": "heavens_halberd",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/heavens_halberd.json",
           "src/main/java/com/f2d/dota/item/HeavensHalberdItem.java",
-          "src/main/resources/assets/dota/models/item/heavens_halberd_gui.json",
-          "src/main/resources/assets/dota/models/item/heavens_halberd.json"
+          "src/main/resources/assets/dota/items/heavens_halberd.json",
+          "src/main/resources/assets/dota/models/item/heavens_halberd.json",
+          "src/main/resources/assets/dota/models/item/heavens_halberd_gui.json"
         ]
       }
     },
@@ -218,10 +218,10 @@
       "registry_name": "shadow_blade",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/shadow_blade.json",
+          "src/main/java/com/f2d/dota/item/ShadowBladeItem.java",
           "src/main/resources/assets/dota/models/item/shadow_blade_gui.json",
           "src/main/resources/assets/dota/models/item/shadow_blade.json",
-          "src/main/java/com/f2d/dota/item/ShadowBladeItem.java"
+          "src/main/resources/assets/dota/items/shadow_blade.json"
         ]
       }
     },
@@ -243,10 +243,10 @@
       "registry_name": "parasma",
       "metadata": {
         "files": [
-          "src/main/java/com/f2d/dota/item/ParasmaItem.java",
-          "src/main/resources/assets/dota/models/item/parasma_gui.json",
           "src/main/resources/assets/dota/items/parasma.json",
-          "src/main/resources/assets/dota/models/item/parasma.json"
+          "src/main/java/com/f2d/dota/item/ParasmaItem.java",
+          "src/main/resources/assets/dota/models/item/parasma.json",
+          "src/main/resources/assets/dota/models/item/parasma_gui.json"
         ]
       }
     },
@@ -799,8 +799,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/items/crystal_agility.json",
-          "src/main/resources/assets/dota/models/item/crystal_agility.json",
-          "src/main/java/com/f2d/dota/item/CrystalAgilityItem.java"
+          "src/main/java/com/f2d/dota/item/CrystalAgilityItem.java",
+          "src/main/resources/assets/dota/models/item/crystal_agility.json"
         ]
       }
     },
@@ -840,8 +840,8 @@
       "registry_name": "crystal_intelligence",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/crystal_intelligence.json",
           "src/main/resources/assets/dota/models/item/crystal_intelligence.json",
+          "src/main/resources/assets/dota/items/crystal_intelligence.json",
           "src/main/java/com/f2d/dota/item/CrystalIntelligenceItem.java"
         ]
       }
@@ -854,104 +854,9 @@
       "registry_name": "crystal_power",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/crystal_power.json",
+          "src/main/java/com/f2d/dota/item/CrystalPowerItem.java",
           "src/main/resources/assets/dota/models/item/crystal_power.json",
-          "src/main/java/com/f2d/dota/item/CrystalPowerItem.java"
-        ]
-      }
-    },
-    {
-      "name": "DeepslateCrystalAgilitya",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "deepslate_crystal_agilitya",
-      "metadata": {
-        "files": [
-          "src/main/java/com/f2d/dota/block/DeepslateCrystalAgilityaBlock.java",
-          "src/main/resources/assets/dota/models/item/deepslate_crystal_agilitya.json",
-          "src/main/resources/assets/dota/items/deepslate_crystal_agilitya.json",
-          "src/main/resources/data/dota/worldgen/feature/deepslate_crystal_agilitya.json",
-          "src/main/resources/data/dota/loot_table/blocks/deepslate_crystal_agilitya.json",
-          "src/main/resources/assets/dota/models/block/deepslate_crystal_agilitya.json",
-          "src/main/resources/data/dota/worldgen/placed_feature/deepslate_crystal_agilitya.json",
-          "src/main/resources/assets/dota/blockstates/deepslate_crystal_agilitya.json"
-        ]
-      }
-    },
-    {
-      "name": "DeepslateCrystalAlmighty",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "deepslate_crystal_almighty",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/dota/worldgen/feature/deepslate_crystal_almighty.json",
-          "src/main/resources/data/dota/worldgen/placed_feature/deepslate_crystal_almighty.json",
-          "src/main/resources/assets/dota/items/deepslate_crystal_almighty.json",
-          "src/main/resources/assets/dota/models/block/deepslate_crystal_almighty.json",
-          "src/main/resources/assets/dota/blockstates/deepslate_crystal_almighty.json",
-          "src/main/java/com/f2d/dota/block/DeepslateCrystalAlmightyBlock.java",
-          "src/main/resources/data/dota/loot_table/blocks/deepslate_crystal_almighty.json",
-          "src/main/resources/assets/dota/models/item/deepslate_crystal_almighty.json"
-        ]
-      }
-    },
-    {
-      "name": "DeepslateCrystalGlory",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "deepslate_crystal_glory",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/dota/items/deepslate_crystal_glory.json",
-          "src/main/resources/data/dota/worldgen/placed_feature/deepslate_crystal_glory.json",
-          "src/main/java/com/f2d/dota/block/DeepslateCrystalGloryBlock.java",
-          "src/main/resources/assets/dota/blockstates/deepslate_crystal_glory.json",
-          "src/main/resources/data/dota/worldgen/feature/deepslate_crystal_glory.json",
-          "src/main/resources/data/dota/loot_table/blocks/deepslate_crystal_glory.json",
-          "src/main/resources/assets/dota/models/block/deepslate_crystal_glory.json",
-          "src/main/resources/assets/dota/models/item/deepslate_crystal_glory.json"
-        ]
-      }
-    },
-    {
-      "name": "DeepslateCrystalIntelligence",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "deepslate_crystal_intelligence",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/dota/loot_table/blocks/deepslate_crystal_intelligence.json",
-          "src/main/resources/assets/dota/models/block/deepslate_crystal_intelligence.json",
-          "src/main/resources/data/dota/worldgen/feature/deepslate_crystal_intelligence.json",
-          "src/main/java/com/f2d/dota/block/DeepslateCrystalIntelligenceBlock.java",
-          "src/main/resources/assets/dota/blockstates/deepslate_crystal_intelligence.json",
-          "src/main/resources/data/dota/worldgen/placed_feature/deepslate_crystal_intelligence.json",
-          "src/main/resources/assets/dota/models/item/deepslate_crystal_intelligence.json",
-          "src/main/resources/assets/dota/items/deepslate_crystal_intelligence.json"
-        ]
-      }
-    },
-    {
-      "name": "DeepslateCrystalPower",
-      "type": "block",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "deepslate_crystal_power",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/dota/items/deepslate_crystal_power.json",
-          "src/main/resources/data/dota/worldgen/placed_feature/deepslate_crystal_power.json",
-          "src/main/resources/assets/dota/models/item/deepslate_crystal_power.json",
-          "src/main/resources/assets/dota/blockstates/deepslate_crystal_power.json",
-          "src/main/resources/data/dota/loot_table/blocks/deepslate_crystal_power.json",
-          "src/main/java/com/f2d/dota/block/DeepslateCrystalPowerBlock.java",
-          "src/main/resources/data/dota/worldgen/feature/deepslate_crystal_power.json",
-          "src/main/resources/assets/dota/models/block/deepslate_crystal_power.json"
+          "src/main/resources/assets/dota/items/crystal_power.json"
         ]
       }
     },
@@ -1155,10 +1060,10 @@
       "registry_name": "demon_edge",
       "metadata": {
         "files": [
-          "src/main/java/com/f2d/dota/item/DemonEdgeItem.java",
-          "src/main/resources/assets/dota/models/item/demon_edge_gui.json",
           "src/main/resources/assets/dota/models/item/demon_edge.json",
-          "src/main/resources/assets/dota/items/demon_edge.json"
+          "src/main/resources/assets/dota/models/item/demon_edge_gui.json",
+          "src/main/resources/assets/dota/items/demon_edge.json",
+          "src/main/java/com/f2d/dota/item/DemonEdgeItem.java"
         ]
       }
     },
@@ -1170,10 +1075,10 @@
       "registry_name": "javelin",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/javelin_gui.json",
           "src/main/java/com/f2d/dota/item/JavelinItem.java",
           "src/main/resources/assets/dota/models/item/javelin.json",
-          "src/main/resources/assets/dota/items/javelin.json"
+          "src/main/resources/assets/dota/items/javelin.json",
+          "src/main/resources/assets/dota/models/item/javelin_gui.json"
         ]
       }
     },
@@ -1185,10 +1090,10 @@
       "registry_name": "broadsword",
       "metadata": {
         "files": [
+          "src/main/resources/assets/dota/models/item/broadsword.json",
           "src/main/java/com/f2d/dota/item/BroadswordItem.java",
-          "src/main/resources/assets/dota/models/item/broadsword_gui.json",
           "src/main/resources/assets/dota/items/broadsword.json",
-          "src/main/resources/assets/dota/models/item/broadsword.json"
+          "src/main/resources/assets/dota/models/item/broadsword_gui.json"
         ]
       }
     },
@@ -1200,10 +1105,10 @@
       "registry_name": "claymore",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/claymore.json",
-          "src/main/resources/assets/dota/items/claymore.json",
+          "src/main/java/com/f2d/dota/item/ClaymoreItem.java",
           "src/main/resources/assets/dota/models/item/claymore_gui.json",
-          "src/main/java/com/f2d/dota/item/ClaymoreItem.java"
+          "src/main/resources/assets/dota/models/item/claymore.json",
+          "src/main/resources/assets/dota/items/claymore.json"
         ]
       }
     },
@@ -1215,10 +1120,10 @@
       "registry_name": "quelling_axe",
       "metadata": {
         "files": [
-          "src/main/java/com/f2d/dota/item/QuellingAxeItem.java",
           "src/main/resources/assets/dota/models/item/quelling_axe.json",
-          "src/main/resources/assets/dota/items/quelling_axe.json",
-          "src/main/resources/assets/dota/models/item/quelling_axe_gui.json"
+          "src/main/resources/assets/dota/models/item/quelling_axe_gui.json",
+          "src/main/java/com/f2d/dota/item/QuellingAxeItem.java",
+          "src/main/resources/assets/dota/items/quelling_axe.json"
         ]
       }
     },
@@ -1230,8 +1135,8 @@
       "registry_name": "blades_attack",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/blades_attack.json",
           "src/main/java/com/f2d/dota/item/BladesAttackItem.java",
+          "src/main/resources/assets/dota/items/blades_attack.json",
           "src/main/resources/assets/dota/models/item/blades_attack_gui.json",
           "src/main/resources/assets/dota/models/item/blades_attack.json"
         ]
@@ -1246,9 +1151,9 @@
       "metadata": {
         "files": [
           "src/main/java/com/f2d/dota/item/SacredRelicItem.java",
+          "src/main/resources/assets/dota/models/item/sacred_relic_gui.json",
           "src/main/resources/assets/dota/items/sacred_relic.json",
-          "src/main/resources/assets/dota/models/item/sacred_relic.json",
-          "src/main/resources/assets/dota/models/item/sacred_relic_gui.json"
+          "src/main/resources/assets/dota/models/item/sacred_relic.json"
         ]
       }
     },
@@ -1344,10 +1249,10 @@
       "registry_name": "mithril_hammer",
       "metadata": {
         "files": [
-          "src/main/java/com/f2d/dota/item/MithrilHammerItem.java",
-          "src/main/resources/assets/dota/models/item/mithril_hammer.json",
           "src/main/resources/assets/dota/models/item/mithril_hammer_gui.json",
-          "src/main/resources/assets/dota/items/mithril_hammer.json"
+          "src/main/resources/assets/dota/items/mithril_hammer.json",
+          "src/main/resources/assets/dota/models/item/mithril_hammer.json",
+          "src/main/java/com/f2d/dota/item/MithrilHammerItem.java"
         ]
       }
     },
@@ -1440,10 +1345,10 @@
       "registry_name": "quarterstaff",
       "metadata": {
         "files": [
+          "src/main/resources/assets/dota/models/item/quarterstaff_gui.json",
           "src/main/resources/assets/dota/items/quarterstaff.json",
-          "src/main/java/com/f2d/dota/item/QuarterstaffItem.java",
           "src/main/resources/assets/dota/models/item/quarterstaff.json",
-          "src/main/resources/assets/dota/models/item/quarterstaff_gui.json"
+          "src/main/java/com/f2d/dota/item/QuarterstaffItem.java"
         ]
       }
     },
@@ -1457,8 +1362,8 @@
         "files": [
           "src/main/resources/assets/dota/items/skypiercer.json",
           "src/main/java/com/f2d/dota/item/SkypiercerItem.java",
-          "src/main/resources/assets/dota/models/item/skypiercer_gui.json",
-          "src/main/resources/assets/dota/models/item/skypiercer.json"
+          "src/main/resources/assets/dota/models/item/skypiercer.json",
+          "src/main/resources/assets/dota/models/item/skypiercer_gui.json"
         ]
       }
     },
@@ -1494,8 +1399,8 @@
       "registry_name": "blitz_knuckles",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/blitz_knuckles.json",
           "src/main/java/com/f2d/dota/item/BlitzKnucklesItem.java",
+          "src/main/resources/assets/dota/items/blitz_knuckles.json",
           "src/main/resources/assets/dota/models/item/blitz_knuckles.json"
         ]
       }
@@ -1521,8 +1426,8 @@
       "metadata": {
         "files": [
           "src/main/java/com/f2d/dota/item/TalismanOfEvasionItem.java",
-          "src/main/resources/assets/dota/models/item/talisman_of_evasion.json",
-          "src/main/resources/assets/dota/items/talisman_of_evasion.json"
+          "src/main/resources/assets/dota/items/talisman_of_evasion.json",
+          "src/main/resources/assets/dota/models/item/talisman_of_evasion.json"
         ]
       }
     },
@@ -1584,8 +1489,8 @@
       "registry_name": "oblivion_staff",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/oblivion_staff.json",
           "src/main/resources/assets/dota/models/item/oblivion_staff.json",
+          "src/main/resources/assets/dota/items/oblivion_staff.json",
           "src/main/java/com/f2d/dota/item/OblivionStaffItem.java"
         ]
       }
@@ -1626,8 +1531,8 @@
         "files": [
           "src/main/java/com/f2d/dota/item/BloodthornItem.java",
           "src/main/resources/assets/dota/models/item/bloodthorn_gui.json",
-          "src/main/resources/assets/dota/items/bloodthorn.json",
-          "src/main/resources/assets/dota/models/item/bloodthorn.json"
+          "src/main/resources/assets/dota/models/item/bloodthorn.json",
+          "src/main/resources/assets/dota/items/bloodthorn.json"
         ]
       }
     },
@@ -1664,8 +1569,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/items/radiance.json",
-          "src/main/resources/assets/dota/models/item/radiance.json",
           "src/main/java/com/f2d/dota/item/RadianceItem.java",
+          "src/main/resources/assets/dota/models/item/radiance.json",
           "src/main/resources/assets/dota/models/item/radiance_gui.json"
         ]
       }
@@ -1716,8 +1621,8 @@
       "registry_name": "force_staff",
       "metadata": {
         "files": [
-          "src/main/java/com/f2d/dota/item/ForceStaffItem.java",
           "src/main/resources/assets/dota/models/item/force_staff.json",
+          "src/main/java/com/f2d/dota/item/ForceStaffItem.java",
           "src/main/resources/assets/dota/items/force_staff.json"
         ]
       }
@@ -1780,9 +1685,9 @@
       "registry_name": "blade_of_alacrity",
       "metadata": {
         "files": [
+          "src/main/resources/assets/dota/models/item/blade_of_alacrity.json",
           "src/main/java/com/f2d/dota/item/BladeOfAlacrityItem.java",
-          "src/main/resources/assets/dota/items/blade_of_alacrity.json",
-          "src/main/resources/assets/dota/models/item/blade_of_alacrity.json"
+          "src/main/resources/assets/dota/items/blade_of_alacrity.json"
         ]
       }
     },
@@ -1832,9 +1737,9 @@
       "registry_name": "ogre_axe",
       "metadata": {
         "files": [
+          "src/main/resources/assets/dota/models/item/ogre_axe.json",
           "src/main/resources/assets/dota/items/ogre_axe.json",
-          "src/main/java/com/f2d/dota/item/OgreAxeItem.java",
-          "src/main/resources/assets/dota/models/item/ogre_axe.json"
+          "src/main/java/com/f2d/dota/item/OgreAxeItem.java"
         ]
       }
     },
@@ -1858,9 +1763,9 @@
       "registry_name": "rod_of_atos",
       "metadata": {
         "files": [
-          "src/main/java/com/f2d/dota/item/RodOfAtosItem.java",
+          "src/main/resources/assets/dota/items/rod_of_atos.json",
           "src/main/resources/assets/dota/models/item/rod_of_atos.json",
-          "src/main/resources/assets/dota/items/rod_of_atos.json"
+          "src/main/java/com/f2d/dota/item/RodOfAtosItem.java"
         ]
       }
     },
@@ -1885,8 +1790,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/items/euls_scepter.json",
-          "src/main/java/com/f2d/dota/item/EulsScepterItem.java",
-          "src/main/resources/assets/dota/models/item/euls_scepter.json"
+          "src/main/resources/assets/dota/models/item/euls_scepter.json",
+          "src/main/java/com/f2d/dota/item/EulsScepterItem.java"
         ]
       }
     },
@@ -1910,10 +1815,10 @@
       "registry_name": "disperser",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/disperser_gui.json",
+          "src/main/resources/assets/dota/items/disperser.json",
           "src/main/resources/assets/dota/models/item/disperser.json",
-          "src/main/java/com/f2d/dota/item/DisperserItem.java",
-          "src/main/resources/assets/dota/items/disperser.json"
+          "src/main/resources/assets/dota/models/item/disperser_gui.json",
+          "src/main/java/com/f2d/dota/item/DisperserItem.java"
         ]
       }
     },
@@ -1937,14 +1842,14 @@
       "registry_name": "chainmaildota",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/equipment/chainmaildota.json",
-          "src/main/resources/assets/dota/items/chainmaildota_boots.json",
-          "src/main/resources/assets/dota/items/chainmaildota_chestplate.json",
           "src/main/java/com/f2d/dota/item/ChainmaildotaItem.java",
+          "src/main/java/com/f2d/dota/client/renderer/item/ChainmaildotaArmor.java",
           "src/main/resources/assets/dota/items/chainmaildota_leggings.json",
-          "src/main/resources/assets/dota/models/item/chainmaildota_chestplate.json",
+          "src/main/resources/assets/dota/items/chainmaildota_chestplate.json",
+          "src/main/resources/assets/dota/items/chainmaildota_boots.json",
+          "src/main/resources/assets/dota/equipment/chainmaildota.json",
           "src/main/resources/assets/dota/items/chainmaildota_helmet.json",
-          "src/main/java/com/f2d/dota/client/renderer/item/ChainmaildotaArmor.java"
+          "src/main/resources/assets/dota/models/item/chainmaildota_chestplate.json"
         ]
       }
     },
@@ -1968,14 +1873,14 @@
       "registry_name": "splintmail",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/splintmail_chestplate.json",
-          "src/main/resources/assets/dota/equipment/splintmail.json",
-          "src/main/resources/assets/dota/items/splintmail_helmet.json",
+          "src/main/resources/assets/dota/items/splintmail_boots.json",
+          "src/main/java/com/f2d/dota/client/renderer/item/SplintmailArmor.java",
           "src/main/java/com/f2d/dota/item/SplintmailItem.java",
           "src/main/resources/assets/dota/items/splintmail_leggings.json",
           "src/main/resources/assets/dota/items/splintmail_chestplate.json",
-          "src/main/java/com/f2d/dota/client/renderer/item/SplintmailArmor.java",
-          "src/main/resources/assets/dota/items/splintmail_boots.json"
+          "src/main/resources/assets/dota/items/splintmail_helmet.json",
+          "src/main/resources/assets/dota/models/item/splintmail_chestplate.json",
+          "src/main/resources/assets/dota/equipment/splintmail.json"
         ]
       }
     },
@@ -1999,14 +1904,14 @@
       "registry_name": "blade_mail",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/blade_mail_helmet.json",
           "src/main/resources/assets/dota/equipment/blade_mail.json",
-          "src/main/resources/assets/dota/models/item/blade_mail_chestplate.json",
-          "src/main/resources/assets/dota/items/blade_mail_leggings.json",
-          "src/main/java/com/f2d/dota/item/BladeMailItem.java",
-          "src/main/resources/assets/dota/items/blade_mail_boots.json",
           "src/main/java/com/f2d/dota/client/renderer/item/BladeMailArmor.java",
-          "src/main/resources/assets/dota/items/blade_mail_chestplate.json"
+          "src/main/resources/assets/dota/items/blade_mail_helmet.json",
+          "src/main/java/com/f2d/dota/item/BladeMailItem.java",
+          "src/main/resources/assets/dota/items/blade_mail_leggings.json",
+          "src/main/resources/assets/dota/items/blade_mail_chestplate.json",
+          "src/main/resources/assets/dota/models/item/blade_mail_chestplate.json",
+          "src/main/resources/assets/dota/items/blade_mail_boots.json"
         ]
       }
     },
@@ -2045,86 +1950,6 @@
       }
     },
     {
-      "name": "AssaultCuirassTik",
-      "type": "procedure",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "assault_cuirass_tik",
-      "metadata": {
-        "dependencies": [
-          {
-            "name": "entity",
-            "type": "entity"
-          }
-        ],
-        "files": [
-          "src/main/java/com/f2d/dota/procedures/AssaultCuirassTikProcedure.java"
-        ]
-      }
-    },
-    {
-      "name": "AssaultCuirass",
-      "type": "armor",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "assault_cuirass",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/dota/items/assault_cuirass_leggings.json",
-          "src/main/java/com/f2d/dota/item/AssaultCuirassItem.java",
-          "src/main/resources/assets/dota/items/assault_cuirass_boots.json",
-          "src/main/resources/assets/dota/equipment/assault_cuirass.json",
-          "src/main/resources/assets/dota/models/item/assault_cuirass_chestplate.json",
-          "src/main/resources/assets/dota/items/assault_cuirass_helmet.json",
-          "src/main/java/com/f2d/dota/client/renderer/item/AssaultCuirassArmor.java",
-          "src/main/resources/assets/dota/items/assault_cuirass_chestplate.json"
-        ]
-      }
-    },
-    {
-      "name": "Platemail",
-      "type": "armor",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "platemail",
-      "metadata": {
-        "files": [
-          "src/main/resources/assets/dota/items/platemail_chestplate.json",
-          "src/main/resources/assets/dota/equipment/platemail.json",
-          "src/main/java/com/f2d/dota/item/PlatemailItem.java",
-          "src/main/resources/assets/dota/items/platemail_leggings.json",
-          "src/main/resources/assets/dota/models/item/platemail_chestplate.json",
-          "src/main/resources/assets/dota/items/platemail_boots.json",
-          "src/main/java/com/f2d/dota/client/renderer/item/PlatemailArmor.java",
-          "src/main/resources/assets/dota/items/platemail_helmet.json"
-        ]
-      }
-    },
-    {
-      "name": "Platemailrecipe",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "platemailrecipe",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/dota/recipe/platemailrecipe.json"
-        ]
-      }
-    },
-    {
-      "name": "Assaultcuirassrecipe",
-      "type": "recipe",
-      "compiles": true,
-      "locked_code": false,
-      "registry_name": "assaultcuirassrecipe",
-      "metadata": {
-        "files": [
-          "src/main/resources/data/dota/recipe/assaultcuirassrecipe.json"
-        ]
-      }
-    },
-    {
       "name": "AghanimsScepter",
       "type": "item",
       "compiles": true,
@@ -2132,10 +1957,10 @@
       "registry_name": "aghanims_scepter",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/aghanims_scepter_gui.json",
+          "src/main/resources/assets/dota/items/aghanims_scepter.json",
           "src/main/resources/assets/dota/models/item/aghanims_scepter.json",
           "src/main/java/com/f2d/dota/item/AghanimsScepterItem.java",
-          "src/main/resources/assets/dota/items/aghanims_scepter.json"
+          "src/main/resources/assets/dota/models/item/aghanims_scepter_gui.json"
         ]
       }
     },
@@ -2147,9 +1972,9 @@
       "registry_name": "vitality_booster",
       "metadata": {
         "files": [
+          "src/main/resources/assets/dota/items/vitality_booster.json",
           "src/main/resources/assets/dota/models/item/vitality_booster.json",
-          "src/main/java/com/f2d/dota/item/VitalityBoosterItem.java",
-          "src/main/resources/assets/dota/items/vitality_booster.json"
+          "src/main/java/com/f2d/dota/item/VitalityBoosterItem.java"
         ]
       }
     },
@@ -2174,8 +1999,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/items/point_booster.json",
-          "src/main/resources/assets/dota/models/item/point_booster.json",
-          "src/main/java/com/f2d/dota/item/PointBoosterItem.java"
+          "src/main/java/com/f2d/dota/item/PointBoosterItem.java",
+          "src/main/resources/assets/dota/models/item/point_booster.json"
         ]
       }
     },
@@ -2307,9 +2132,9 @@
       "registry_name": "energy_booster",
       "metadata": {
         "files": [
+          "src/main/resources/assets/dota/items/energy_booster.json",
           "src/main/java/com/f2d/dota/item/EnergyBoosterItem.java",
-          "src/main/resources/assets/dota/models/item/energy_booster.json",
-          "src/main/resources/assets/dota/items/energy_booster.json"
+          "src/main/resources/assets/dota/models/item/energy_booster.json"
         ]
       }
     },
@@ -2381,8 +2206,8 @@
       "registry_name": "dragon_lance",
       "metadata": {
         "files": [
-          "src/main/java/com/f2d/dota/item/DragonLanceItem.java",
           "src/main/resources/assets/dota/items/dragon_lance.json",
+          "src/main/java/com/f2d/dota/item/DragonLanceItem.java",
           "src/main/resources/assets/dota/models/item/dragon_lance.json",
           "src/main/resources/assets/dota/models/item/dragon_lance_gui.json"
         ]
@@ -2397,9 +2222,9 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/models/item/daedalus_gui.json",
+          "src/main/resources/assets/dota/items/daedalus.json",
           "src/main/java/com/f2d/dota/item/DaedalusItem.java",
-          "src/main/resources/assets/dota/models/item/daedalus.json",
-          "src/main/resources/assets/dota/items/daedalus.json"
+          "src/main/resources/assets/dota/models/item/daedalus.json"
         ]
       }
     },
@@ -2503,9 +2328,9 @@
       "registry_name": "tango",
       "metadata": {
         "files": [
+          "src/main/java/com/f2d/dota/item/TangoItem.java",
           "src/main/resources/assets/dota/items/tango.json",
-          "src/main/resources/assets/dota/models/item/tango.json",
-          "src/main/java/com/f2d/dota/item/TangoItem.java"
+          "src/main/resources/assets/dota/models/item/tango.json"
         ]
       }
     },
@@ -2542,10 +2367,10 @@
       "registry_name": "harpoon",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/item/harpoon.json",
-          "src/main/resources/assets/dota/models/item/harpoon_gui.json",
           "src/main/resources/assets/dota/items/harpoon.json",
-          "src/main/java/com/f2d/dota/item/HarpoonItem.java"
+          "src/main/resources/assets/dota/models/item/harpoon_gui.json",
+          "src/main/java/com/f2d/dota/item/HarpoonItem.java",
+          "src/main/resources/assets/dota/models/item/harpoon.json"
         ]
       }
     },
@@ -2612,8 +2437,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/models/item/town_portal_scroll.json",
-          "src/main/java/com/f2d/dota/item/TownPortalScrollItem.java",
-          "src/main/resources/assets/dota/items/town_portal_scroll.json"
+          "src/main/resources/assets/dota/items/town_portal_scroll.json",
+          "src/main/java/com/f2d/dota/item/TownPortalScrollItem.java"
         ]
       }
     },
@@ -2647,8 +2472,8 @@
       "registry_name": "townportalscrollpart",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/particles/townportalscrollpart.json",
-          "src/main/java/com/f2d/dota/client/particle/TownportalscrollpartParticle.java"
+          "src/main/java/com/f2d/dota/client/particle/TownportalscrollpartParticle.java",
+          "src/main/resources/assets/dota/particles/townportalscrollpart.json"
         ]
       }
     },
@@ -2707,11 +2532,11 @@
       "metadata": {
         "files": [
           "src/main/java/com/f2d/dota/block/CrystalAgilityBlockBlock.java",
-          "src/main/resources/data/dota/loot_table/blocks/crystal_agility_block.json",
-          "src/main/resources/assets/dota/models/block/crystal_agility_block.json",
+          "src/main/resources/assets/dota/items/crystal_agility_block.json",
           "src/main/resources/assets/dota/models/item/crystal_agility_block.json",
+          "src/main/resources/data/dota/loot_table/blocks/crystal_agility_block.json",
           "src/main/resources/assets/dota/blockstates/crystal_agility_block.json",
-          "src/main/resources/assets/dota/items/crystal_agility_block.json"
+          "src/main/resources/assets/dota/models/block/crystal_agility_block.json"
         ]
       }
     },
@@ -2724,11 +2549,11 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/models/block/crystal_intelligence_block.json",
-          "src/main/resources/assets/dota/models/item/crystal_intelligence_block.json",
-          "src/main/resources/assets/dota/blockstates/crystal_intelligence_block.json",
           "src/main/java/com/f2d/dota/block/CrystalIntelligenceBlockBlock.java",
-          "src/main/resources/data/dota/loot_table/blocks/crystal_intelligence_block.json",
-          "src/main/resources/assets/dota/items/crystal_intelligence_block.json"
+          "src/main/resources/assets/dota/blockstates/crystal_intelligence_block.json",
+          "src/main/resources/assets/dota/models/item/crystal_intelligence_block.json",
+          "src/main/resources/assets/dota/items/crystal_intelligence_block.json",
+          "src/main/resources/data/dota/loot_table/blocks/crystal_intelligence_block.json"
         ]
       }
     },
@@ -2740,12 +2565,12 @@
       "registry_name": "crystal_power_block",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/models/block/crystal_power_block.json",
           "src/main/resources/assets/dota/blockstates/crystal_power_block.json",
-          "src/main/resources/assets/dota/items/crystal_power_block.json",
           "src/main/java/com/f2d/dota/block/CrystalPowerBlockBlock.java",
+          "src/main/resources/data/dota/loot_table/blocks/crystal_power_block.json",
+          "src/main/resources/assets/dota/models/block/crystal_power_block.json",
           "src/main/resources/assets/dota/models/item/crystal_power_block.json",
-          "src/main/resources/data/dota/loot_table/blocks/crystal_power_block.json"
+          "src/main/resources/assets/dota/items/crystal_power_block.json"
         ]
       }
     },
@@ -2805,9 +2630,9 @@
       "registry_name": "blink_dagger",
       "metadata": {
         "files": [
-          "src/main/resources/assets/dota/items/blink_dagger.json",
           "src/main/resources/assets/dota/models/item/blink_dagger.json",
-          "src/main/java/com/f2d/dota/item/BlinkDaggerItem.java"
+          "src/main/java/com/f2d/dota/item/BlinkDaggerItem.java",
+          "src/main/resources/assets/dota/items/blink_dagger.json"
         ]
       }
     },
@@ -2869,8 +2694,8 @@
       "registry_name": "blinkdaggerpart",
       "metadata": {
         "files": [
-          "src/main/java/com/f2d/dota/client/particle/BlinkdaggerpartParticle.java",
-          "src/main/resources/assets/dota/particles/blinkdaggerpart.json"
+          "src/main/resources/assets/dota/particles/blinkdaggerpart.json",
+          "src/main/java/com/f2d/dota/client/particle/BlinkdaggerpartParticle.java"
         ]
       }
     },
@@ -2942,8 +2767,8 @@
       "metadata": {
         "files": [
           "src/main/java/com/f2d/dota/item/EnchantedMangoItem.java",
-          "src/main/resources/assets/dota/models/item/enchanted_mango.json",
-          "src/main/resources/assets/dota/items/enchanted_mango.json"
+          "src/main/resources/assets/dota/items/enchanted_mango.json",
+          "src/main/resources/assets/dota/models/item/enchanted_mango.json"
         ]
       }
     },
@@ -2968,8 +2793,8 @@
       "metadata": {
         "files": [
           "src/main/resources/assets/dota/models/item/healing_salve.json",
-          "src/main/java/com/f2d/dota/item/HealingSalveItem.java",
-          "src/main/resources/assets/dota/items/healing_salve.json"
+          "src/main/resources/assets/dota/items/healing_salve.json",
+          "src/main/java/com/f2d/dota/item/HealingSalveItem.java"
         ]
       }
     },
@@ -3235,83 +3060,6 @@
       "~AghanimsScepter@CUSTOM:VitalityBooster",
       "~AghanimsScepter@CUSTOM:PointBooster"
     ],
-    "ITEMS:minecraft:axes": [
-      "~BattleFury@CUSTOM:BattleFury",
-      "~Parasma@CUSTOM:Parasma",
-      "~QuellingAxe@CUSTOM:QuellingAxe"
-    ],
-    "ITEMS:minecraft:swords": [
-      "~SilverEdge@CUSTOM:SilverEdge",
-      "~FalconeBlade@CUSTOM:FalconeBlade",
-      "~WitchBlade@CUSTOM:WitchBlade",
-      "~EchoSabre@CUSTOM:EchoSabre",
-      "~Harpoon@CUSTOM:Harpoon",
-      "~Skypiercer@CUSTOM:Skypiercer",
-      "~SkullBasher@CUSTOM:SkullBasher",
-      "~ShadowBlade@CUSTOM:ShadowBlade",
-      "~Satanic@CUSTOM:Satanic",
-      "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
-      "~HeavensHalberd@CUSTOM:HeavensHalberd",
-      "~DragonLance@CUSTOM:DragonLance",
-      "~Disperser@CUSTOM:Disperser",
-      "~DiffusalBlade@CUSTOM:DiffusalBlade",
-      "~Desolator@CUSTOM:Desolator",
-      "~Crystalys@CUSTOM:Crystalys",
-      "~Butterfly@CUSTOM:Butterfly",
-      "~Bloodthorn@CUSTOM:Bloodthorn",
-      "~AbyssalBlade@CUSTOM:AbyssalBlade",
-      "~Radiance@CUSTOM:Radiance",
-      "~Quarterstaff@CUSTOM:Quarterstaff",
-      "~MithrilHammer@CUSTOM:MithrilHammer",
-      "~SacredRelic@CUSTOM:SacredRelic",
-      "~BladesAttack@CUSTOM:BladesAttack",
-      "~Claymore@CUSTOM:Claymore",
-      "~Broadsword@CUSTOM:Broadsword",
-      "~Javelin@CUSTOM:Javelin",
-      "~DemonEdge@CUSTOM:DemonEdge",
-      "~DivineRapier@CUSTOM:DivineRapier"
-    ],
-    "BLOCKS:minecraft:mineable/pickaxe": [
-      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
-      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
-      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock",
-      "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
-      "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
-      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
-      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
-    ],
-    "BLOCKS:minecraft:needs_diamond_tool": [
-      "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
-      "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
-      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
-      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
-    ],
-    "BLOCKS:minecraft:blocks_motion": [
-      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
-      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
-      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock",
-      "~DeepslateCrystalPower@CUSTOM:DeepslateCrystalPower",
-      "~DeepslateCrystalIntelligence@CUSTOM:DeepslateCrystalIntelligence",
-      "~DeepslateCrystalGlory@CUSTOM:DeepslateCrystalGlory",
-      "~DeepslateCrystalAlmighty@CUSTOM:DeepslateCrystalAlmighty",
-      "~DeepslateCrystalAgilitya@CUSTOM:DeepslateCrystalAgilitya"
-    ],
-    "ITEMS:minecraft:enchantable/durability": [
-      "~AghanimsScepter@CUSTOM:AghanimsScepter",
-      "~EulsScepter@CUSTOM:EulsScepter",
-      "~RodOfAtos@CUSTOM:RodOfAtos",
-      "~ForceStaff@CUSTOM:ForceStaff",
-      "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
-    ],
-    "ITEMS:minecraft:chest_armor": [
-      "~Platemail@CUSTOM:Platemail.body",
-      "~AssaultCuirass@CUSTOM:AssaultCuirass.body",
-      "~BladeMail@CUSTOM:BladeMail.body",
-      "~Splintmail@CUSTOM:Splintmail.body",
-      "~Chainmaildota@CUSTOM:Chainmaildota.body"
-    ],
     "ITEMS:dota:abyssal_blade_repair_items": [
       "~AbyssalBlade@CUSTOM:CrystalPower"
     ],
@@ -3379,14 +3127,116 @@
     "ITEMS:dota:harpoon_repair_items": [
       "~Harpoon@CUSTOM:CrystalPower"
     ],
-    "BLOCKS:minecraft:needs_iron_tool": [
-      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
+    "ITEMS:minecraft:axes": [
+      "~QuellingAxe@CUSTOM:QuellingAxe",
+      "~Parasma@CUSTOM:Parasma",
+      "~BattleFury@CUSTOM:BattleFury"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~SacredRelic@CUSTOM:SacredRelic",
+      "~Radiance@CUSTOM:Radiance",
+      "~Quarterstaff@CUSTOM:Quarterstaff",
+      "~MithrilHammer@CUSTOM:MithrilHammer",
+      "~Javelin@CUSTOM:Javelin",
+      "~DemonEdge@CUSTOM:DemonEdge",
+      "~Claymore@CUSTOM:Claymore",
+      "~Broadsword@CUSTOM:Broadsword",
+      "~BladesAttack@CUSTOM:BladesAttack",
+      "~DivineRapier@CUSTOM:DivineRapier",
+      "~Harpoon@CUSTOM:Harpoon",
+      "~DragonLance@CUSTOM:DragonLance",
+      "~Disperser@CUSTOM:Disperser",
+      "~Bloodthorn@CUSTOM:Bloodthorn",
+      "~Skypiercer@CUSTOM:Skypiercer",
+      "~SkullBasher@CUSTOM:SkullBasher",
+      "~ShadowBlade@CUSTOM:ShadowBlade",
+      "~HeavensHalberd@CUSTOM:HeavensHalberd",
+      "~DiffusalBlade@CUSTOM:DiffusalBlade",
+      "~SilverEdge@CUSTOM:SilverEdge",
+      "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
+      "~Crystalys@CUSTOM:Crystalys",
+      "~WitchBlade@CUSTOM:WitchBlade",
+      "~FalconeBlade@CUSTOM:FalconeBlade",
+      "~EchoSabre@CUSTOM:EchoSabre",
+      "~AbyssalBlade@CUSTOM:AbyssalBlade",
+      "~Satanic@CUSTOM:Satanic",
+      "~Desolator@CUSTOM:Desolator",
+      "~Butterfly@CUSTOM:Butterfly"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
       "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
+      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
       "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
+    ],
+    "BLOCKS:minecraft:blocks_motion": [
+      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
+      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
+      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
+    ],
+    "ITEMS:minecraft:enchantable/durability": [
+      "~AghanimsScepter@CUSTOM:AghanimsScepter",
+      "~EulsScepter@CUSTOM:EulsScepter",
+      "~RodOfAtos@CUSTOM:RodOfAtos",
+      "~ForceStaff@CUSTOM:ForceStaff",
+      "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~Splintmail@CUSTOM:Splintmail.body",
+      "~BladeMail@CUSTOM:BladeMail.body",
+      "~Chainmaildota@CUSTOM:Chainmaildota.body"
     ],
     "ITEMS:minecraft:pickaxes": [
       "~Daedalus@CUSTOM:Daedalus"
-    ]
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
+      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
+      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
+    ],
+    "ITEMS:dota:divine_rapier_repair_items": [
+      "~DivineRapier@CUSTOM:CrystalAlmighty"
+    ],
+    "ITEMS:dota:blades_attack_repair_items": [
+      "~BladesAttack@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:broadsword_repair_items": [
+      "~Broadsword@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:claymore_repair_items": [
+      "~Claymore@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:demon_edge_repair_items": [
+      "~DemonEdge@CUSTOM:CrystalAgility"
+    ],
+    "ITEMS:dota:javelin_repair_items": [
+      "~Javelin@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:mithril_hammer_repair_items": [
+      "~MithrilHammer@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:quarterstaff_repair_items": [
+      "~Quarterstaff@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:quelling_axe_repair_items": [
+      "~QuellingAxe@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:radiance_repair_items": [
+      "~Radiance@CUSTOM:CrystalAlmighty"
+    ],
+    "ITEMS:dota:sacred_relic_repair_items": [
+      "~SacredRelic@CUSTOM:CrystalAlmighty"
+    ],
+    "ITEMS:dota:chainmaildota_repair_items": [
+      "~Chainmaildota@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:blade_mail_repair_items": [
+      "~BladeMail@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:splintmail_repair_items": [
+      "~Splintmail@CUSTOM:CrystalGlory"
+    ],
+    "ITEMS:dota:assault_cuirass_repair_items": [],
+    "ITEMS:dota:platemail_repair_items": []
   },
   "tab_element_order": {
     "COMBAT": [],
@@ -3437,18 +3287,11 @@
       "EulsScepter",
       "ForceStaff",
       "TalismanOfEvasion",
+      "BladeMail",
       "Chainmaildota",
       "Splintmail",
-      "Platemail",
-      "BladeMail",
-      "AssaultCuirass",
-      "DeepslateCrystalGlory",
-      "DeepslateCrystalAlmighty",
-      "DeepslateCrystalAgilitya",
       "CrystalAgilityBlock",
-      "DeepslateCrystalIntelligence",
       "CrystalIntelligenceBlock",
-      "DeepslateCrystalPower",
       "CrystalPowerBlock",
       "VitalityBooster",
       "PointBooster",
@@ -3487,11 +3330,6 @@
       "item.dota.crystal_glory": "Crystal Glory",
       "item.dota.crystal_intelligence": "Crystal Intelligence",
       "item.dota.crystal_power": "Crystal Power",
-      "item.dota.deepslate_crystal_agilitya": "Deepslate Crystal Agilitya",
-      "item.dota.deepslate_crystal_almighty": "Deepslate Crystal Almighty",
-      "item.dota.deepslate_crystal_glory": "Deepslate Crystal Glory",
-      "item.dota.deepslate_crystal_intelligence": "Deepslate Crystal Intelligence",
-      "item.dota.deepslate_crystal_power": "Deepslate Crystal Power",
       "item.dota.demon_edge": "Demon Edge",
       "item.dota.javelin": "Javelin",
       "item.dota.broadsword": "Broadsword",
@@ -3548,9 +3386,6 @@
       "item.dota.splintmail_chestplate": "Splintmail",
       "item.dota.blade_mail_chestplate": "Blade Mail",
       "item.dota.blade_mail_chestplate.description_0": "§2 Applies Thorns VII",
-      "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
-      "item.dota.assault_cuirass_chestplate.description_0": "§2 Applies Resistance III",
-      "item.dota.platemail_chestplate": "Platemail",
       "item.dota.aghanims_scepter": "Aghanims Scepter",
       "item.dota.vitality_booster": "Vitality Booster",
       "item.dota.point_booster": "Point Booster",
@@ -3603,11 +3438,6 @@
       "item.dota.crystal_glory": "Кристалл Славы",
       "item.dota.crystal_intelligence": "Кристалл Интеллекта",
       "item.dota.crystal_power": "Кристалл Силы",
-      "item.dota.deepslate_crystal_agilitya": "Глубинносланцевый кристалл Ловкости",
-      "item.dota.deepslate_crystal_almighty": "Глубинносланцевый кристалл Всемогущества",
-      "item.dota.deepslate_crystal_glory": "Глубинносланцевый кристалл Славы",
-      "item.dota.deepslate_crystal_intelligence": "Глубинносланцевый кристалл Интеллекта",
-      "item.dota.deepslate_crystal_power": "Глубинносланцевый кристалл Силы",
       "item.dota.demon_edge": "Demon Edge",
       "item.dota.javelin": "Javelin",
       "item.dota.broadsword": "Broadsword",
@@ -3664,9 +3494,6 @@
       "item.dota.splintmail_chestplate": "Splintmail",
       "item.dota.blade_mail_chestplate": "Blade Mail",
       "item.dota.blade_mail_chestplate.description_0": "§2 Накладывает шипы VII",
-      "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
-      "item.dota.assault_cuirass_chestplate.description_0": "§2 Накладывает сопротивление III",
-      "item.dota.platemail_chestplate": "Platemail",
       "item.dota.aghanims_scepter": "Aghanims Scepter",
       "item.dota.vitality_booster": "Vitality Booster",
       "item.dota.point_booster": "Point Booster",
@@ -3700,37 +3527,38 @@
   "metadata": {
     "files": [
       "src/main/java/com/f2d/dota/init/DotaModProcedures.java",
-      "src/main/java/com/f2d/dota/mixin/EquipmentLayerRendererMixin.java",
       "src/main/java/com/f2d/dota/mixin/PiglinAiMixin.java",
       "src/main/java/com/f2d/dota/init/DotaModArmorModels.java",
+      "src/main/java/com/f2d/dota/mixin/EquipmentLayerRendererMixin.java",
       "src/main/java/com/f2d/dota/init/DotaModMobEffects.java",
-      "src/main/java/com/f2d/dota/init/DotaModParticleTypes.java",
       "src/main/java/com/f2d/dota/init/DotaModParticles.java",
-      "src/main/java/com/f2d/dota/mixin/RepairItemRecipeMixin.java",
+      "src/main/java/com/f2d/dota/init/DotaModParticleTypes.java",
       "src/main/java/com/f2d/dota/mixin/ServerPlayerMixin.java",
+      "src/main/java/com/f2d/dota/mixin/RepairItemRecipeMixin.java",
       "src/main/java/com/f2d/dota/init/DotaModItems.java",
       "src/main/java/com/f2d/dota/init/DotaModBlocks.java",
       "src/main/resources/META-INF/dota.classtweaker",
-      "src/main/java/com/f2d/dota/event/ItemEvents.java",
-      "src/main/resources/dota.mixins.json",
-      "src/main/java/com/f2d/dota/mixin/BoneMealItemMixin.java",
+      "src/main/java/com/f2d/dota/mixin/ItemStackMixin.java",
+      "src/main/java/com/f2d/dota/event/MiscEvents.java",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/com/f2d/dota/event/BlockEvents.java",
       "src/main/resources/fabric.mod.json",
+      "src/main/java/com/f2d/dota/init/DotaModTabs.java",
+      "src/main/java/com/f2d/dota/mixin/CommandsMixin.java",
+      "src/main/java/com/f2d/dota/event/PlayerEvents.java",
+      "src/main/java/com/f2d/dota/mixin/LivingEntityMixin.java",
+      "src/main/java/com/f2d/dota/event/ItemEvents.java",
+      "src/main/java/com/f2d/dota/DotaMod.java",
+      "src/main/java/com/f2d/dota/mixin/PlayerMixin.java",
       "src/main/java/com/f2d/dota/init/DotaModSounds.java",
+      "src/main/java/com/f2d/dota/mixin/ExperienceOrbMixin.java",
+      "src/main/java/com/f2d/dota/DotaModClient.java",
+      "src/main/java/com/f2d/dota/mixin/BoneMealItemMixin.java",
       "src/main/resources/assets/dota/sounds.json",
       "src/main/java/com/f2d/dota/event/LivingEntityEvents.java",
-      "src/main/java/com/f2d/dota/mixin/CommandsMixin.java",
-      "src/main/java/com/f2d/dota/event/MiscEvents.java",
-      "src/main/java/com/f2d/dota/DotaMod.java",
-      "src/main/java/com/f2d/dota/DotaModClient.java",
-      "src/main/java/com/f2d/dota/event/BlockEvents.java",
-      "src/main/resources/pack.mcmeta",
-      "src/main/java/com/f2d/dota/event/PlayerEvents.java",
-      "src/main/java/com/f2d/dota/mixin/ItemStackMixin.java",
-      "src/main/java/com/f2d/dota/init/DotaModTabs.java",
+      "src/main/java/com/f2d/dota/procedures/DotaModNbtData.java",
       "src/main/java/com/f2d/dota/mixin/BlockItemMixin.java",
-      "src/main/java/com/f2d/dota/mixin/ExperienceOrbMixin.java",
-      "src/main/java/com/f2d/dota/mixin/LivingEntityMixin.java",
-      "src/main/java/com/f2d/dota/mixin/PlayerMixin.java"
+      "src/main/resources/dota.mixins.json"
     ]
   },
   "foldersRoot": {
@@ -3740,7 +3568,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "2.5.1",
+    "version": "3.0.0",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",
@@ -3752,7 +3580,7 @@
     "dependencies": [],
     "dependants": [],
     "mcreatorDependencies": [],
-    "currentGenerator": "fabric-26.3",
+    "currentGenerator": "fabric-26.4",
     "credits": "https://github.com/fly2die/dotaplus",
     "modElementsPackage": "com.f2d.dota"
   },

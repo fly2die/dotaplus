@@ -3127,72 +3127,6 @@
     "ITEMS:dota:harpoon_repair_items": [
       "~Harpoon@CUSTOM:CrystalPower"
     ],
-    "ITEMS:minecraft:axes": [
-      "~QuellingAxe@CUSTOM:QuellingAxe",
-      "~Parasma@CUSTOM:Parasma",
-      "~BattleFury@CUSTOM:BattleFury"
-    ],
-    "ITEMS:minecraft:swords": [
-      "~SacredRelic@CUSTOM:SacredRelic",
-      "~Radiance@CUSTOM:Radiance",
-      "~Quarterstaff@CUSTOM:Quarterstaff",
-      "~MithrilHammer@CUSTOM:MithrilHammer",
-      "~Javelin@CUSTOM:Javelin",
-      "~DemonEdge@CUSTOM:DemonEdge",
-      "~Claymore@CUSTOM:Claymore",
-      "~Broadsword@CUSTOM:Broadsword",
-      "~BladesAttack@CUSTOM:BladesAttack",
-      "~DivineRapier@CUSTOM:DivineRapier",
-      "~Harpoon@CUSTOM:Harpoon",
-      "~DragonLance@CUSTOM:DragonLance",
-      "~Disperser@CUSTOM:Disperser",
-      "~Bloodthorn@CUSTOM:Bloodthorn",
-      "~Skypiercer@CUSTOM:Skypiercer",
-      "~SkullBasher@CUSTOM:SkullBasher",
-      "~ShadowBlade@CUSTOM:ShadowBlade",
-      "~HeavensHalberd@CUSTOM:HeavensHalberd",
-      "~DiffusalBlade@CUSTOM:DiffusalBlade",
-      "~SilverEdge@CUSTOM:SilverEdge",
-      "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
-      "~Crystalys@CUSTOM:Crystalys",
-      "~WitchBlade@CUSTOM:WitchBlade",
-      "~FalconeBlade@CUSTOM:FalconeBlade",
-      "~EchoSabre@CUSTOM:EchoSabre",
-      "~AbyssalBlade@CUSTOM:AbyssalBlade",
-      "~Satanic@CUSTOM:Satanic",
-      "~Desolator@CUSTOM:Desolator",
-      "~Butterfly@CUSTOM:Butterfly"
-    ],
-    "BLOCKS:minecraft:mineable/pickaxe": [
-      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
-      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
-      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
-    ],
-    "BLOCKS:minecraft:blocks_motion": [
-      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
-      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
-      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
-    ],
-    "ITEMS:minecraft:enchantable/durability": [
-      "~AghanimsScepter@CUSTOM:AghanimsScepter",
-      "~EulsScepter@CUSTOM:EulsScepter",
-      "~RodOfAtos@CUSTOM:RodOfAtos",
-      "~ForceStaff@CUSTOM:ForceStaff",
-      "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
-    ],
-    "ITEMS:minecraft:chest_armor": [
-      "~Splintmail@CUSTOM:Splintmail.body",
-      "~BladeMail@CUSTOM:BladeMail.body",
-      "~Chainmaildota@CUSTOM:Chainmaildota.body"
-    ],
-    "ITEMS:minecraft:pickaxes": [
-      "~Daedalus@CUSTOM:Daedalus"
-    ],
-    "BLOCKS:minecraft:needs_iron_tool": [
-      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
-      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
-      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
-    ],
     "ITEMS:dota:divine_rapier_repair_items": [
       "~DivineRapier@CUSTOM:CrystalAlmighty"
     ],
@@ -3236,7 +3170,73 @@
       "~Splintmail@CUSTOM:CrystalGlory"
     ],
     "ITEMS:dota:assault_cuirass_repair_items": [],
-    "ITEMS:dota:platemail_repair_items": []
+    "ITEMS:dota:platemail_repair_items": [],
+    "ITEMS:minecraft:axes": [
+      "~QuellingAxe@CUSTOM:QuellingAxe",
+      "~Parasma@CUSTOM:Parasma",
+      "~BattleFury@CUSTOM:BattleFury"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~Harpoon@CUSTOM:Harpoon",
+      "~DragonLance@CUSTOM:DragonLance",
+      "~Disperser@CUSTOM:Disperser",
+      "~Radiance@CUSTOM:Radiance",
+      "~Bloodthorn@CUSTOM:Bloodthorn",
+      "~Skypiercer@CUSTOM:Skypiercer",
+      "~Quarterstaff@CUSTOM:Quarterstaff",
+      "~SkullBasher@CUSTOM:SkullBasher",
+      "~MithrilHammer@CUSTOM:MithrilHammer",
+      "~SacredRelic@CUSTOM:SacredRelic",
+      "~BladesAttack@CUSTOM:BladesAttack",
+      "~Claymore@CUSTOM:Claymore",
+      "~Broadsword@CUSTOM:Broadsword",
+      "~Javelin@CUSTOM:Javelin",
+      "~DemonEdge@CUSTOM:DemonEdge",
+      "~ShadowBlade@CUSTOM:ShadowBlade",
+      "~HeavensHalberd@CUSTOM:HeavensHalberd",
+      "~DiffusalBlade@CUSTOM:DiffusalBlade",
+      "~SilverEdge@CUSTOM:SilverEdge",
+      "~MonkeyKingBar@CUSTOM:MonkeyKingBar",
+      "~Crystalys@CUSTOM:Crystalys",
+      "~WitchBlade@CUSTOM:WitchBlade",
+      "~FalconeBlade@CUSTOM:FalconeBlade",
+      "~EchoSabre@CUSTOM:EchoSabre",
+      "~AbyssalBlade@CUSTOM:AbyssalBlade",
+      "~Satanic@CUSTOM:Satanic",
+      "~DivineRapier@CUSTOM:DivineRapier",
+      "~Desolator@CUSTOM:Desolator",
+      "~Butterfly@CUSTOM:Butterfly"
+    ],
+    "ITEMS:minecraft:enchantable/durability": [
+      "~AghanimsScepter@CUSTOM:AghanimsScepter",
+      "~EulsScepter@CUSTOM:EulsScepter",
+      "~RodOfAtos@CUSTOM:RodOfAtos",
+      "~ForceStaff@CUSTOM:ForceStaff",
+      "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~BladeMail@CUSTOM:BladeMail.body",
+      "~Splintmail@CUSTOM:Splintmail.body",
+      "~Chainmaildota@CUSTOM:Chainmaildota.body"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~Daedalus@CUSTOM:Daedalus"
+    ],
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
+      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
+      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
+      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
+      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
+    ],
+    "BLOCKS:minecraft:blocks_motion": [
+      "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
+      "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
+      "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
+    ]
   },
   "tab_element_order": {
     "COMBAT": [],
@@ -3568,7 +3568,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "3.0.0",
+    "version": "3.0.1",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",
