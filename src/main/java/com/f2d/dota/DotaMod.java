@@ -38,6 +38,7 @@ public class DotaMod implements ModInitializer {
 		LOGGER.info("Initializing DotaMod");
 		DotaModSounds.load();
 		DotaModTabs.load();
+		com.f2d.dota.procedures.DotaModNbtData.load();
 		DotaModParticleTypes.load();
 		DotaModBlocks.load();
 		DotaModItems.load();

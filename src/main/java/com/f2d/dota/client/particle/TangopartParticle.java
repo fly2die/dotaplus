@@ -53,7 +53,7 @@ public class TangopartParticle extends SingleQuadParticle {
 	public void tick() {
 		super.tick();
 		if (!this.removed) {
-			this.setSprite(this.spriteSet.get((this.age / 3) % 6 + 1, 6));
+			this.setSprite(this.spriteSet.get((this.age / 3) % 8 + 1, 8));
 		}
 	}
 }

@@ -8,3 +8,6 @@ pluginManagement {
         gradlePluginPortal()
     }
 }
+
+// Resolves the network profile and rewires pluginManagement.repositories for it.
+apply from: new File(settingsDir, 'gradle/network-profile-settings.gradle')

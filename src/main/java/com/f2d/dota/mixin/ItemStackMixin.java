@@ -16,7 +16,7 @@ import com.f2d.dota.event.BlockEvents;
 
 @Mixin(ItemStack.class)
 public abstract class ItemStackMixin {
-	@Inject(method = "useOn(Lnet/minecraft/world/item/context/UseOnContext;)Lnet/minecraft/world/InteractionResult;", at = @At("TAIL"), cancellable = true)
+	@Inject(method = "useOn(Lnet/minecraft/world/item/context/UseOnContext;)Lnet/minecraft/world/InteractionResult;", at = @At("TAIL"), cancellable = true, require = 0)
 	public void useOn(UseOnContext context, CallbackInfoReturnable<InteractionResult> cir) {
 		Player player = context.getPlayer();
 		ItemStack copy = context.getItemInHand().copy();

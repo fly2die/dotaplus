@@ -13,7 +13,7 @@ import com.f2d.dota.event.PlayerEvents;
 
 @Mixin(ExperienceOrb.class)
 public abstract class ExperienceOrbMixin {
-	@Inject(method = "playerTouch(Lnet/minecraft/world/entity/player/Player;)V", at = @At("HEAD"), cancellable = true)
+	@Inject(method = "playerTouch(Lnet/minecraft/world/entity/player/Player;)V", at = @At("HEAD"), cancellable = true, require = 0)
 	public void playerTouch(Player player, CallbackInfo ci) {
 		if (player instanceof ServerPlayer serverPlayer)
 			if (serverPlayer.takeXpDelay == 0)

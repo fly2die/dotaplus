@@ -17,7 +17,7 @@ import com.f2d.dota.init.DotaModItems;
 
 @Mixin(RepairItemRecipe.class)
 public abstract class RepairItemRecipeMixin {
-	@Inject(method = "assemble(Lnet/minecraft/world/item/crafting/CraftingInput;)Lnet/minecraft/world/item/ItemStack;", at = @At("HEAD"))
+	@Inject(method = "assemble(Lnet/minecraft/world/item/crafting/CraftingInput;)Lnet/minecraft/world/item/ItemStack;", at = @At("HEAD"), require = 0)
 	public void assemble(CraftingInput input, CallbackInfoReturnable<ItemStack> cir) {
 		ItemStack itemStack, itemStack3;
 		ArrayList<ItemStack> list = Lists.newArrayList();

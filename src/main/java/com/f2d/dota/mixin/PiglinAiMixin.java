@@ -12,7 +12,7 @@ import net.minecraft.world.entity.EquipmentSlot;
 
 @Mixin(PiglinAi.class)
 public abstract class PiglinAiMixin {
-	@Inject(method = "isWearingSafeArmor(Lnet/minecraft/world/entity/LivingEntity;)Z", at = @At("HEAD"), cancellable = true)
+	@Inject(method = "isWearingSafeArmor(Lnet/minecraft/world/entity/LivingEntity;)Z", at = @At("HEAD"), cancellable = true, require = 0)
 	private static void isWearingSafeArmor(LivingEntity entity, CallbackInfoReturnable<Boolean> cir) {
 		for (EquipmentSlot equipmentslot : EquipmentSlotGroup.ARMOR) {
 		}

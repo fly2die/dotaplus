@@ -95,7 +95,9 @@
     "toughness": 0.0,
     "knockbackResistance": 0.0,
     "equipSound": "item.armor.equip_chain",
-    "repairItems": [],
+    "repairItems": [
+      "CUSTOM:CrystalGlory"
+    ],
     "rarity": "COMMON",
     "attributeModifiers": []
   }

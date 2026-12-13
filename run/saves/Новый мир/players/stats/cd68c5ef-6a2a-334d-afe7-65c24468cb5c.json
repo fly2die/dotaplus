@@ -1,0 +1,48 @@
+{
+  "stats": {
+    "minecraft:killed": {
+      "minecraft:vindicator": 10
+    },
+    "minecraft:picked_up": {
+      "minecraft:emerald": 3,
+      "minecraft:iron_axe": 1
+    },
+    "minecraft:custom": {
+      "minecraft:time_since_rest": 6635,
+      "minecraft:walk_one_cm": 11332,
+      "minecraft:leave_game": 1,
+      "minecraft:mob_kills": 10,
+      "minecraft:damage_taken": 70,
+      "minecraft:damage_dealt": 2279,
+      "minecraft:play_time": 6635,
+      "minecraft:jump": 82,
+      "minecraft:time_since_death": 6635,
+      "minecraft:sprint_one_cm": 5595,
+      "minecraft:fall_one_cm": 2031,
+      "minecraft:total_world_time": 7199,
+      "minecraft:fly_one_cm": 22215
+    },
+    "minecraft:used": {
+      "dota:abyssal_blade": 30,
+      "dota:dragon_lance": 2,
+      "minecraft:red_bed": 1,
+      "dota:healing_salve": 2,
+      "dota:heavens_halberd": 1,
+      "dota:echo_sabre": 1,
+      "dota:enchanted_mango": 2,
+      "dota:falcone_blade": 2,
+      "dota:disperser": 3,
+      "dota:desolator": 2,
+      "minecraft:vindicator_spawn_egg": 10,
+      "dota:tango": 1,
+      "dota:divine_rapier": 1,
+      "dota:satanic": 2,
+      "dota:battle_fury": 5,
+      "dota:diffusal_blade": 3,
+      "dota:parasma": 1,
+      "dota:radiance": 1,
+      "dota:monkey_king_bar": 1
+    }
+  },
+  "DataVersion": 5136
+}

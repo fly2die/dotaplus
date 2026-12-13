@@ -14,7 +14,7 @@ import com.f2d.dota.event.MiscEvents;
 
 @Mixin(Commands.class)
 public abstract class CommandsMixin {
-	@Inject(method = "performCommand(Lcom/mojang/brigadier/ParseResults;Ljava/lang/String;)V", at = @At("HEAD"), cancellable = true)
+	@Inject(method = "performCommand(Lcom/mojang/brigadier/ParseResults;Ljava/lang/String;)V", at = @At("HEAD"), cancellable = true, require = 0)
 	public void performCommand(ParseResults<CommandSourceStack> parseResults, String string, CallbackInfo ci) {
 		if (!MiscEvents.COMMAND_EXECUTE.invoker().onCommandExecuted(parseResults))
 			ci.cancel();

@@ -1,0 +1,366 @@
+---- Minecraft Crash Report ----
+// Surprise! Haha. Well, this is awkward.
+
+Time: 2026-12-13 07:08:53
+Description: Rendering screen
+
+java.lang.IllegalStateException: Missing tag TagKey[minecraft:item / dota:divine_rapier_repair_items]
+	at knot//net.minecraft.core.HolderGetter$Provider.lambda$getOrThrow$3(HolderGetter.java:55)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at knot//net.minecraft.core.HolderGetter$Provider.getOrThrow(HolderGetter.java:55)
+	at knot//net.minecraft.world.item.Item$Properties.lambda$repairable$0(Item.java:279)
+	at knot//net.minecraft.core.component.DataComponentInitializers$SingleComponentInitializer.lambda$asInitializer$0(DataComponentInitializers.java:134)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:120)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$InitializerEntry.run(DataComponentInitializers.java:100)
+	at knot//net.minecraft.core.component.DataComponentInitializers.runInitializers(DataComponentInitializers.java:29)
+	at knot//net.minecraft.core.component.DataComponentInitializers.build(DataComponentInitializers.java:52)
+	at knot//net.minecraft.server.ReloadableServerResources.lambda$loadResources$1(ReloadableServerResources.java:87)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1789)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.exec(CompletableFuture.java:1781)
+	at java.base/java.util.concurrent.ForkJoinTask.doExec(ForkJoinTask.java:511)
+	at java.base/java.util.concurrent.ForkJoinPool$WorkQueue.topLevelExec(ForkJoinPool.java:1450)
+	at java.base/java.util.concurrent.ForkJoinPool.runWorker(ForkJoinPool.java:2019)
+	at java.base/java.util.concurrent.ForkJoinWorkerThread.run(ForkJoinWorkerThread.java:187)
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Render thread
+Stacktrace:
+	at knot//net.minecraft.core.HolderGetter$Provider.lambda$getOrThrow$3(HolderGetter.java:55)
+	at java.base/java.util.Optional.orElseThrow(Optional.java:403)
+	at knot//net.minecraft.core.HolderGetter$Provider.getOrThrow(HolderGetter.java:55)
+	at knot//net.minecraft.world.item.Item$Properties.lambda$repairable$0(Item.java:279)
+	at knot//net.minecraft.core.component.DataComponentInitializers$SingleComponentInitializer.lambda$asInitializer$0(DataComponentInitializers.java:134)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:120)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+	at knot//net.minecraft.core.component.DataComponentInitializers$Initializer.lambda$andThen$0(DataComponentInitializers.java:119)
+
+-- Screen render details --
+Details:
+	Screen name: net.minecraft.client.gui.screens.GenericMessageScreen
+	Mouse location: Scaled: (276.000000, 161.157998). Absolute: (1104.000000, 644.000000)
+	Screen size: Scaled: (640, 255). Absolute: (2560, 1019). Scale factor of 4
+Stacktrace:
+	at knot//net.minecraft.client.gui.Gui.extractRenderState(Gui.java:218)
+	at knot//net.minecraft.client.renderer.GameRenderer.extract(GameRenderer.java:453)
+	at knot//net.minecraft.client.Minecraft.renderFrame(Minecraft.java:1393)
+	at knot//net.minecraft.client.Minecraft.runTick(Minecraft.java:1295)
+	at knot//net.minecraft.client.Minecraft.run(Minecraft.java:984)
+	at knot//net.minecraft.client.main.Main.main(Main.java:292)
+	at net.fabricmc.loader.impl.game.minecraft.MinecraftGameProvider.launch(MinecraftGameProvider.java:517)
+	at net.fabricmc.loader.impl.launch.knot.Knot.launch(Knot.java:72)
+	at net.fabricmc.loader.impl.launch.knot.KnotClient.main(KnotClient.java:23)
+	at net.fabricmc.devlaunchinjector.Main.main(Main.java:86)
+
+-- Render Frame Details --
+Details:
+	Modules: 
+		ADVAPI32.dll:Расширенная библиотека API Windows 32:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		AUDIOSES.DLL:Сеанс обработки звука:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		AVRT.dll:Среда выполнения мультимедиа в реальном времени:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		CFGMGR32.dll:Configuration Manager DLL:10.0.28000.1516 (WinBuild.160101.0800):Microsoft Corporation
+		COMCTL32.dll:Библиотека элементов управления взаимодействия с пользователем:6.10 (WinBuild.160101.0800):Microsoft Corporation
+		CRYPT32.dll:API32 криптографии:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		CRYPTBASE.dll:Base cryptographic API DLL:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		CRYPTSP.dll:Cryptographic Service Provider API:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		CoreMessaging.dll:Microsoft CoreMessaging Dll:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		CoreUIComponents.dll:Microsoft Core UI Components Dll:10.0.28000.1830:Microsoft Corporation
+		D3D12.dll:Direct3D 12 Runtime:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		DBGHELP.DLL:Windows Image Helper:10.0.28000.1199 (WinBuild.160101.0800):Microsoft Corporation
+		DEVOBJ.dll:Device Information Set DLL:10.0.28000.1199 (WinBuild.160101.0800):Microsoft Corporation
+		DNSAPI.dll:Динамическая библиотека API DNS-клиента:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		DWrite.dll:Службы Microsoft DirectX Typography:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		DispBroker.dll:Display Broker API:10.0.28000.1643 (WinBuild.160101.0800):Microsoft Corporation
+		GDI32.dll:GDI Client DLL:10.0.28000.1719 (WinBuild.160101.0800):Microsoft Corporation
+		GLU32.dll:Библиотека подпрограмм OpenGL:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		IMM32.DLL:Multi-User Windows IMM32 API Client DLL:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		IPHLPAPI.DLL:API вспомогательного приложения IP:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		KERNEL32.DLL:Библиотека клиента Windows NT BASE API:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		KERNELBASE.dll:Библиотека клиента Windows NT BASE API:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		MMDevApi.dll:MMDevice API:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		MSASN1.dll:ASN.1 Runtime APIs:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		MSCTF.dll:Серверная библиотека MSCTF:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		Microsoft.Internal.WarpPal.dll
+		NSI.dll:NSI User-mode interface DLL:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		NTASN1.dll:Microsoft ASN.1 API:10.0.28000.1 (WinBuild.160101.0800):Microsoft Corporation
+		OLEAUT32.dll:OLEAUT32.DLL:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		OpenAL.dll:Main implementation library:1.25.2:
+		PROPSYS.dll:Система страниц свойств (Майкрософт):7.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		PSAPI.DLL:Process Status Helper:10.0.28000.1 (WinBuild.160101.0800):Microsoft Corporation
+		Pdh.DLL:Модуль поддержки данных производительности Windows:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		RPCRT4.dll:Библиотека удаленного вызова процедур:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		SDL3.dll:SDL:3, 4, 14, 0:
+		SETUPAPI.dll:Windows Setup API:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		SHELL32.dll:Общая библиотека оболочки Windows:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		SspiCli.dll
+		UMPDC.dll:User Mode Power Dependency Coordinator:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		USER32.dll:Многопользовательская библиотека клиента USER API Windows:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		USERENV.dll:Userenv:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		USP10.dll:Uniscribe Unicode script processor:10.0.28000.1 (WinBuild.160101.0800):Microsoft Corporation
+		VCRUNTIME140.dll:Microsoft® C Runtime Library:14.44.35211.0:Microsoft Corporation
+		VERSION.dll:Version Checking and File Installation Libraries:10.0.28000.1251 (WinBuild.160101.0800):Microsoft Corporation
+		WINMM.dll:MCI API DLL:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		WINSTA.dll:Winstation Library:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		WINTRUST.dll:Microsoft Trust Verification APIs:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		WS2_32.dll:32-разрядная библиотека Windows Socket 2.0:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		Wtsapi32.DLL:Windows Remote Desktop Session Host Server SDK APIs:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		amsi.dll:Anti-Malware Scan Interface:10.0.28000.1516 (WinBuild.160101.0800):Microsoft Corporation
+		bcrypt.dll:Библиотека криптографических примитивов Windows:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		bcryptPrimitives.dll:Windows Cryptographic Primitives Library:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		clbcatq.dll:COM+ Configuration Catalog:2001.12.10941.16384 (WinBuild.160101.0800):Microsoft Corporation
+		combase.dll:Microsoft COM для Windows:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		cryptnet.dll:Crypto Network Related API:10.0.28000.1516 (WinBuild.160101.0800):Microsoft Corporation
+		d3d11.dll:Direct3D 11 Runtime:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		dataexchange.dll:Data exchange:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		dbgcore.DLL:Windows Core Debugging Helpers:10.0.28000.1643 (WinBuild.160101.0800):Microsoft Corporation
+		dcomp.dll:Microsoft DirectComposition Library:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		directxdatabasehelper.dll:DirectXDatabaseHelper:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		drvstore.dll:Driver Store API:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		dwmapi.dll:Интерфейс API диспетчера окон рабочего стола (Майкрософт):10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		dxcore.dll:DXCore:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		dxgi.dll:DirectX Graphics Infrastructure:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		explorer-details-better-file-sizes_1.6_183513.dll
+		extnet.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		fastprox.dll:WMI Custom Marshaller:10.0.28000.1643 (WinBuild.160101.0800):Microsoft Corporation
+		freetype.dll:Font Rendering Library:2.15.0:The FreeType Project
+		fwpuclnt.dll:API пользовательского режима FWP/IPsec:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		gdi32full.dll:GDI Client DLL:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		hid.dll:Библиотека пользователя HID:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		iertutil.dll:Служебная программа времени выполнения для Internet Explorer:11.00.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		imagehlp.dll:Windows NT Image Helper:10.0.28000.1 (WinBuild.160101.0800):Microsoft Corporation
+		java.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		java.exe:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		jemalloc.dll
+		jimage.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		jli.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		jna11551546578323927117.dll:JNA native library:7.0.2:Java(TM) Native Access (JNA)
+		jvm.dll:OpenJDK 64-Bit server VM:25.0.5.1:JetBrains s.r.o.
+		kernel.appcore.dll:AppModel API Host:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		libc++.whl
+		libunwind.whl
+		lwjgl.dll
+		lwjgl_opengl.dll
+		lwjgl_stb.dll
+		lwjgl_vma.dll
+		management.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		management_ext.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		mscms.dll:DLL-библиотека системы сопоставления цветов Майкрософт:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		msvcp140.dll:Microsoft® C Runtime Library:14.44.35211.0:Microsoft Corporation
+		msvcp_win.dll:Microsoft® C Runtime Library:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		msvcrt.dll:Windows NT CRT DLL:7.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		mswsock.dll:Расширение поставщика службы API Microsoft Windows Sockets 2.0:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		napinsp.dll:Поставщик оболочки совместимости для имен электронной почты:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		ncrypt.dll:Маршрутизатор Windows NCrypt:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		net.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		nio.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		nlansp_c.dll:NLA Namespace Service Provider DLL:10.0.28000.1516 (WinBuild.160101.0800):Microsoft Corporation
+		ntdll.dll:Системная библиотека NT:10.0.28000.1764 (WinBuild.160101.0800):Microsoft Corporation
+		ntmarta.dll:Поставщик Windows NT MARTA:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		nvapi64.dll:NVIDIA NVAPI Loader Dll, Version 616.64 :32.0.16.1664:NVIDIA Corporation
+		nvapi64_impl.dll:NVIDIA NVAPI Library, Version 616.64 :32.0.16.1664:NVIDIA Corporation
+		nvgpucomp64.dll:NVIDIA GPU Compiler Driver, Version 616.64 :32.0.16.1664:NVIDIA Corporation
+		nvoglv64.dll:NVIDIA Compatible OpenGL ICD:32.0.16.1664:NVIDIA Corporation
+		nvppex.dll:NVIDIA Driver, Version 616.64 :32.0.16.1664:NVIDIA Corporation
+		nvrtum64.dll:NVIDIA Driver, Version 616.64 :32.0.16.1664:NVIDIA Corporation
+		nvspcap64.dll:NVIDIA Game Proxy\x008\x16\x01FileVersion\x00\x001:11.0.9.585\x00\x008\x16\x01Produc:NVIDIA Corporation\x00\x00L$\x01FileDescriptio
+		ole32.dll:Microsoft OLE для Windows:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		opengl32.dll:OpenGL Client DLL:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		perfos.dll:Библиотека объектов производительности системы Windows:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		perfproc.dll:Библиотека объектов производительности системных процессов Windows:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		pfclient.dll:SysMain Client:10.0.28000.1199 (WinBuild.160101.0800):Microsoft Corporation
+		powrprof.dll:DLL модуля поддержки профиля управления питанием:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		profapi.dll:User Profile Basic API:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		rasadhlp.dll:Remote Access AutoDial Helper:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		resourcepolicyclient.dll:Resource Policy Client:10.0.28000.1516 (WinBuild.160101.0800):Microsoft Corporation
+		rometadata.dll:Microsoft MetaData Library:4.8.9222.0 built by: NET481REL1LAST_25H2:Microsoft Corporation
+		rsaenh.dll:Microsoft Enhanced Cryptographic Provider:10.0.28000.1 (WinBuild.160101.0800):Microsoft Corporation
+		sapi.dll:Speech API:5.3.31103.00 (WinBuild.160101.0800):Microsoft Corporation
+		sechost.dll:Host for SCM/SDDL/LSA Lookup APIs:10.0.28000.1 (WinBuild.160101.0800):Microsoft Corporation
+		shaderc.dll
+		shcore.dll:SHCORE:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		shlwapi.dll:Библиотека небольших программ оболочки:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		spirv-cross.dll
+		sunmscapi.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		textinputframework.dll:"TextInputFramework.DYNLINK":10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		twinapi.appcore.dll:twinapi.appcore:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		ucrtbase.dll:Microsoft® C Runtime Library:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		urlmon.dll:Расширения OLE32 для Win32:11.00.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		uxtheme.dll:Библиотека тем UxTheme (Microsoft):10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		vcruntime140_1.dll:Microsoft® C Runtime Library:14.44.35211.0:Microsoft Corporation
+		verify.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+		vulkan-1.dll:1.4.352.0:Vulkan Loader:
+		wbemcomn.dll:WMI:10.0.28000.1643 (WinBuild.160101.0800):Microsoft Corporation
+		wbemprox.dll:WMI:10.0.28000.1643 (WinBuild.160101.0800):Microsoft Corporation
+		wbemsvc.dll:WMI:10.0.28000.1643 (WinBuild.160101.0800):Microsoft Corporation
+		win32u.dll:Win32u:10.0.28000.1830 (WinBuild.160101.0800):Microsoft Corporation
+		windhawk.dll:Windhawk:1.7.3:Ramen Software
+		windows-animations_1.3.7_122356.dll
+		windows.staterepositorycore.dll:Windows StateRepository API Core:10.0.28000.1761 (WinBuild.160101.0800):Microsoft Corporation
+		windows.storage.dll:API хранения Microsoft WinRT:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		winrnr.dll:LDAP RnR Provider DLL:10.0.28000.1643 (WinBuild.160101.0800):Microsoft Corporation
+		wintypes.dll:Библиотека DLL основных типов Windows:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		wldp.dll:Политика блокировки Windows:10.0.28000.2113 (WinBuild.160101.0800):Microsoft Corporation
+		wshbth.dll:Windows Sockets Helper DLL:10.0.28000.1199 (WinBuild.160101.0800):Microsoft Corporation
+		wshunix.dll:AF_UNIX Winsock2 Helper DLL:10.0.28000.1 (WinBuild.160101.0800):Microsoft Corporation
+		zip.dll:OpenJDK Platform binary:25.0.5.1:JetBrains s.r.o.
+	Post effects: [minecraft:end_of_frame]
+
+-- Uptime --
+Details:
+	JVM uptime: 21.757s
+	Wall uptime: 15.808s
+	High-res time: 15.265s
+	Client ticks: 153 ticks / 7.650s
+
+-- Window --
+Details:
+	Error section: Render
+
+-- Last reload --
+Details:
+	Reload number: 1
+	Reload reason: initial
+	Finished: Yes
+	Packs: vanilla, vanilla, dota, fabric-advancement-api-v1, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-client-gametest-api-v1, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-gametest-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-mod-protocol-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader
+
+-- System Details --
+Details:
+	Minecraft Version: 26.4
+	Minecraft Version ID: 26.4
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 25.0.5.1, JetBrains s.r.o.
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode, sharing), JetBrains s.r.o.
+	Memory: 178411448 bytes (170 MiB) / 658505728 bytes (628 MiB) up to 8527020032 bytes (8132 MiB)
+	Memory (heap): init: 512MiB, used: 449MiB, committed: 628MiB, max: 8132MiB
+	Memory (non-heap): init: 007MiB, used: 197MiB, committed: 202MiB, max: 000MiB
+	CPUs: 20
+	Processor Vendor: GenuineIntel
+	Processor Name: Intel(R) Core(TM) i5-14600KF
+	Identifier: Intel64 Family 6 Model 183 Stepping 1
+	Microarchitecture: Raptor Lake
+	Frequency (GHz): 3.49
+	Number of physical packages: 1
+	Number of physical CPUs: 14
+	Number of logical CPUs: 20
+	Graphics card #0 name: NVIDIA GeForce RTX 4060
+	Graphics card #0 vendor: NVIDIA
+	Graphics card #0 VRAM (MiB): 7956.00
+	Graphics card #0 deviceId: VideoController1
+	Graphics card #0 versionInfo: 32.0.16.1664
+	Memory slot #0 capacity (MiB): 16384.00
+	Memory slot #0 clockSpeed (GHz): 2.67
+	Memory slot #0 type: DDR4
+	Memory slot #1 capacity (MiB): 16384.00
+	Memory slot #1 clockSpeed (GHz): 2.67
+	Memory slot #1 type: DDR4
+	Virtual memory max (MiB): 33540.11
+	Virtual memory used (MiB): 12134.72
+	Swap memory total (MiB): 1024.00
+	Swap memory used (MiB): 0.00
+	Space in storage for jna.tmpdir (MiB): <path not set>
+	Space in storage for org.lwjgl.system.SharedLibraryExtractPath (MiB): <path not set>
+	Space in storage for io.netty.native.workdir (MiB): <path not set>
+	Space in storage for java.io.tmpdir (MiB): available: 425297.34, total: 976645.00
+	Space in storage for workdir (MiB): available: 425297.34, total: 976645.00
+	Operating System Version: Microsoft Windows 11 build 28000
+	Process Elevated: true
+	Process Loads: Uptime: 22s, user: 44s (202.73%), kernel: 5s (21.80%), total: 48s (224.53%)
+	Process Virtual Size (MiB): 1180.97
+	Process Resident Size (MiB): 1358.14
+	Process Resident Private Size (MiB): 1279.05
+	JVM Flags: 1 total; -XX:StackShadowPages=32
+	Debug Flags: 0 total; 
+	Fabric Mods: 
+		dota: Dota+ 2.5.1
+		fabric-advancement-api-v1: Fabric Advancement API (v1) 1.0.11+766e951b72
+		fabric-api: Fabric API 0.169.3+26.4
+		fabric-api-base: Fabric API Base 2.1.2+59cb0b3b72
+		fabric-api-lookup-api-v1: Fabric API Lookup API (v1) 2.0.31+24b2efa972
+		fabric-biome-api-v1: Fabric Biome API (v1) 20.2.8+2519ef3672
+		fabric-block-api-v1: Fabric Block API (v1) 3.2.0+766e951b72
+		fabric-block-getter-api-v2: Fabric BlockGetter API (v2) 2.0.15+42ae23a172
+		fabric-client-gametest-api-v1: Fabric Client Game Test API (v1) 6.0.25+fae1020b72
+		fabric-command-api-v2: Fabric Command API (v2) 4.0.4+0d7d78ed72
+		fabric-content-registries-v0: Fabric Content Registries (v0) 16.0.1+10acde1b72
+		fabric-convention-tags-v2: Fabric Convention Tags (v2) 4.12.4+f30078ad72
+		fabric-crash-report-info-v1: Fabric Crash Report Info (v1) 1.0.11+24b2efa972
+		fabric-creative-tab-api-v1: Fabric Creative Tab API (v1) 5.0.32+766e951b72
+		fabric-data-attachment-api-v1: Fabric Data Attachment API (v1) 2.2.52+69b0445972
+		fabric-data-generation-api-v1: Fabric Data Generation API (v1) 28.0.14+a287670172
+		fabric-debug-api-v1: Fabric Debug API (v1) 1.0.12+dc58e40672
+		fabric-dimensions-v1: Fabric Dimensions API (v1) 5.1.29+766e951b72
+		fabric-entity-events-v1: Fabric Entity Events (v1) 6.0.11+766e951b72
+		fabric-events-interaction-v0: Fabric Events Interaction (v0) 5.3.22+766e951b72
+		fabric-game-rule-api-v1: Fabric Game Rule API (v1) 5.0.4+a287670172
+		fabric-gametest-api-v1: Fabric Game Test API (v1) 4.0.53+24b2efa972
+		fabric-item-api-v1: Fabric Item API (v1) 15.0.6+766e951b72
+		fabric-key-mapping-api-v1: Fabric Key Mapping API (v1) 2.1.4+4382210272
+		fabric-lifecycle-events-v1: Fabric Lifecycle Events (v1) 4.1.15+766e951b72
+		fabric-loot-api-v3: Fabric Loot API (v3) 4.0.19+766e951b72
+		fabric-menu-api-v1: Fabric Menu API (v1) 2.0.47+a287670172
+		fabric-message-api-v1: Fabric Message API (v1) 7.1.4+766e951b72
+		fabric-mod-protocol-api-v1: Fabric Mod Protocol API (v1) 1.0.5+7459749272
+		fabric-model-loading-api-v1: Fabric Model Loading API (v1) 8.1.3+676b821d72
+		fabric-networking-api-v1: Fabric Networking API (v1) 6.4.9+baf6b6fc72
+		fabric-object-builder-api-v1: Fabric Object Builder API (v1) 25.0.17+766e951b72
+		fabric-particles-v1: Fabric Particles (v1) 5.0.41+766e951b72
+		fabric-permission-api-v1: Fabric Permission API (v1) 2.0.6+25a25de172
+		fabric-recipe-api-v1: Fabric Recipe API (v1) 10.0.24+766e951b72
+		fabric-registry-sync-v0: Fabric Registry Sync (v0) 8.1.13+e21f894972
+		fabric-renderer-api-v1: Fabric Renderer API (v1) 18.0.2+8eb8180072
+		fabric-renderer-indigo: Fabric Renderer - Indigo 10.0.2+7677376772
+		fabric-rendering-fluids-v1: Fabric Rendering Fluids (v1) 7.0.2+9745379772
+		fabric-rendering-v1: Fabric Rendering (v1) 30.0.3+766e951b72
+		fabric-resource-conditions-api-v1: Fabric Resource Conditions API (v1) 7.0.3+a287670172
+		fabric-resource-loader-v0: Fabric Resource Loader (v0) 3.3.36+4fc5413f72
+		fabric-resource-loader-v1: Fabric Resource Loader (v1) 3.1.8+3a27814372
+		fabric-screen-api-v1: Fabric Screen API (v1) 6.0.8+766e951b72
+		fabric-serialization-api-v1: Fabric Serialization API (v1) 2.0.13+c31dc04672
+		fabric-sound-api-v1: Fabric Sound API (v1) 2.0.11+24b2efa972
+		fabric-tag-api-v1: Fabric Tag API (v1) 2.1.20+24b2efa972
+		fabric-transfer-api-v1: Fabric Transfer API (v1) 8.0.40+e9f5732772
+		fabric-transitive-access-wideners-v1: Fabric Transitive Access Wideners (v1) 9.0.8+fae1020b72
+		fabricloader: Fabric Loader 0.20.1
+		java: OpenJDK 64-Bit Server VM 25
+		minecraft: Minecraft 26.4
+		mixinextras: MixinExtras 0.5.5
+	Launched Version: Fabric
+	Backend library: LWJGL version 3.4.3-snapshot
+	Window size: 2560x1019
+	Surface Info: acquired, IMMEDIATE, 2560 x 1019
+	SDL Platform: Windows
+	Graphics Device: NVIDIA GeForce RTX 4060
+	Graphics Backend: Vulkan
+	Graphics Vendor: NVIDIA
+	Graphics Drivers: 1.4.351 NVIDIA 616.64
+	Graphics Device Extensions: VK_EXT_calibrated_timestamps (D), VK_KHR_synchronization2 (D), VK_KHR_external_memory_win32 (D), VK_EXT_multi_draw (D), VK_AMD_buffer_marker (D), VK_EXT_vertex_attribute_divisor (D), VK_KHR_win32_surface (I), VK_KHR_swapchain (D), VK_KHR_surface (I), VK_KHR_external_semaphore_win32 (D), VK_EXT_debug_utils (I)
+	Graphics Device Type: DISCRETE
+	Graphics Device Features: DeviceFeatures[dxgiSurface=true, wireframeFillMode=true, shaderDrawParameters=true, multiDrawDirectInterleaved=true, multiDrawDirectSeparate=false, multiDrawIndirect=true, drawIndirect=true, nonZeroFirstInstance=true, persistentMapping=true]
+	GL debug messages: 
+	Is Modded: Definitely; Client brand changed to 'fabric'
+	Universe: 400921fb54442d18
+	Type: Client
+	Transparency: regular
+	Render Distance: 14/14 chunks
+	Narrator config: OFF
+	Narrator status: true
+	Resource Packs: vanilla, dota (incompatible), fabric-advancement-api-v1, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-getter-api-v2, fabric-client-gametest-api-v1, fabric-command-api-v2, fabric-content-registries-v0, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-creative-tab-api-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-debug-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-gametest-api-v1, fabric-item-api-v1, fabric-key-mapping-api-v1, fabric-lifecycle-events-v1, fabric-loot-api-v3, fabric-menu-api-v1, fabric-message-api-v1, fabric-mod-protocol-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-permission-api-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-rendering-fluids-v1, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-resource-loader-v1, fabric-screen-api-v1, fabric-serialization-api-v1, fabric-sound-api-v1, fabric-tag-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader
+	Sound Cache: 48816 bytes in 1 buffers
+	Current Language: ru_ru
+	Locale: en_RU
+	System encoding: Cp1251
+	File encoding: UTF-8
+	CPU: 20x Intel(R) Core(TM) i5-14600KF

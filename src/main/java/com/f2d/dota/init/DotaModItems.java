@@ -4,7 +4,6 @@
 package com.f2d.dota.init;
 
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.item.Rarity;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.resources.ResourceKey;
@@ -40,11 +39,6 @@ public class DotaModItems {
 	public static Item CRYSTAL_GLORY;
 	public static Item CRYSTAL_INTELLIGENCE;
 	public static Item CRYSTAL_POWER;
-	public static Item DEEPSLATE_CRYSTAL_AGILITYA;
-	public static Item DEEPSLATE_CRYSTAL_ALMIGHTY;
-	public static Item DEEPSLATE_CRYSTAL_GLORY;
-	public static Item DEEPSLATE_CRYSTAL_INTELLIGENCE;
-	public static Item DEEPSLATE_CRYSTAL_POWER;
 	public static Item DEMON_EDGE;
 	public static Item JAVELIN;
 	public static Item BROADSWORD;
@@ -72,8 +66,6 @@ public class DotaModItems {
 	public static Item CHAINMAILDOTA_CHESTPLATE;
 	public static Item SPLINTMAIL_CHESTPLATE;
 	public static Item BLADE_MAIL_CHESTPLATE;
-	public static Item ASSAULT_CUIRASS_CHESTPLATE;
-	public static Item PLATEMAIL_CHESTPLATE;
 	public static Item AGHANIMS_SCEPTER;
 	public static Item VITALITY_BOOSTER;
 	public static Item POINT_BOOSTER;
@@ -112,11 +104,6 @@ public class DotaModItems {
 		CRYSTAL_GLORY = register("crystal_glory", CrystalGloryItem::new);
 		CRYSTAL_INTELLIGENCE = register("crystal_intelligence", CrystalIntelligenceItem::new);
 		CRYSTAL_POWER = register("crystal_power", CrystalPowerItem::new);
-		DEEPSLATE_CRYSTAL_AGILITYA = block(DotaModBlocks.DEEPSLATE_CRYSTAL_AGILITYA, "deepslate_crystal_agilitya", new Item.Properties().rarity(Rarity.RARE));
-		DEEPSLATE_CRYSTAL_ALMIGHTY = block(DotaModBlocks.DEEPSLATE_CRYSTAL_ALMIGHTY, "deepslate_crystal_almighty", new Item.Properties().rarity(Rarity.EPIC));
-		DEEPSLATE_CRYSTAL_GLORY = block(DotaModBlocks.DEEPSLATE_CRYSTAL_GLORY, "deepslate_crystal_glory", new Item.Properties().rarity(Rarity.RARE));
-		DEEPSLATE_CRYSTAL_INTELLIGENCE = block(DotaModBlocks.DEEPSLATE_CRYSTAL_INTELLIGENCE, "deepslate_crystal_intelligence", new Item.Properties().rarity(Rarity.RARE));
-		DEEPSLATE_CRYSTAL_POWER = block(DotaModBlocks.DEEPSLATE_CRYSTAL_POWER, "deepslate_crystal_power", new Item.Properties().rarity(Rarity.RARE));
 		DEMON_EDGE = register("demon_edge", DemonEdgeItem::new);
 		JAVELIN = register("javelin", JavelinItem::new);
 		BROADSWORD = register("broadsword", BroadswordItem::new);
@@ -144,8 +131,6 @@ public class DotaModItems {
 		CHAINMAILDOTA_CHESTPLATE = register("chainmaildota_chestplate", ChainmaildotaItem.Chestplate::new);
 		SPLINTMAIL_CHESTPLATE = register("splintmail_chestplate", SplintmailItem.Chestplate::new);
 		BLADE_MAIL_CHESTPLATE = register("blade_mail_chestplate", BladeMailItem.Chestplate::new);
-		ASSAULT_CUIRASS_CHESTPLATE = register("assault_cuirass_chestplate", AssaultCuirassItem.Chestplate::new);
-		PLATEMAIL_CHESTPLATE = register("platemail_chestplate", PlatemailItem.Chestplate::new);
 		AGHANIMS_SCEPTER = register("aghanims_scepter", AghanimsScepterItem::new);
 		VITALITY_BOOSTER = register("vitality_booster", VitalityBoosterItem::new);
 		POINT_BOOSTER = register("point_booster", PointBoosterItem::new);

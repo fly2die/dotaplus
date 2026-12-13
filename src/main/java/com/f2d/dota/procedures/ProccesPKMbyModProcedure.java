@@ -34,11 +34,15 @@ public class ProccesPKMbyModProcedure {
 
 	public ProccesPKMbyModProcedure() {
 		UseEntityCallback.EVENT.register((player, level, hand, entity, hitResult) -> {
-			if (hand == player.getUsedItemHand())
+			if (hand != player.getUsedItemHand())
+				return InteractionResult.PASS;
+			if (!level.isClientSide()) {
 				execute(level, entity.getX(), entity.getY(), entity.getZ(), entity, player);
-			boolean result = eventResult;
-			eventResult = true;
-			return result ? InteractionResult.PASS : InteractionResult.FAIL;
+				boolean result = eventResult;
+				eventResult = true;
+				return result ? InteractionResult.PASS : InteractionResult.FAIL;
+			}
+			return InteractionResult.PASS;
 		});
 	}
 

@@ -98,7 +98,9 @@
     "toughness": 2.0,
     "knockbackResistance": 0.0,
     "equipSound": "item.armor.equip_netherite",
-    "repairItems": [],
+    "repairItems": [
+      "CUSTOM:CrystalGlory"
+    ],
     "rarity": "RARE",
     "attributeModifiers": []
   }
