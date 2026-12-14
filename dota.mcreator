@@ -2881,6 +2881,98 @@
           "src/main/resources/data/dota/recipe/healingsalverecipe.json"
         ]
       }
+    },
+    {
+      "name": "Platemaildota",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "platemaildota",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/platemaildota_boots.json",
+          "src/main/java/com/f2d/dota/item/PlatemaildotaItem.java",
+          "src/main/resources/assets/dota/equipment/platemaildota.json",
+          "src/main/resources/assets/dota/items/platemaildota_helmet.json",
+          "src/main/resources/assets/dota/items/platemaildota_leggings.json",
+          "src/main/resources/assets/dota/items/platemaildota_chestplate.json",
+          "src/main/resources/assets/dota/models/item/platemaildota_chestplate.json",
+          "src/main/java/com/f2d/dota/client/renderer/item/PlatemaildotaArmor.java"
+        ]
+      }
+    },
+    {
+      "name": "Platemaildotarecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "platemaildotarecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/platemaildotarecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "AssaultCuirass",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assault_cuirass",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/assault_cuirass_boots.json",
+          "src/main/resources/assets/dota/items/assault_cuirass_leggings.json",
+          "src/main/resources/assets/dota/equipment/assault_cuirass.json",
+          "src/main/resources/assets/dota/items/assault_cuirass_helmet.json",
+          "src/main/resources/assets/dota/models/item/assault_cuirass_chestplate.json",
+          "src/main/java/com/f2d/dota/item/AssaultCuirassItem.java",
+          "src/main/java/com/f2d/dota/client/renderer/item/AssaultCuirassArmor.java",
+          "src/main/resources/assets/dota/items/assault_cuirass_chestplate.json"
+        ]
+      }
+    },
+    {
+      "name": "AssaultCuirassTik",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assault_cuirass_tik",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/AssaultCuirassTikProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Assaultcuirasseffect",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assaultcuirasseffect",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/potion/AssaultcuirasseffectMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "Assaultcuirassrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "assaultcuirassrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/assaultcuirassrecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -3169,8 +3261,6 @@
     "ITEMS:dota:splintmail_repair_items": [
       "~Splintmail@CUSTOM:CrystalGlory"
     ],
-    "ITEMS:dota:assault_cuirass_repair_items": [],
-    "ITEMS:dota:platemail_repair_items": [],
     "ITEMS:minecraft:axes": [
       "~QuellingAxe@CUSTOM:QuellingAxe",
       "~Parasma@CUSTOM:Parasma",
@@ -3215,6 +3305,8 @@
       "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
     ],
     "ITEMS:minecraft:chest_armor": [
+      "~AssaultCuirass@CUSTOM:AssaultCuirass.body",
+      "~Platemaildota@CUSTOM:Platemaildota.body",
       "~BladeMail@CUSTOM:BladeMail.body",
       "~Splintmail@CUSTOM:Splintmail.body",
       "~Chainmaildota@CUSTOM:Chainmaildota.body"
@@ -3236,6 +3328,12 @@
       "~CrystalPowerBlock@CUSTOM:CrystalPowerBlock",
       "~CrystalIntelligenceBlock@CUSTOM:CrystalIntelligenceBlock",
       "~CrystalAgilityBlock@CUSTOM:CrystalAgilityBlock"
+    ],
+    "ITEMS:dota:platemaildota_repair_items": [
+      "~Platemaildota@CUSTOM:CrystalPower"
+    ],
+    "ITEMS:dota:assault_cuirass_repair_items": [
+      "~AssaultCuirass@CUSTOM:CrystalAlmighty"
     ]
   },
   "tab_element_order": {
@@ -3287,7 +3385,9 @@
       "EulsScepter",
       "ForceStaff",
       "TalismanOfEvasion",
+      "AssaultCuirass",
       "BladeMail",
+      "Platemaildota",
       "Chainmaildota",
       "Splintmail",
       "CrystalAgilityBlock",
@@ -3413,7 +3513,11 @@
       "item.dota.healing_salve": "Healing Salve",
       "effect.dota.healingsalveeffect": "Healing Salve",
       "item.dota.enchanted_mango.description_0": "§9 On eat: Enchanted Mango effect",
-      "item.dota.healing_salve.description_0": "§9 On drink: Healing Salve effect"
+      "item.dota.healing_salve.description_0": "§9 On drink: Healing Salve effect",
+      "item.dota.platemaildota_chestplate": "Platemail",
+      "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
+      "effect.dota.assaultcuirasseffect": "Assault Cuirass",
+      "item.dota.assault_cuirass_chestplate.description_0": "§2 +1 attack speed"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -3521,7 +3625,11 @@
       "item.dota.healing_salve": "Healing Salve",
       "effect.dota.healingsalveeffect": "Healing Salve",
       "item.dota.enchanted_mango.description_0": "§9 При поедании: эффект Enchanted Mango",
-      "item.dota.healing_salve.description_0": "§9 При выпивании: эффект Healing Salve"
+      "item.dota.healing_salve.description_0": "§9 При выпивании: эффект Healing Salve",
+      "item.dota.platemaildota_chestplate": "Platemail",
+      "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
+      "effect.dota.assaultcuirasseffect": "Assault Cuirass",
+      "item.dota.assault_cuirass_chestplate.description_0": "§2 +1 к скорости атаки"
     }
   },
   "metadata": {
@@ -3568,7 +3676,7 @@
   "workspaceSettings": {
     "modid": "dota",
     "modName": "Dota+",
-    "version": "3.0.1",
+    "version": "3.0.6",
     "description": "This mod adds new items, ores, and weapons inspired by a popular MOBA game.",
     "author": "f2d",
     "websiteURL": "https://github.com/fly2die/dotaplus",

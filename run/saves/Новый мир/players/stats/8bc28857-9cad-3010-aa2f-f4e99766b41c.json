@@ -1,0 +1,19 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 345,
+      "minecraft:time_since_rest": 670,
+      "minecraft:walk_one_cm": 387,
+      "minecraft:total_world_time": 681,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 876,
+      "minecraft:play_time": 670,
+      "minecraft:jump": 3,
+      "minecraft:time_since_death": 670
+    },
+    "minecraft:used": {
+      "dota:assault_cuirass_chestplate": 1
+    }
+  },
+  "DataVersion": 5136
+}

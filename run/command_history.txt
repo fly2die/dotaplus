@@ -24,3 +24,4 @@
 /locate structure #minecraft:mineshaft
 /tp @s 416 ~ 176
 /time set minecraft:day
+/place feature dota:deepslate_crystal_agility

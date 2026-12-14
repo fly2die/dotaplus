@@ -104,5 +104,9 @@
   "item.dota.healing_salve": "Healing Salve",
   "effect.dota.healingsalveeffect": "Healing Salve",
   "item.dota.enchanted_mango.description_0": "§9 При поедании: эффект Enchanted Mango",
-  "item.dota.healing_salve.description_0": "§9 При выпивании: эффект Healing Salve"
+  "item.dota.healing_salve.description_0": "§9 При выпивании: эффект Healing Salve",
+  "item.dota.platemaildota_chestplate": "Platemail",
+  "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
+  "effect.dota.assaultcuirasseffect": "Assault Cuirass",
+  "item.dota.assault_cuirass_chestplate.description_0": "§2 +1 к скорости атаки"
 }

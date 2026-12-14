@@ -81,6 +81,8 @@ public class DotaModItems {
 	public static Item BLINK_DAGGER;
 	public static Item ENCHANTED_MANGO;
 	public static Item HEALING_SALVE;
+	public static Item PLATEMAILDOTA_CHESTPLATE;
+	public static Item ASSAULT_CUIRASS_CHESTPLATE;
 
 	public static void load() {
 		BATTLE_FURY = register("battle_fury", BattleFuryItem::new);
@@ -146,6 +148,8 @@ public class DotaModItems {
 		BLINK_DAGGER = register("blink_dagger", BlinkDaggerItem::new);
 		ENCHANTED_MANGO = register("enchanted_mango", EnchantedMangoItem::new);
 		HEALING_SALVE = register("healing_salve", HealingSalveItem::new);
+		PLATEMAILDOTA_CHESTPLATE = register("platemaildota_chestplate", PlatemaildotaItem.Chestplate::new);
+		ASSAULT_CUIRASS_CHESTPLATE = register("assault_cuirass_chestplate", AssaultCuirassItem.Chestplate::new);
 	}
 
 	// Start of user code block custom items

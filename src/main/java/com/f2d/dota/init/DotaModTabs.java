@@ -69,7 +69,9 @@ public class DotaModTabs {
 			tabData.accept(DotaModItems.EULS_SCEPTER);
 			tabData.accept(DotaModItems.FORCE_STAFF);
 			tabData.accept(DotaModItems.TALISMAN_OF_EVASION);
+			tabData.accept(DotaModItems.ASSAULT_CUIRASS_CHESTPLATE);
 			tabData.accept(DotaModItems.BLADE_MAIL_CHESTPLATE);
+			tabData.accept(DotaModItems.PLATEMAILDOTA_CHESTPLATE);
 			tabData.accept(DotaModItems.CHAINMAILDOTA_CHESTPLATE);
 			tabData.accept(DotaModItems.SPLINTMAIL_CHESTPLATE);
 			tabData.accept(DotaModBlocks.CRYSTAL_AGILITY_BLOCK.asItem());
