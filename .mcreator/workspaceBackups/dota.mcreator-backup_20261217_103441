@@ -2973,6 +2973,144 @@
           "src/main/resources/data/dota/recipe/assaultcuirassrecipe.json"
         ]
       }
+    },
+    {
+      "name": "GlimmerCape",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glimmer_cape",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/client/renderer/item/GlimmerCapeArmor.java",
+          "src/main/resources/assets/dota/equipment/glimmer_cape.json",
+          "src/main/java/com/f2d/dota/item/GlimmerCapeItem.java",
+          "src/main/resources/assets/dota/items/glimmer_cape_leggings.json",
+          "src/main/resources/assets/dota/items/glimmer_cape_helmet.json",
+          "src/main/resources/assets/dota/models/item/glimmer_cape_chestplate.json",
+          "src/main/resources/assets/dota/items/glimmer_cape_boots.json",
+          "src/main/resources/assets/dota/items/glimmer_cape_chestplate.json"
+        ]
+      }
+    },
+    {
+      "name": "Glimmercapeeffect",
+      "type": "potioneffect",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glimmercapeeffect",
+      "metadata": {
+        "files": [
+          "src/main/java/com/f2d/dota/potion/GlimmercapeeffectMobEffect.java"
+        ]
+      }
+    },
+    {
+      "name": "GlimmerCapeTik",
+      "type": "procedure",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glimmer_cape_tik",
+      "metadata": {
+        "dependencies": [
+          {
+            "name": "entity",
+            "type": "entity"
+          },
+          {
+            "name": "itemstack",
+            "type": "itemstack"
+          },
+          {
+            "name": "x",
+            "type": "number"
+          },
+          {
+            "name": "y",
+            "type": "number"
+          },
+          {
+            "name": "z",
+            "type": "number"
+          },
+          {
+            "name": "world",
+            "type": "world"
+          }
+        ],
+        "files": [
+          "src/main/java/com/f2d/dota/procedures/GlimmerCapeTikProcedure.java"
+        ]
+      }
+    },
+    {
+      "name": "Shawl",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shawl",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/shawl_chestplate.json",
+          "src/main/resources/assets/dota/models/item/shawl_chestplate.json",
+          "src/main/resources/assets/dota/items/shawl_boots.json",
+          "src/main/resources/assets/dota/items/shawl_helmet.json",
+          "src/main/java/com/f2d/dota/item/ShawlItem.java",
+          "src/main/java/com/f2d/dota/client/renderer/item/ShawlArmor.java",
+          "src/main/resources/assets/dota/equipment/shawl.json",
+          "src/main/resources/assets/dota/items/shawl_leggings.json"
+        ]
+      }
+    },
+    {
+      "name": "Shawlrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shawlrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/shawlrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "ShadowAmulet",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shadow_amulet",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/dota/items/shadow_amulet.json",
+          "src/main/resources/assets/dota/models/item/shadow_amulet.json",
+          "src/main/java/com/f2d/dota/item/ShadowAmuletItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Shadowamuletrecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "shadowamuletrecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/shadowamuletrecipe.json"
+        ]
+      }
+    },
+    {
+      "name": "Glimmercaperecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "glimmercaperecipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/dota/recipe/glimmercaperecipe.json"
+        ]
+      }
     }
   ],
   "variable_elements": [],
@@ -3144,6 +3282,22 @@
       ],
       "category": "player",
       "subtitle": ""
+    },
+    {
+      "name": "item.glimmer_cape",
+      "files": [
+        "item.glimmer_cape"
+      ],
+      "category": "player",
+      "subtitle": ""
+    },
+    {
+      "name": "item.shadow_amulet",
+      "files": [
+        "item.shadow_amulet"
+      ],
+      "category": "player",
+      "subtitle": ""
     }
   ],
   "tag_elements": {
@@ -3305,6 +3459,8 @@
       "~OrchidMalevolence@CUSTOM:OrchidMalevolence"
     ],
     "ITEMS:minecraft:chest_armor": [
+      "~Shawl@CUSTOM:Shawl.body",
+      "~GlimmerCape@CUSTOM:GlimmerCape.body",
       "~AssaultCuirass@CUSTOM:AssaultCuirass.body",
       "~Platemaildota@CUSTOM:Platemaildota.body",
       "~BladeMail@CUSTOM:BladeMail.body",
@@ -3334,6 +3490,12 @@
     ],
     "ITEMS:dota:assault_cuirass_repair_items": [
       "~AssaultCuirass@CUSTOM:CrystalAlmighty"
+    ],
+    "ITEMS:dota:glimmer_cape_repair_items": [
+      "~GlimmerCape@CUSTOM:CrystalIntelligence"
+    ],
+    "ITEMS:dota:shawl_repair_items": [
+      "~Shawl@CUSTOM:CrystalIntelligence"
     ]
   },
   "tab_element_order": {
@@ -3385,11 +3547,14 @@
       "EulsScepter",
       "ForceStaff",
       "TalismanOfEvasion",
+      "ShadowAmulet",
       "AssaultCuirass",
       "BladeMail",
+      "GlimmerCape",
       "Platemaildota",
-      "Chainmaildota",
       "Splintmail",
+      "Chainmaildota",
+      "Shawl",
       "CrystalAgilityBlock",
       "CrystalIntelligenceBlock",
       "CrystalPowerBlock",
@@ -3517,7 +3682,12 @@
       "item.dota.platemaildota_chestplate": "Platemail",
       "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
       "effect.dota.assaultcuirasseffect": "Assault Cuirass",
-      "item.dota.assault_cuirass_chestplate.description_0": "§2 +1 attack speed"
+      "item.dota.assault_cuirass_chestplate.description_0": "§2 +1 attack speed",
+      "item.dota.glimmer_cape_chestplate": "Glimmer Cape",
+      "effect.dota.glimmercapeeffect": "Glimmer Cape",
+      "item.dota.glimmer_cape_chestplate.description_0": "§9 If hunger \u003c 4: applies and grants 6 health for 7s",
+      "item.dota.shawl_chestplate": "Shawl",
+      "item.dota.shadow_amulet": "Shadow Amulet"
     },
     "ru_ru": {
       "item.dota.battle_fury": "Battle Fur",
@@ -3629,7 +3799,12 @@
       "item.dota.platemaildota_chestplate": "Platemail",
       "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
       "effect.dota.assaultcuirasseffect": "Assault Cuirass",
-      "item.dota.assault_cuirass_chestplate.description_0": "§2 +1 к скорости атаки"
+      "item.dota.assault_cuirass_chestplate.description_0": "§2 +1 к скорости атаки",
+      "item.dota.glimmer_cape_chestplate": "Glimmer Cape",
+      "effect.dota.glimmercapeeffect": "Glimmer Cape",
+      "item.dota.glimmer_cape_chestplate.description_0": "§9 Если ур. голода \u003c 4: применяется и даёт 6 ед. здоровья на 7 сек.",
+      "item.dota.shawl_chestplate": "Shawl",
+      "item.dota.shadow_amulet": "Shadow Amulet"
     }
   },
   "metadata": {
