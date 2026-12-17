@@ -108,5 +108,10 @@
   "item.dota.platemaildota_chestplate": "Platemail",
   "item.dota.assault_cuirass_chestplate": "Assault Cuirass",
   "effect.dota.assaultcuirasseffect": "Assault Cuirass",
-  "item.dota.assault_cuirass_chestplate.description_0": "§2 +1 к скорости атаки"
+  "item.dota.assault_cuirass_chestplate.description_0": "§2 +1 к скорости атаки",
+  "item.dota.glimmer_cape_chestplate": "Glimmer Cape",
+  "effect.dota.glimmercapeeffect": "Glimmer Cape",
+  "item.dota.glimmer_cape_chestplate.description_0": "§9 Если ур. голода < 4: применяется и даёт 6 ед. здоровья на 7 сек.",
+  "item.dota.shawl_chestplate": "Shawl",
+  "item.dota.shadow_amulet": "Shadow Amulet"
 }

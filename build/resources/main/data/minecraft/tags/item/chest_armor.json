@@ -3,8 +3,10 @@
   "values": [
     "dota:splintmail_chestplate",
     "dota:chainmaildota_chestplate",
+    "dota:glimmer_cape_chestplate",
     "dota:assault_cuirass_chestplate",
     "dota:blade_mail_chestplate",
+    "dota:shawl_chestplate",
     "dota:platemaildota_chestplate"
   ]
 }

@@ -32,6 +32,8 @@ public class DotaModSounds {
 	public static SoundEvent ITEM_BLINK_DAGGER;
 	public static SoundEvent ITEM_ENCHANTED_MANGO;
 	public static SoundEvent ITEM_HEALING_SALVE;
+	public static SoundEvent ITEM_GLIMMER_CAPE;
+	public static SoundEvent ITEM_SHADOW_AMULET;
 
 	public static void load() {
 		ITEM_ABYSSAL_BLADE = register("item.abyssal_blade", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.abyssal_blade")));
@@ -55,6 +57,8 @@ public class DotaModSounds {
 		ITEM_BLINK_DAGGER = register("item.blink_dagger", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.blink_dagger")));
 		ITEM_ENCHANTED_MANGO = register("item.enchanted_mango", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.enchanted_mango")));
 		ITEM_HEALING_SALVE = register("item.healing_salve", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.healing_salve")));
+		ITEM_GLIMMER_CAPE = register("item.glimmer_cape", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.glimmer_cape")));
+		ITEM_SHADOW_AMULET = register("item.shadow_amulet", SoundEvent.createVariableRangeEvent(Identifier.fromNamespaceAndPath("dota", "item.shadow_amulet")));
 	}
 
 	private static SoundEvent register(String registryname, SoundEvent element) {

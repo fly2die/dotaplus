@@ -166,5 +166,21 @@
         "stream": false
       }
     ]
+  },
+  "item.glimmer_cape": {
+    "sounds": [
+      {
+        "name": "dota:item.glimmer_cape",
+        "stream": false
+      }
+    ]
+  },
+  "item.shadow_amulet": {
+    "sounds": [
+      {
+        "name": "dota:item.shadow_amulet",
+        "stream": false
+      }
+    ]
   }
 }

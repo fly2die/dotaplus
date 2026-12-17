@@ -1,0 +1,25 @@
+{
+  "_fv": 92,
+  "_type": "potioneffect",
+  "definition": {
+    "effectName": "Glimmer Cape",
+    "icon": "glimmercapeeffect",
+    "color": {
+      "value": -16743750,
+      "falpha": 0.0
+    },
+    "onAddedSound": "",
+    "isInstant": false,
+    "mobEffectCategory": "NEUTRAL",
+    "renderStatusInInventory": true,
+    "renderStatusInHUD": true,
+    "isCuredbyHoney": false,
+    "modifiers": [
+      {
+        "attribute": "MAX_HEALTH",
+        "amount": 6.0,
+        "operation": "ADD_VALUE"
+      }
+    ]
+  }
+}

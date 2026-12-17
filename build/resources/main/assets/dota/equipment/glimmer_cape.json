@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "dota:glimmer_cape_layer_1"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "dota:glimmer_cape_layer_2"
+      }
+    ]
+  }
+}

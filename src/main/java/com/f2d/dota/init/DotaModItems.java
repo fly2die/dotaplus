@@ -83,6 +83,9 @@ public class DotaModItems {
 	public static Item HEALING_SALVE;
 	public static Item PLATEMAILDOTA_CHESTPLATE;
 	public static Item ASSAULT_CUIRASS_CHESTPLATE;
+	public static Item GLIMMER_CAPE_CHESTPLATE;
+	public static Item SHAWL_CHESTPLATE;
+	public static Item SHADOW_AMULET;
 
 	public static void load() {
 		BATTLE_FURY = register("battle_fury", BattleFuryItem::new);
@@ -150,6 +153,9 @@ public class DotaModItems {
 		HEALING_SALVE = register("healing_salve", HealingSalveItem::new);
 		PLATEMAILDOTA_CHESTPLATE = register("platemaildota_chestplate", PlatemaildotaItem.Chestplate::new);
 		ASSAULT_CUIRASS_CHESTPLATE = register("assault_cuirass_chestplate", AssaultCuirassItem.Chestplate::new);
+		GLIMMER_CAPE_CHESTPLATE = register("glimmer_cape_chestplate", GlimmerCapeItem.Chestplate::new);
+		SHAWL_CHESTPLATE = register("shawl_chestplate", ShawlItem.Chestplate::new);
+		SHADOW_AMULET = register("shadow_amulet", ShadowAmuletItem::new);
 	}
 
 	// Start of user code block custom items

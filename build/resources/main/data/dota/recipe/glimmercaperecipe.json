@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "abc"
+  ],
+  "key": {
+    "a": "dota:shadow_amulet",
+    "b": "dota:crystal_glory",
+    "c": "dota:shawl_chestplate"
+  },
+  "result": {
+    "id": "dota:glimmer_cape_chestplate",
+    "count": 1
+  }
+}

@@ -11,11 +11,7 @@ import net.minecraft.core.Holder;
 
 import java.util.function.Supplier;
 
-import com.f2d.dota.potion.TownportalscrolleffectMobEffect;
-import com.f2d.dota.potion.TangoeffectMobEffect;
-import com.f2d.dota.potion.HealingsalveeffectMobEffect;
-import com.f2d.dota.potion.EnchantedmangoeffectMobEffect;
-import com.f2d.dota.potion.AssaultcuirasseffectMobEffect;
+import com.f2d.dota.potion.*;
 import com.f2d.dota.DotaMod;
 
 public class DotaModMobEffects {
@@ -24,6 +20,7 @@ public class DotaModMobEffects {
 	public static Holder<MobEffect> ENCHANTEDMANGOEFFECT;
 	public static Holder<MobEffect> HEALINGSALVEEFFECT;
 	public static Holder<MobEffect> ASSAULTCUIRASSEFFECT;
+	public static Holder<MobEffect> GLIMMERCAPEEFFECT;
 
 	public static void load() {
 		TANGOEFFECT = register("tangoeffect", TangoeffectMobEffect::new);
@@ -31,6 +28,7 @@ public class DotaModMobEffects {
 		ENCHANTEDMANGOEFFECT = register("enchantedmangoeffect", EnchantedmangoeffectMobEffect::new);
 		HEALINGSALVEEFFECT = register("healingsalveeffect", HealingsalveeffectMobEffect::new);
 		ASSAULTCUIRASSEFFECT = register("assaultcuirasseffect", AssaultcuirasseffectMobEffect::new);
+		GLIMMERCAPEEFFECT = register("glimmercapeeffect", GlimmercapeeffectMobEffect::new);
 	}
 
 	private static Holder<MobEffect> register(String registryname, Supplier<MobEffect> element) {

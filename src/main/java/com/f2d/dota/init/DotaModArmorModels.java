@@ -20,11 +20,7 @@ import java.util.Map;
 
 import it.unimi.dsi.fastutil.objects.Reference2ObjectOpenHashMap;
 
-import com.f2d.dota.client.renderer.item.SplintmailArmor;
-import com.f2d.dota.client.renderer.item.PlatemaildotaArmor;
-import com.f2d.dota.client.renderer.item.ChainmaildotaArmor;
-import com.f2d.dota.client.renderer.item.BladeMailArmor;
-import com.f2d.dota.client.renderer.item.AssaultCuirassArmor;
+import com.f2d.dota.client.renderer.item.*;
 
 @Environment(EnvType.CLIENT)
 public class DotaModArmorModels {
@@ -77,5 +73,7 @@ public class DotaModArmorModels {
 		BladeMailArmor.clientLoad();
 		PlatemaildotaArmor.clientLoad();
 		AssaultCuirassArmor.clientLoad();
+		GlimmerCapeArmor.clientLoad();
+		ShawlArmor.clientLoad();
 	}
 }

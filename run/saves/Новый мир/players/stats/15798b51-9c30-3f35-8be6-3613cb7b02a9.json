@@ -1,0 +1,25 @@
+{
+  "stats": {
+    "minecraft:custom": {
+      "minecraft:sprint_one_cm": 4341,
+      "minecraft:time_since_rest": 547,
+      "minecraft:fall_one_cm": 5419,
+      "minecraft:walk_one_cm": 1826,
+      "minecraft:total_world_time": 837,
+      "minecraft:leave_game": 1,
+      "minecraft:fly_one_cm": 6991,
+      "minecraft:damage_taken": 374,
+      "minecraft:play_time": 831,
+      "minecraft:deaths": 1,
+      "minecraft:jump": 35,
+      "minecraft:time_since_death": 524
+    },
+    "minecraft:picked_up": {
+      "dota:glimmer_cape_chestplate": 1
+    },
+    "minecraft:used": {
+      "dota:glimmer_cape_chestplate": 1
+    }
+  },
+  "DataVersion": 5136
+}

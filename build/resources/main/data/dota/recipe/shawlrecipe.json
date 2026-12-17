@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bbb",
+    "bbb"
+  ],
+  "key": {
+    "a": "minecraft:iron_nugget",
+    "b": "minecraft:leather"
+  },
+  "result": {
+    "id": "dota:shawl_chestplate",
+    "count": 1
+  }
+}
